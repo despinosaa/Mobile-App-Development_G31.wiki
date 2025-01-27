@@ -12,20 +12,20 @@ Each link will direct you to the detailed tasks and progress for each micro spri
 
 # Micro Sprint 1 (MS1)
 
-### Objective:
+### Objective
 Identify real problems that could be solved with a software system that (i) uses mobile devices and apps, and (ii) achieves/considers a pre-defined set of de sign restrictions.
 
-### Selected apps of the App report:
+### Selected apps of the App report
 * Kotlin: Simple Calendar (https://github.com/SimpleMobileTools/Simple-Calendar.git)
 * Flutter: Deer (https://github.com/aleksanderwozniak/deer)
 
 
 # Micro Sprint 2 (MS2)
 
-### Objective:
+### Objective
 Explore different methods for collecting and analyzing data from a context, and analyze constraints and motivational elements that impact design decisions.
 
-## MS2 Deliverables:
+## MS2 Deliverables
 1. **Problem List**:
    - Include the 4 selected problems from O1.
 
