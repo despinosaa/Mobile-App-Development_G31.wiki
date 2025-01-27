@@ -25,7 +25,7 @@ Identify real problems that could be solved with a software system that (i) uses
 ### Objective:
 Explore different methods for collecting and analyzing data from a context, and analyze constraints and motivational elements that impact design decisions.
 
-### MS2 Deliverables:
+## MS2 Deliverables:
 1. **Problem List**:
    - Include the 4 selected problems from O1.
 
@@ -52,42 +52,43 @@ Explore different methods for collecting and analyzing data from a context, and 
    - Upload a video showcasing the solution prototype.
    - Provide evidence of contributions from all team members.
 
-## Contribution Tracking
-Each team member must document their contributions in the wiki for each sprint.
-
-  ### Daniela Espinosa's contributions:
-  - Sent the team forms
-  - Created and structured the project respository.
-
-  ### Miguel Gomez's contributions:
-  -
-  -
-
-  ### Pablo Ortega's contributions:
-  -
-  -
-
-  ### Daniel Pedroza's contributions:
-  -
-  -
-
-  ### David Perez's contributions:
-  -
-  -
-
-  ### Santiago Sinisterra's contributions:
-  -
-  -
-
-
-## Ethics Component
-Video:
-- Include reflections on ethical implications, societal, and environmental impacts in a video format.
-- Ensure participation from all team members is evident.
-
-
 
 # Micro Sprint 3 (MS3)
 
+### Objective
+
+## MS3 Deliverables
+
 
 # Micro Sprint 4 (MS4)
+
+
+### Objective
+
+## MS4 Deliverables
+
+
+
+# Contribution Tracking
+
+**Daniela Espinosa's contributions**
+* xx
+
+**Miguel Gomez's contributions**
+* xx
+
+**Pablo Ortega's contributions**
+* xx
+
+**Daniel Pedroza's contributions**
+* xx
+
+**David Perez's contributions**
+* xx
+
+**Santiago Sinisterra's contributions**
+* xx
+
+# Ethics Component
+Video
+
