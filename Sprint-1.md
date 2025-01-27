@@ -2,10 +2,10 @@ In this sprint, we focus on identifying real-life problems and proposing context
 
 To view the tasks associated with each MS, please visit the respective links below:
 
-1. Micro Sprint 1 (MS1)
-2. Micro Sprint 2 (MS2)
-3. Micro Sprint 3 (MS3)
-4. Micro Sprint 4 (MS4)
+1. [Micro Sprint 1 (MS1)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-1-ms1)
+2. [Micro Sprint 2 (MS2)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-2-ms2)
+3. [Micro Sprint 3 (MS3)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-3-ms3)
+4. [Micro Sprint 4 (MS4)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-4-ms4)
 
 Each link will direct you to the detailed tasks and progress for each micro sprint.
 
