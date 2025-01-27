@@ -16,57 +16,12 @@ Each link will direct you to the detailed tasks and progress for each micro spri
 
 ## MS1 Deliverables
 
-## Contribution Tracking
-
-**Daniela Espinosa's contributions**
-* xx
-
-**Miguel Gomez's contributions**
-* xx
-
-**Pablo Ortega's contributions**
-* xx
-
-**Daniel Pedroza's contributions**
-* xx
-
-**David Perez's contributions**
-* xx
-
-**Santiago Sinisterra's contributions**
-* xx
-
-## Ethics Component
-Video
 
 # Micro Sprint 2 (MS2)
 
 ### Objective
 
 ## MS2 Deliverables
-
-## Contribution Tracking
-
-**Daniela Espinosa's contributions**
-* xx
-
-**Miguel Gomez's contributions**
-* xx
-
-**Pablo Ortega's contributions**
-* xx
-
-**Daniel Pedroza's contributions**
-* xx
-
-**David Perez's contributions**
-* xx
-
-**Santiago Sinisterra's contributions**
-* xx
-
-## Ethics Component
-Video
 
 
 # Micro Sprint 3 (MS3)
@@ -75,30 +30,6 @@ Video
 
 ## MS3 Deliverables
 
-## Contribution Tracking
-
-**Daniela Espinosa's contributions**
-* xx
-
-**Miguel Gomez's contributions**
-* xx
-
-**Pablo Ortega's contributions**
-* xx
-
-**Daniel Pedroza's contributions**
-* xx
-
-**David Perez's contributions**
-* xx
-
-**Santiago Sinisterra's contributions**
-* xx
-
-## Ethics Component
-Video
-
-
 
 # Micro Sprint 4 (MS4)
 
@@ -106,7 +37,8 @@ Video
 
 ## MS4 Deliverables
 
-## Contribution Tracking
+
+# Contribution Tracking
 
 **Daniela Espinosa's contributions**
 * xx
@@ -126,6 +58,6 @@ Video
 **Santiago Sinisterra's contributions**
 * xx
 
-## Ethics Component
+# Ethics Component
 Video
 
