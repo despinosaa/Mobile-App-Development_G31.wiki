@@ -78,6 +78,8 @@ Explore different methods for collecting and analyzing data from a context, and 
 **Daniela Espinosa - Campus Marketplace / Bartering App**
 - [Complete Situations](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/4_Complete_Situations/Situations_Marketplace.pdf)
 
+**Miguel Gomez - Campus Favors / Errands App**
+[Situations_favors.pdf](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/4_Complete_Situations/Situations_favors.pdf)
 
 ### 5. **Journey Maps**:
    - Create at least 2 journey maps based on the observational methodologies from O1.
