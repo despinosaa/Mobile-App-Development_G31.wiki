@@ -35,6 +35,7 @@ Explore different methods for collecting and analyzing data from a context, and 
 
 ### 2. **Interview Structure**:
    - Document the interview questions and their purposes (e.g., understanding the interviewee, identifying problems).
+**Miguel Gomez** - Campues Favor/Errands Application [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?tab=t.0#heading=h.7n0k3videsv)
 **Santiago Sinisterra - Campus Interactive Map Application**
 [Interview questions and purpose](https://docs.google.com/document/d/1SUpFGspPP0ZeKtv_WH6Z4PpYtT4hGiEUCPXQTwMjxvQ/edit?usp=sharing)
 
