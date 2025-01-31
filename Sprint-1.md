@@ -40,10 +40,10 @@ Explore different methods for collecting and analyzing data from a context, and 
 - [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?tab=t.0#heading=h.7n0k3videsv)
 
 **Santiago Sinisterra - Campus Interactive Map Application**
-- [Interview questions and purpose](https://docs.google.com/document/d/1SUpFGspPP0ZeKtv_WH6Z4PpYtT4hGiEUCPXQTwMjxvQ/edit?usp=sharing)
+- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-template-Campus-Interactive-Map)
 
 **David Pérez - Campus Interactive Map Application**
-- [Interview questions and purpose](https://docs.google.com/document/d/1SUpFGspPP0ZeKtv_WH6Z4PpYtT4hGiEUCPXQTwMjxvQ/edit?usp=sharing)
+- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-template-Campus-Interactive-Map)
 
 **Daniel Pedroza - Campus Favor/Errands Application**
 - [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?usp=sharing)
