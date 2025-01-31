@@ -131,7 +131,6 @@ Explore different methods for collecting and analyzing data from a context, and 
 
 
 **Pablo Ortega - University Chores Tracking App**
-# University Chore Tracking App – Complete Situations
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|------|------|------|------|
