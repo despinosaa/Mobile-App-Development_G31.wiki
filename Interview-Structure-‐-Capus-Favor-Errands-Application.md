@@ -80,9 +80,9 @@
 
 ---
 
-## Mentorship and Knowledge Sharing
+## Private lessons and Knowledge Sharing
 ### Questions:
-7.1 Have you ever taken mentorships for any class?  
+7.1 Have you ever taken private lessons for any class?  
 7.2 If yes, how was your experience? Did you face any issues?  
 7.3 If not, why haven’t you used mentorship services?  
 
