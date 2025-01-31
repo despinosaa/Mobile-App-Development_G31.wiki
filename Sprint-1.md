@@ -29,7 +29,7 @@ Explore different methods for collecting and analyzing data from a context, and 
 ### 1. **Problem List**:
    - Include the 4 selected problems from O1.
 * Campus Interactive Map Application: Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study. Likewise accesibility routes or present ramps are not known by newcomers with dissabilities. And events occuring in the campus are usually numerous but not advertised.
-* Chore tracking: 
+* Chore tracking: This app simplifies chore management by allowing users to assign, track, and schedule tasks efficiently. It helps students or teams stay organized, ensuring chores are evenly distributed and completed on time. With reminders, progress tracking, and reward systems, it reduces conflicts and keeps everyone accountable.
 * Favours: 
 * Campus Marketplace: Students often struggle to find affordable academic resources like textbooks, calculators, and lab equipment, while many end up with unused materials after completing their courses. Existing solutions, such as social media groups, lack organization and reliability. This app provides a dedicated university marketplace where students can easily buy, sell, or rent academic materials, ensuring trust through user ratings and well-structured categories.
 
