@@ -87,6 +87,6 @@
 7.3 If not, why haven’t you used mentorship services?  
 
 ### Purpose:
-- **7.1** Identify familiarity with mentorship programs.  
+- **7.1** Identify familiarity with private lessons programs.  
 - **7.2** Understand past experiences and potential challenges.  
 - **7.3** Explore barriers to participation.  
