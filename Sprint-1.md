@@ -84,7 +84,7 @@ Explore different methods for collecting and analyzing data from a context, and 
    - Detail the brainstorming process and the derived solutions.
    - Ensure the solutions are grounded in the interviews, situations, and journey maps.  
 
-![Brain Storming](https://github.com/user-attachments/assets/46abe2c1-5ac7-408b-a914-5bb44517edb6)
+![Brain Storming (1)](https://github.com/user-attachments/assets/c9445011-f36e-414a-9670-1b643cfdadc4)
 
 #### 7. **Prototype Video**:
    - Upload a video showcasing the solution prototype.
