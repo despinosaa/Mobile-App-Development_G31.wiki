@@ -82,7 +82,11 @@ Explore different methods for collecting and analyzing data from a context, and 
 ### 5. **Journey Maps**:
    - Create at least 2 journey maps based on the observational methodologies from O1.
    - Include images, sketches, and other visual aids.
+
+**User Asking for a Favor:**
 ![image](https://github.com/user-attachments/assets/a8b8c3f1-69d8-4d2b-bffe-9ce796543ac5)
+
+**User realizing a Favor:**
 ![image](https://github.com/user-attachments/assets/87e531d4-ece5-4e6c-89d9-160ddcaf5428)
 
 
