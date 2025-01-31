@@ -35,12 +35,19 @@ Explore different methods for collecting and analyzing data from a context, and 
 
 ### 2. **Interview Structure**:
    - Document the interview questions and their purposes (e.g., understanding the interviewee, identifying problems).
-**Miguel Gomez** - Campues Favor/Errands Application [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?tab=t.0#heading=h.7n0k3videsv)
-**Santiago Sinisterra - Campus Interactive Map Application**
-[Interview questions and purpose](https://docs.google.com/document/d/1SUpFGspPP0ZeKtv_WH6Z4PpYtT4hGiEUCPXQTwMjxvQ/edit?usp=sharing)
-**Daniel Pedroza** - Campus Favor/Errands Application [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?usp=sharing)
 
-   - Ensure each team member conducts at least one interview.
+**Miguel Gomez- Campues Favor/Errands Application**
+- [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?tab=t.0#heading=h.7n0k3videsv)
+
+**Santiago Sinisterra - Campus Interactive Map Application**
+- [Interview questions and purpose](https://docs.google.com/document/d/1SUpFGspPP0ZeKtv_WH6Z4PpYtT4hGiEUCPXQTwMjxvQ/edit?usp=sharing)
+
+**Daniel Pedroza - Campus Favor/Errands Application**
+- [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?usp=sharing)
+
+**Daniela Espinosa - Campus Marketplace/Bartering App**
+- [Interview questions and purpose](Sprint1/MS2/Documents/2_Interview_Structure/Questions_And_Purposes_Marketplace.pdf)
+
 
 ### 3. **Interview Summary**:
    - Provide a single audio file summarizing the key points of all interviews (max 5 minutes).
@@ -53,7 +60,7 @@ Explore different methods for collecting and analyzing data from a context, and 
 - [Interview audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/s_sinisterra_uniandes_edu_co/EWRtD7TRYCpLvfZ2upiLXbUBY1DlWLOCvTdx5j-x4uf1bg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1hYFHY)
 
 **Daniela Espinosa - Campus Marketplace / Bartering App**
-- [Interview transcript](Sprint1/MS2/Documents/MARKETPLACE_INTERVIEW_TRANSCRIPT.pdf)
+- [Interview transcript](Sprint1/MS2/Documents/3_Interview_Summary/Interview_Transcripts_Marketplace.pdf)
 
 **Daniel Pedroza - Campus Interactive Favors/Errand Application**
 - [Interview audio file](https://drive.google.com/file/d/1iwQjxNY0lIWoLn0ZdBih3Ud79BkRw9fc/view?usp=sharing)
