@@ -49,7 +49,7 @@ Explore different methods for collecting and analyzing data from a context, and 
 - [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?usp=sharing)
 
 **Daniela Espinosa - Campus Marketplace/Bartering App**
-- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/2_Interview_Structure/Questions_And_Purposes_Marketplace.pdf)
+- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/DOCUMENT-THE-INTERVIEW-QUESTIONS-AND-THEIR-PURPOSES-UNIVERSITY-MARKETPLACE---BARTERING-APP)
 
 **Pablo Ortega - University Chores Tracking App**
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/2_Interview_Structure/INTERVIEW%20QUESTIONS%20AND%20THEIR%20PURPOSES%20CHORE%20TRACKING.pdf)
