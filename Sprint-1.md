@@ -77,6 +77,7 @@ Explore different methods for collecting and analyzing data from a context, and 
 - [Interview audio file](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/3_Interview_Summary/Interview%20Transcript%20Chore%20App.pdf)
 
 ### 3.1 **Summary of all interviews**
+- [Summary of all interviews](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/3_Interview_Summary/allIterviewsCombined.mp3)
 
 ### 4. **Complete Situations**:
    - Identify 4 complete situations per interview using the "What, How, Why" methodology.
