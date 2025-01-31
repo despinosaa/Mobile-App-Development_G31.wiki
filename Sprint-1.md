@@ -75,6 +75,16 @@ Explore different methods for collecting and analyzing data from a context, and 
 ### 4. **Complete Situations**:
    - Identify 4 complete situations per interview using the "What, How, Why" methodology.
 
+**Daniel Pedroza - Campus Favors / Errands App** 
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| **Asking for favors** | The interviewee asks for favors occasionally, mostly for food or academic help. | She starts by checking on her friends (e.g., asking how they are) before requesting a favor directly. | She feels comfortable asking close friends but uncomfortable with acquaintances. She prefers to maintain trust in friendships. | A student in her 8th semester who relies on a close social circle for small but important tasks. |
+| **Receiving favor requests** | Friends don’t ask her for favors often, maybe once a month. | She sometimes declines if she’s busy, like being in class, but generally tries to accept. | She values time management and only helps when she can. She does not expect anything in return. | A pragmatic student who is willing to help but prioritizes personal commitments. |
+| **Trust in the Uniandes community** | She does not trust the Uniandes community and is uncomfortable doing favors for strangers. | She refuses to help unknown people, citing lack of knowledge about their intentions. | She fears wasting her time or being taken advantage of. | A cautious and independent student who prioritizes safety and efficiency. |
+| **Motivation for doing favors for strangers** | She would only do favors for strangers if she is paid. | She clearly states that money would change her mind. | Payment compensates for the time and effort required to help someone she doesn’t know. | A student who sees personal benefit as a key factor in helping people outside her social circle. |
+
+
 **Santiago Sinisterra - Campus Interactive Map Application**
 
 | Situation | What?                                                                                                                                                        | How?                                                                                                                               | Why?                                                                                                                                          | Who?                                                       |
