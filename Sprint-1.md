@@ -162,8 +162,7 @@ Here is the 5 minutes of summary that includes all the interviews that we made.
 ![Brain Storming (1)](https://github.com/user-attachments/assets/c9445011-f36e-414a-9670-1b643cfdadc4)
 
 #### 7. **Prototype Video**:
-   - Upload a video showcasing the solution prototype.
-   - Provide evidence of contributions from all team members.
+- [Video link](https://youtu.be/B-Y7db13SDg)
 
 
 # Micro Sprint 3 (MS3)
