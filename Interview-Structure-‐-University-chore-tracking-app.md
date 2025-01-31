@@ -1,5 +1,3 @@
-# **Interview Format - Chore Tracking App**
-
 ## **Introduction**
 Hi! We're looking to gather feedback on a new app idea designed to help students track their chores.  
 The app would feature an **interactive calendar and task list**, allowing students to **plan, execute, and stay accountable** for their responsibilities.  
