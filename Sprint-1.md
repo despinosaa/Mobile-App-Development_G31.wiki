@@ -29,9 +29,9 @@ Explore different methods for collecting and analyzing data from a context, and 
 ### 1. **Problem List**:
    - Include the 4 selected problems from O1.
 * Campus Interactive Map Application: Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study. Likewise accesibility routes or present ramps are not known by newcomers with dissabilities. And events occuring in the campus are usually numerous but not advertised.
-* Chore tracking:
-* Favours:
-* Tutors:
+* Chore tracking: 
+* Favours: 
+* Marketplace: 
 
 ### 2. **Interview Structure**:
    - Document the interview questions and their purposes (e.g., understanding the interviewee, identifying problems).
