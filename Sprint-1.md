@@ -51,6 +51,8 @@ Explore different methods for collecting and analyzing data from a context, and 
 **Daniela Espinosa - Campus Marketplace/Bartering App**
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/2_Interview_Structure/Questions_And_Purposes_Marketplace.pdf)
 
+**Pablo Ortega - University Chores Tracking App**
+- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/2_Interview_Structure/INTERVIEW%20QUESTIONS%20AND%20THEIR%20PURPOSES%20CHORE%20TRACKING.pdf)
 
 ### 3. **Interview Summary**:
    - Provide a single audio file summarizing the key points of all interviews (max 5 minutes).
@@ -70,6 +72,9 @@ Explore different methods for collecting and analyzing data from a context, and 
 
 **Daniel Pedroza - Campus Interactive Favors/Errand Application**
 - [Interview audio file](https://drive.google.com/file/d/1iwQjxNY0lIWoLn0ZdBih3Ud79BkRw9fc/view?usp=sharing)
+
+**Pablo Ortega - University Chores Tracking App**
+- [Interview audio file](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/3_Interview_Summary/Interview%20Transcript%20Chore%20App.pdf)
 
 
 ### 4. **Complete Situations**:
