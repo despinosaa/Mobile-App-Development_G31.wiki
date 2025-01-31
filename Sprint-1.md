@@ -51,8 +51,14 @@ Explore different methods for collecting and analyzing data from a context, and 
 **Santiago Sinisterra - Campus Interactive Map Application**
 - [Interview audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/s_sinisterra_uniandes_edu_co/EWRtD7TRYCpLvfZ2upiLXbUBY1DlWLOCvTdx5j-x4uf1bg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1hYFHY)
 
+**Daniela Espinosa - Campus Marketplace / Bartering App**
+- [Interview transcript](Sprint1/MS2/Documents/MARKETPLACE INTERVIEW TRANSCRIPT.pdf)
+
+
 ### 4. **Complete Situations**:
    - Identify 4 complete situations per interview using the "What, How, Why" methodology.
+
+
 
 ### 5. **Journey Maps**:
    - Create at least 2 journey maps based on the observational methodologies from O1.
