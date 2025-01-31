@@ -130,6 +130,18 @@ Explore different methods for collecting and analyzing data from a context, and 
 | **4** | The interviewee shares their opinion on a potential bartering system for academic materials. | They are skeptical about the idea, mentioning that it could add unnecessary complexity and lead to misunderstandings. Their response suggests a preference for straightforward transactions. | They believe that a money-based system is more practical and easier to manage. They may have encountered or heard of issues with bartering systems in other contexts. | A pragmatic student who values efficiency and clarity in transactions, preferring simple and direct ways to acquire resources. |
 
 
+**Pablo Ortega - University Chores Tracking App**
+# University Chore Tracking App – Complete Situations
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|------|------|------|------|
+| 1. Many students are struggling to keep up with personal chores and responsibilities. | They are stressed and sleep-deprived. Some are getting bad grades. | They have a lot of academic responsibilities and social life, often forgetting or delaying them. | Managing responsibilities is overwhelming when balancing studies and social activities. | University students. |
+| 2. Many students are not using or sticking with task management apps. | They find apps too complex, time-consuming, or unnecessary. | If the app feels like extra work, students won’t use it, reducing its effectiveness. | Simplicity and ease of use are key for adoption. | Students who prefer simple, intuitive task management methods. |
+| 3. Forgetting chores leads to last-minute rushing or conflicts. | Students procrastinate, avoid tasks, or rely on reminders from classmates. | Causes bad grades and fights in group projects. | Poor task management can strain relationships and academic performance. | Students in dorms or shared apartments who have communal responsibilities. |
+| 4. Features like app integration and automation could improve usability. | If the app syncs with Google Calendar or allows quick task input, students may use it more. | Reduces friction in adopting the app and makes it feel like part of their existing routine. | Seamless integration enhances usability and encourages consistent use. | Students who already use digital tools for organization. |
+
+
+
 ### 5. **Journey Maps**:
    - Create at least 2 journey maps based on the observational methodologies from O1.
    - Include images, sketches, and other visual aids.
