@@ -28,16 +28,23 @@ Explore different methods for collecting and analyzing data from a context, and 
 ## MS2 Deliverables
 ### 1. **Problem List**:
    - Include the 4 selected problems from O1.
+* Campus Interactive Map Application: Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study. Likewise accesibility routes or present ramps are not known by newcomers with dissabilities. And events occuring in the campus are usually numerous but not advertised.
+* Chore tracking:
+* Favours:
+* Tutors:
 
 ### 2. **Interview Structure**:
    - Document the interview questions and their purposes (e.g., understanding the interviewee, identifying problems).
+**Santiago Sinisterra - Campus Interactive Map Application**
+[Interview questions and purpose](https://docs.google.com/document/d/1SUpFGspPP0ZeKtv_WH6Z4PpYtT4hGiEUCPXQTwMjxvQ/edit?usp=sharing)
+
    - Ensure each team member conducts at least one interview.
 
 ### 3. **Interview Summary**:
    - Provide a single audio file summarizing the key points of all interviews (max 5 minutes).
    - Link full audio files or transcripts for each interview in the wiki.
 
-#### Santiago Sinisterra
+**Santiago Sinisterra - Campus Interactive Map Application**
 - [Interview audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/s_sinisterra_uniandes_edu_co/EWRtD7TRYCpLvfZ2upiLXbUBY1DlWLOCvTdx5j-x4uf1bg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1hYFHY)
 
 ### 4. **Complete Situations**:
