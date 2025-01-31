@@ -72,6 +72,8 @@ Explore different methods for collecting and analyzing data from a context, and 
 ### 4. **Complete Situations**:
    - Identify 4 complete situations per interview using the "What, How, Why" methodology.
 
+**Daniela Espinosa - Campus Marketplace / Bartering App**
+- [Complete Situations](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/4_Complete_Situations/Situations_Marketplace.pdf)
 
 
 ### 5. **Journey Maps**:
