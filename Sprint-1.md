@@ -44,6 +44,9 @@ Explore different methods for collecting and analyzing data from a context, and 
    - Provide a single audio file summarizing the key points of all interviews (max 5 minutes).
    - Link full audio files or transcripts for each interview in the wiki.
 
+**Miguel Gómez - Campus Interactive Favors/Errand Application**
+- [Interview audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_gomezc123_uniandes_edu_co/EW2-is2hK4hKq_0yZkSGfdMBbC1XnoLtWDKotAi6Y9mqKA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=p8DLjz)
+
 **Santiago Sinisterra - Campus Interactive Map Application**
 - [Interview audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/s_sinisterra_uniandes_edu_co/EWRtD7TRYCpLvfZ2upiLXbUBY1DlWLOCvTdx5j-x4uf1bg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1hYFHY)
 
