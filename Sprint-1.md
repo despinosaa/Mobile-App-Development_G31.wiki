@@ -26,29 +26,32 @@ Identify real problems that could be solved with a software system that (i) uses
 Explore different methods for collecting and analyzing data from a context, and analyze constraints and motivational elements that impact design decisions.
 
 ## MS2 Deliverables
-1. **Problem List**:
+### 1. **Problem List**:
    - Include the 4 selected problems from O1.
 
-2. **Interview Structure**:
+### 2. **Interview Structure**:
    - Document the interview questions and their purposes (e.g., understanding the interviewee, identifying problems).
    - Ensure each team member conducts at least one interview.
 
-3. **Interview Summary**:
+### 3. **Interview Summary**:
    - Provide a single audio file summarizing the key points of all interviews (max 5 minutes).
    - Link full audio files or transcripts for each interview in the wiki.
 
-4. **Complete Situations**:
+#### Santiago Sinisterra
+- [Interview audio file](https://uniandes-my.sharepoint.com/:u:/g/personal/s_sinisterra_uniandes_edu_co/EWRtD7TRYCpLvfZ2upiLXbUBY1DlWLOCvTdx5j-x4uf1bg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1hYFHY)
+
+### 4. **Complete Situations**:
    - Identify 4 complete situations per interview using the "What, How, Why" methodology.
 
-5. **Journey Maps**:
+### 5. **Journey Maps**:
    - Create at least 2 journey maps based on the observational methodologies from O1.
    - Include images, sketches, and other visual aids.
 
-6. **Brainstorming Description**:
+### 6. **Brainstorming Description**:
    - Detail the brainstorming process and the derived solutions.
    - Ensure the solutions are grounded in the interviews, situations, and journey maps.
 
-7. **Prototype Video**:
+#### 7. **Prototype Video**:
    - Upload a video showcasing the solution prototype.
    - Provide evidence of contributions from all team members.
 
