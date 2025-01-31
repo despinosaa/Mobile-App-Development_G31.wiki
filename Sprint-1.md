@@ -37,7 +37,7 @@ Explore different methods for collecting and analyzing data from a context, and 
    - Document the interview questions and their purposes (e.g., understanding the interviewee, identifying problems).
 
 **Miguel Gomez- Campues Favor/Errands Application**
-- [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?tab=t.0#heading=h.7n0k3videsv)
+- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Structure-‐-Capus-Favor-Errands-Application)
 
 **Santiago Sinisterra - Campus Interactive Map Application**
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-template-Campus-Interactive-Map)
@@ -46,13 +46,13 @@ Explore different methods for collecting and analyzing data from a context, and 
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-template-Campus-Interactive-Map)
 
 **Daniel Pedroza - Campus Favor/Errands Application**
-- [Interview questions and purpose](https://docs.google.com/document/d/1O5ZFyMynxYMifu1sUwor2yGC3YbU-u87k6foFlacaJY/edit?usp=sharing)
+- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Structure-‐-Capus-Favor-Errands-Application)
 
 **Daniela Espinosa - Campus Marketplace/Bartering App**
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/DOCUMENT-THE-INTERVIEW-QUESTIONS-AND-THEIR-PURPOSES-UNIVERSITY-MARKETPLACE---BARTERING-APP)
 
 **Pablo Ortega - University Chores Tracking App**
-- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/2_Interview_Structure/INTERVIEW%20QUESTIONS%20AND%20THEIR%20PURPOSES%20CHORE%20TRACKING.pdf)
+- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Structure-‐-University-chore-tracking-app)
 
 ### 3. **Interview Summary**:
    - Provide a single audio file summarizing the key points of all interviews (max 5 minutes).
