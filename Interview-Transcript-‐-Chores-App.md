@@ -1,5 +1,3 @@
-# Interview Transcript - Chores App
-
 **Student:** Antonio Muñoz Arcieri  
 **Interviewer:**  
 
