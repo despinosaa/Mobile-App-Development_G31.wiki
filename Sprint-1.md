@@ -72,13 +72,13 @@ Here is the 5 minutes of summary that includes all the interviews that we made.
 - [Interview audio file](https://drive.google.com/file/d/1exw9qkJZorWAV-RbB6-3IACoIZjrZGHA/view?usp=sharing)
 
 **Daniela Espinosa - Campus Marketplace / Bartering App**
-- [Interview transcript](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/3_Interview_Summary/Interview_Transcripts_Marketplace.pdf)
+- [Interview transcript](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/INTERVIEW-TRANSCRIPT-%E2%80%90-UNIVERSITY-MARKETPLACE---BARTERING-APP)
 
 **Daniel Pedroza - Campus Interactive Favors/Errand Application**
 - [Interview audio file](https://drive.google.com/file/d/1iwQjxNY0lIWoLn0ZdBih3Ud79BkRw9fc/view?usp=sharing)
 
 **Pablo Ortega - University Chores Tracking App**
-- [Interview audio file](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/3_Interview_Summary/Interview%20Transcript%20Chore%20App.pdf)
+- [Interview audio file](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Transcript-%E2%80%90-Chores-App)
 
 
 ### 4. **Complete Situations**:
