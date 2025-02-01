@@ -160,7 +160,7 @@ Here is the 5 minutes of summary that includes all the interviews that we made.
 
 #### 7. **Prototype Video**:
 
-Because the video file was too large, we uploaded it to YouTube. Here’s the link: https://youtu.be/B-Y7db13SDg
+Because the video file was too large, we uploaded it to YouTube. Here’s the link: https://youtu.be/Z4lKuzIgIfo
 
 
 # Micro Sprint 3 (MS3)
