@@ -27,15 +27,14 @@ Explore different methods for collecting and analyzing data from a context, and 
 
 ## MS2 Deliverables
 ### 1. **Problem List**:
-   - Include the 4 selected problems from O1.
+
 * Campus Interactive Map Application: Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study. Likewise accesibility routes or present ramps are not known by newcomers with dissabilities. And events occuring in the campus are usually numerous but not advertised.
 * Chore tracking: This app simplifies chore management by allowing users to assign, track, and schedule tasks efficiently. It helps students or teams stay organized, ensuring chores are evenly distributed and completed on time. With reminders, progress tracking, and reward systems, it reduces conflicts and keeps everyone accountable.
 * Favours: Many university students struggle to keep up with personal and shared chores due to busy academic schedules, social commitments, and a lack of simple, effective task management tools. Traditional chore tracking methods are often forgotten, lead to last-minute rushing, conflicts in shared living spaces, and increased stress. Existing task management apps feel complex or like extra work, making them difficult to stick with. A well-integrated, intuitive chore tracking app can help students stay organized, reduce friction in task management, and improve accountability in both personal and communal responsibilities.
 * Campus Marketplace: Students often struggle to find affordable academic resources like textbooks, calculators, and lab equipment, while many end up with unused materials after completing their courses. Existing solutions, such as social media groups, lack organization and reliability. This app provides a dedicated university marketplace where students can easily buy, sell, or rent academic materials, ensuring trust through user ratings and well-structured categories.
 
 ### 2. **Interview Structure**:
-   - Document the interview questions and their purposes (e.g., understanding the interviewee, identifying problems).
-
+  
 **Miguel Gomez- Campues Favor/Errands Application**
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Structure-‐-Capus-Favor-Errands-Application)
 
@@ -54,9 +53,14 @@ Explore different methods for collecting and analyzing data from a context, and 
 **Pablo Ortega - University Chores Tracking App**
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Structure-‐-University-chore-tracking-app)
 
+
 ### 3. **Interview Summary**:
-   - Provide a single audio file summarizing the key points of all interviews (max 5 minutes).
-   - Link full audio files or transcripts for each interview in the wiki.
+
+Here is the 5 minutes of summary that includes all the interviews that we made.
+- [Summary of all interviews](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/3_Interview_Summary/allIterviewsCombined.mp3)
+
+
+**Interviews:**
 
 **Miguel Gómez - Campus Interactive Favors/Errand Application**
 - [Interview audio file](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_gomezc123_uniandes_edu_co/EW2-is2hK4hKq_0yZkSGfdMBbC1XnoLtWDKotAi6Y9mqKA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=p8DLjz)
@@ -76,13 +80,9 @@ Explore different methods for collecting and analyzing data from a context, and 
 **Pablo Ortega - University Chores Tracking App**
 - [Interview audio file](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/3_Interview_Summary/Interview%20Transcript%20Chore%20App.pdf)
 
-### 3.1 **Summary of all interviews**
-Here is the 5 minutes of summary that includes all the interviews that we made.
-- [Summary of all interviews](https://github.com/despinosaa/Mobile-App-Development_G31/blob/main/Sprint1/MS2/Documents/3_Interview_Summary/allIterviewsCombined.mp3)
 
 ### 4. **Complete Situations**:
-   - Identify 4 complete situations per interview using the "What, How, Why" methodology.
-
+   
 **Miguel Gomez - Campus Favors / Errands App** 
 
 | **What?** | **How?** | **Why?** | **Who?** |
@@ -145,9 +145,7 @@ Here is the 5 minutes of summary that includes all the interviews that we made.
 
 
 ### 5. **Journey Maps**:
-   - Create at least 2 journey maps based on the observational methodologies from O1.
-   - Include images, sketches, and other visual aids.
-
+ 
 **User Asking for a Favor:**
 ![image](https://github.com/user-attachments/assets/a8b8c3f1-69d8-4d2b-bffe-9ce796543ac5)
 
@@ -156,13 +154,13 @@ Here is the 5 minutes of summary that includes all the interviews that we made.
 
 
 ### 6. **Brainstorming Description**:
-   - Detail the brainstorming process and the derived solutions.
-   - Ensure the solutions are grounded in the interviews, situations, and journey maps.  
 
 ![Brain Storming (1)](https://github.com/user-attachments/assets/c9445011-f36e-414a-9670-1b643cfdadc4)
 
+
 #### 7. **Prototype Video**:
-- [Video link](https://youtu.be/B-Y7db13SDg)
+
+Because the video file was too large, we uploaded it to YouTube. Here’s the link: https://youtu.be/B-Y7db13SDg
 
 
 # Micro Sprint 3 (MS3)
