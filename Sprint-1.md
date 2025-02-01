@@ -78,7 +78,7 @@ Here is the 5 minutes of summary that includes all the interviews that we made.
 - [Interview audio file](https://drive.google.com/file/d/1iwQjxNY0lIWoLn0ZdBih3Ud79BkRw9fc/view?usp=sharing)
 
 **Pablo Ortega - University Chores Tracking App**
-- [Interview audio file](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Transcript-%E2%80%90-Chores-App)
+- [Interview transcript](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Transcript-%E2%80%90-Chores-App)
 
 
 ### 4. **Complete Situations**:
