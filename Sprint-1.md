@@ -48,7 +48,7 @@ Explore different methods for collecting and analyzing data from a context, and 
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Structure-‐-Capus-Favor-Errands-Application)
 
 **Daniela Espinosa - Campus Marketplace/Bartering App**
-- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/DOCUMENT-THE-INTERVIEW-QUESTIONS-AND-THEIR-PURPOSES-UNIVERSITY-MARKETPLACE---BARTERING-APP)
+- [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/QUESTIONS-AND-PURPOSES-UNIVERSITY-MARKETPLACE)
 
 **Pablo Ortega - University Chores Tracking App**
 - [Interview questions and purpose](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Interview-Structure-‐-University-chore-tracking-app)
