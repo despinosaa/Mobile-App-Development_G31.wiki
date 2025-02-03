@@ -167,6 +167,14 @@ Because the video file was too large, we uploaded it to YouTube. Here’s the li
 ### 1. Brainstorming proces
 You must deliver a thorough explanation and evidence of your brainstorming process. You must describe your process and list the ideas derived from it. Include evidence (e.g., screenshots) of this task and apply the concepts taught in class. 
 
+For the brainstorming session we decided to begin with the features of the app, considering which features could be included in our app considering its intended purpose. To which is to be highlightedthe main features: Publishing an errand, posting a favour and running an errand, with complementary features such as favor categories or rating an errand
+
+Taking all the possible features, we filtered the ones that we considered relevant to our solution and started organizing the necessary screens to apply the application features. We thought about how to be able to facilitate the experience and minimize the number of screens to the necessary amount, while including between each screen the coherent features. 
+
+With the screen considered we realized the initial sketch of the screens we discussed, where we debated about how the navigation could work, and how the User Interface could be made taking into consideration the User Experience. 
+
+Finally, we considered between all the elaborated products which monetization methods could be applied. 
+
 ### 2. Decision  process
 You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class. 
 
