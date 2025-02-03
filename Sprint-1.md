@@ -202,7 +202,7 @@ You must identify 3 personas following the guidelines explained in the C2 worksh
 ![Persona_pide](https://github.com/user-attachments/assets/78b31cde-de65-4b28-9d42-bb91685fb19e)
 
 **Persona that accept favor requests:**
-![Persona_acepta](https://github.com/user-attachments/assets/5ff6794c-59e4-41f9-8b54-4b94dea604e0)
+![Persona_acepta](https://github.com/user-attachments/assets/67ac79f6-ca00-4e2a-89df-b09f7aae8641)
 
 ### 5. Solution 
 You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved. 
