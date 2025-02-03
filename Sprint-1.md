@@ -191,6 +191,8 @@ You must deliver 5 empathy maps. Remember that each empathy map should correspon
 **Empathy map for user that accepts purchase requests:*
 ![image](https://github.com/user-attachments/assets/c146c2b8-134c-4b91-b9dd-58ec39860c9e)
 
+**Empathy map for users that want to give private clases**
+![image](https://github.com/user-attachments/assets/ef2bc193-9b96-41c4-a9b0-3c5a46016ab6)
 
 ### 4. Personas
 You must identify 3 personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course.
