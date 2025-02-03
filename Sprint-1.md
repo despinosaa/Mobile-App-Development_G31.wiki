@@ -173,6 +173,14 @@ You must explain the decision process based on what you have learned to select o
 ### 3. Empathy maps
 You must deliver 5 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course. 
 
+**Empathy map for users that post purchase resquests:**
+![image](https://github.com/user-attachments/assets/6993f559-5f7b-49e0-972a-88f702c81710)
+
+
+**Empathy map for users that post favor resquests:**
+![image](https://github.com/user-attachments/assets/30094d80-ea35-4bcc-9592-a123fddd26b2)
+
+
 ### 4. Personas
 You must identify 3 personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course.
 
