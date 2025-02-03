@@ -164,15 +164,35 @@ Because the video file was too large, we uploaded it to YouTube. Here’s the li
 
 ## MS3 Deliverables
 
-[Max 1 point] You must deliver a thorough explanation and evidence of your brainstorming process. You must describe your process and list the ideas derived from it. Include evidence (e.g., screenshots) of this task and apply the concepts taught in class. 
+### 1. Brainstorming proces
+You must deliver a thorough explanation and evidence of your brainstorming process. You must describe your process and list the ideas derived from it. Include evidence (e.g., screenshots) of this task and apply the concepts taught in class. 
 
-[Max 1 point] You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class. 
+### 2. Decision  process
+You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class. 
 
-[Max 2 points] You must deliver 5 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course. 
+### 3. Empathy maps
+You must deliver 5 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course. 
 
-[Max 3 points] You must identify 3 personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course. 
+### 4. Personas
+You must identify 3 personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course. 
 
-[Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved. 
+### 5. Solution 
+You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved. 
+
+SeneFavores is a mobile app designed for university students to request, offer, and complete favors efficiently while providing a structured reward system.  
+
+**How It Works:**
+1. Posting a Favor: Students submit requests with details (e.g., "Pick up my book from the library" or "Math tutoring for 30 minutes") and set a monetary reward.  
+2. Accepting Favors: Other students can browse and accept tasks that fit their availability and interests.  
+3. Secure Transactions: Payments are handled through the app, ensuring reliability.  
+4. Rating & Verification: Users rate each other after completing tasks, building trust within the community.  
+
+**Why This Works:**
+- Provides financial or practical motivation for students to complete favors.
+- Removes the awkwardness of asking for help directly.    
+- Uses free time effectively, turning downtime into productivity.  
+- Creates a structured and trustworthy system for campus assistance.  
+
 
  
 
