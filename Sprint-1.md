@@ -204,6 +204,10 @@ You must identify 3 personas following the guidelines explained in the C2 worksh
 **Persona that accept favor requests:**
 ![Persona_acepta](https://github.com/user-attachments/assets/67ac79f6-ca00-4e2a-89df-b09f7aae8641)
 
+**Persona that accepts the tutoring requests:**
+![Moviles](https://github.com/user-attachments/assets/289c6064-be24-40d7-872f-2fd85901fb36)
+
+
 ### 5. Solution 
 You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved. 
 
