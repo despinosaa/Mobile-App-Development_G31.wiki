@@ -181,11 +181,13 @@ You must explain the decision process based on what you have learned to select o
 ### 3. Empathy maps
 You must deliver 5 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course. 
 
-**Empathy map for users that post purchase resquests:**
+**Empathy map for users that post purchase requests:**
 ![image](https://github.com/user-attachments/assets/6993f559-5f7b-49e0-972a-88f702c81710)
 
+**Empathy map for users that accepts favor requests**
+![image](https://github.com/user-attachments/assets/0dfd7fe4-79fc-4def-a1a2-d1adf81a659b)
 
-**Empathy map for users that post favor resquests:**
+**Empathy map for users that post favor requests:**
 ![image](https://github.com/user-attachments/assets/30094d80-ea35-4bcc-9592-a123fddd26b2)
 
 **Empathy map for user that accepts purchase requests:*
