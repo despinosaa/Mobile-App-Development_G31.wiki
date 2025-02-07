@@ -165,7 +165,6 @@ Because the video file was too large, we uploaded it to YouTube. Here’s the li
 ## MS3 Deliverables
 
 ### 1. Brainstorming proces
-You must deliver a thorough explanation and evidence of your brainstorming process. You must describe your process and list the ideas derived from it. Include evidence (e.g., screenshots) of this task and apply the concepts taught in class. 
 
 For the brainstorming session we decided to begin with the features of the app, considering which features could be included in our app considering its intended purpose. To which is to be highlightedthe main features: Publishing an errand, posting a favour and running an errand, with complementary features such as favor categories or rating an errand
 
@@ -176,42 +175,54 @@ With the screen considered we realized the initial sketch of the screens we disc
 Finally, we considered between all the elaborated products which monetization methods could be applied. 
 
 ### 2. Decision  process
-You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class. 
+To determine the best idea for our semester project, we applied a convergent and divergent thinking strategy to explore multiple possibilities and systematically narrow down our choice. Initially, we brainstormed various ideas (divergence), then evaluated each based on feasibility, uniqueness, and potential impact (convergence).
+
+* Chores App – We eliminated this idea because it lacked a strong differentiating factor. There are already many general task-assistance apps, making it difficult to stand out.
+
+* Campus Map App – While useful, its primary audience would be first-year students, limiting its long-term value. Additionally, the development complexity was high compared to the expected benefits.
+
+* Campus Marketplace – This idea would mainly serve students in specific fields, such as architecture, where physical materials are frequently exchanged. Since it wouldn’t benefit the majority of students, we considered its impact too limited.
+
+* Favor Exchange App (Final Choice) – This idea stood out because it caters to all students, regardless of their field of study, making it widely applicable. It also combines multiple elements (favors, tutoring, errands), addressing various needs efficiently. Additionally, there are few university-oriented apps that provide a structured favor-exchange system, giving it a competitive edge.
 
 ### 3. Empathy maps
-You must deliver 5 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course. 
 
 **Empathy map for users that post purchase requests:**
+
 ![image](https://github.com/user-attachments/assets/6993f559-5f7b-49e0-972a-88f702c81710)
 
 **Empathy map for users that accepts favor requests**
+
 ![image](https://github.com/user-attachments/assets/0dfd7fe4-79fc-4def-a1a2-d1adf81a659b)
 
 **Empathy map for users that post favor requests:**
+
 ![image](https://github.com/user-attachments/assets/30094d80-ea35-4bcc-9592-a123fddd26b2)
 
 **Empathy map for user that accepts purchase requests:*
+
 ![image](https://github.com/user-attachments/assets/c146c2b8-134c-4b91-b9dd-58ec39860c9e)
 
 **Empathy map for users that want to give private clases**
+
 ![image](https://github.com/user-attachments/assets/b8a91009-6539-4df5-a92a-0ab022efd6a9)
 
 ### 4. Personas
-You must identify 3 personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course.
 
 **Persona that posts favor requests:**
 
 ![Persona_pide](https://github.com/user-attachments/assets/78b31cde-de65-4b28-9d42-bb91685fb19e)
 
 **Persona that accept favor requests:**
+
 ![Persona_acepta](https://github.com/user-attachments/assets/67ac79f6-ca00-4e2a-89df-b09f7aae8641)
 
 **Persona that accepts the tutoring requests:**
+
 ![Moviles](https://github.com/user-attachments/assets/289c6064-be24-40d7-872f-2fd85901fb36)
 
 
 ### 5. Solution 
-You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved. 
 
 SeneFavores is a mobile app designed for university students to request, offer, and complete favors efficiently while providing a structured reward system.  
 
