@@ -246,9 +246,29 @@ SeneFavores is a mobile app designed for university students to request, offer, 
 
 
 ### Objective
+Finish the first sprint and therefore the first challenge of the course. Work on the analytics engine and will define both functional and quality scenarios.
 
 ## MS4 Deliverables
 
+### 1. Problem Description and Proposed Solution
+
+**Problem Description**
+
+University students often struggle to request small favors, such as running errands, tutoring, or deliveries, due to social hesitation and a lack of structured solutions. They rely on personal networks, which can be unreliable and inconsistent. At the same time, many students have free time between classes and could complete these favors but lack a clear way to find them. The absence of a structured, university-specific platform results in inefficiencies and missed opportunities.
+
+**Proposed Solution**
+
+SeneFavores is a mobile platform that allows students to request, offer, and complete favors in a structured and rewarding way. Users can post requests, specify rewards, and find available helpers efficiently. With secure transactions, user ratings, and a tutoring section, the app eliminates the awkwardness of asking for help while ensuring reliability. By optimizing students' free time, SeneFavores fosters a collaborative and efficient campus community.
+
+### 2. Analytics Persona
+
+### 3. Problems-Alternative-Solutions (PAS) Diagram
+
+### 4. Context Canvas
+
+### 5. Business Questions
+
+### 6. VD Map
 
 
 # Contribution Tracking
