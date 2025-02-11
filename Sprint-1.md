@@ -294,26 +294,32 @@ Solution: “An App where you can ask for small favors such as this one in the c
 Problem: “I’m a music student and want to make a recording but need other students with certain skills for specific instruments to aid me”
 Alternative: “Go asking around for students if they know anyone with the skillsets that I search until I find everyone I need and start coordinating everything”
 Solution: “An App where you can post your profile as a musician, and post job offers for your musical needs”
+
 7.
 Problem: “I always miss important university deadlines (exam sign-ups, scholarship applications, etc.).”
 Alternative: “Manually check emails and university websites constantly, hoping I don’t miss anything.”
 Solution: “An app that automatically tracks deadlines for university-related tasks and sends personalized reminders or shows a calendar with dates for the student to check.”
+
 8.
 Problem: “I don’t know which elective courses to take, and the course descriptions don’t really help.”
 Alternative: “Ask senior students for recommendations or read reviews on random online forums.”
 Solution: “An app where students can leave reviews and ratings for courses and professors, helping others make informed decisions.”
+
 9.
 Problem: “I don’t know where I could study in the campus as a lot of places get crowded easily”
 Alternative: “Walk all throughout the campus to see if I can find somewhere available and comfortable.”
 Solution: “An app that provides real-time crowd density updates for various campus locations based on sensors or user check-ins.”
+
 10.
 Problem: “I want to attend interesting campus events, but I always find out about them too late.”
 Alternative: “Rely on posters around campus or university emails, which I might miss.”
 Solution: “An app that curates a personalized event feed based on interests and sends timely notifications for upcoming events.”
+
 11.  
 Problem: “I need to find someone to split the cost of a textbook or a software license with, but I don’t know who else needs it.”
 Alternative: “Ask around randomly or just buy it alone, spending more than necessary.”
 Solution: “A cost-sharing app where students can find others to split textbook or software costs.”
+
 12.
 Problem: “I need to practice for an upcoming exam, but I don’t have past exams or practice questions.”
 Alternative: “Search online or ask classmates, but I might not find reliable material.”
