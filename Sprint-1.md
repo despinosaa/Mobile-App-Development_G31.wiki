@@ -277,13 +277,12 @@ Solution: “Have an app of independent tutors where you can post your need and 
 
 3.
 Problem: “When I enter the university even though I got a tour I still get lost between building and get late to some classes”
-Alternative: “Check the maps between the buildings until I find a route or ask a worker in the campus”
-Solution: “An app where you can put your schedule and it guides you to the next classroom you need to go to”
+Alternative: “Check the maps between the buildings until I find a route or ask a worker in the campus”Solution: “An app where you can put your schedule and it guides you to the next classroom you need to go to”
 
 4. 
-Problem: “I always forget to do small stuff that has a long interval of time for its iterations. Such as having the car checked, taking medical checks, cleaning my fish’s tank, etc.”
-Alternative: “Use a calendar and manually input every single thing I need to do, and setting a new date every time I finish one of the chores”
-Solution: “An App that you set up once the chore you need to do and it will always re-schedule the times not only of when the chore has to be done, but dates to ask for availability before it’s time limit and such.”
+Problem: “I always have small problems in my life to which I could use the aid of someone, things such as picking stuff up or lending me a calculator, which don't demand much time but are still necessary”
+Alternative: “Ask all of these between my friends, having a high possibility that they can't aid me or get tired of my constant solicitations”
+Solution: “An App that let's you ask for any type of favor and allow a payment corresponding so that you will have someone to help you in the small inconviniences”
 
 5.
 Problem: “I forgot my things in the sports center, and I can’t go for them as I’m currently in class in the SD building”
