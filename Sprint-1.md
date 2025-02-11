@@ -261,12 +261,39 @@ University students often struggle to request small favors, such as running erra
 SeneFavores is a mobile platform that allows students to request, offer, and complete favors in a structured and rewarding way. Users can post requests, specify rewards, and find available helpers efficiently. With secure transactions, user ratings, and a tutoring section, the app eliminates the awkwardness of asking for help while ensuring reliability. By optimizing students' free time, SeneFavores fosters a collaborative and efficient campus community.
 
 ### 2. Analytics Persona
+![analytics_persona](https://github.com/user-attachments/assets/4fc6105d-a0a7-48cb-bc6c-0adba15fb8ab)
 
 ### 3. Problems-Alternative-Solutions (PAS) Diagram
 
 ### 4. Context Canvas
 
 ### 5. Business Questions
+
+**Type 1: Descriptive**
+
+1.	What are the most frequently requested favor categories?
+
+**Type 2: Diagnostic**
+
+2.	Why do certain favor categories receive more responses than others?
+3.	What factors influence students to accept or decline a task?
+4.	How does the time of day affect the availability of helpers?
+5.	Are users more likely to complete favors for monetary rewards or other incentives?
+
+**Type 3: Predictive**
+
+6.	What times of the semester see higher demand for tutoring favors?
+7.	Can we predict which favor types will have low fulfillment rates?
+8.	How likely is a user to return and request/offer another favor based on past interactions?
+
+**Type 4: Prescriptive**
+
+9.	What incentives should be introduced to encourage more participation?
+
+**Type 5: Outcome-Oriented**
+
+10.	How can the app maximize user retention and engagement over time?
+
 
 ### 6. VD Map
 
