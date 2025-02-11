@@ -265,6 +265,61 @@ SeneFavores is a mobile platform that allows students to request, offer, and com
 
 ### 3. Problems-Alternative-Solutions (PAS) Diagram
 
+1.
+Problem: “I don’t think I will be able to have lunch today as I have no time to get it between classes”
+Alternatives: “I will have to have lunch after all my classes, maybe buy an expensive snack in one of the vending machines nearby”
+Solution: “An app that asks for someone to bring you food wherever you are in the university by paying a small fee”
+
+2. 
+Problem: “I don’t know how to solve this problem of Design and Analysis of Algorithms, and it’s already somewhat late so the teacher and assistants don’t answer my doubts”
+Alternative: “Search through internet or ask AI to see if they can give an answer, without proper understanding”
+Solution: “Have an app of independent tutors where you can post your need and someone with the knowledge can come and help you adequately.”
+
+3.
+Problem: “When I enter the university even though I got a tour I still get lost between building and get late to some classes”
+Alternative: “Check the maps between the buildings until I find a route or ask a worker in the campus”
+Solution: “An app where you can put your schedule and it guides you to the next classroom you need to go to”
+
+4. 
+Problem: “I always forget to do small stuff that has a long interval of time for its iterations. Such as having the car checked, taking medical checks, cleaning my fish’s tank, etc.”
+Alternative: “Use a calendar and manually input every single thing I need to do, and setting a new date every time I finish one of the chores”
+Solution: “An App that you set up once the chore you need to do and it will always re-schedule the times not only of when the chore has to be done, but dates to ask for availability before it’s time limit and such.”
+
+5.
+Problem: “I forgot my things in the sports center, and I can’t go for them as I’m currently in class in the SD building”
+Alternative: “Ask throughout my friends to see if someone may be able to get the object for me”
+Solution: “An App where you can ask for small favors such as this one in the campus”
+
+6. 
+Problem: “I’m a music student and want to make a recording but need other students with certain skills for specific instruments to aid me”
+Alternative: “Go asking around for students if they know anyone with the skillsets that I search until I find everyone I need and start coordinating everything”
+Solution: “An App where you can post your profile as a musician, and post job offers for your musical needs”
+7.
+Problem: “I always miss important university deadlines (exam sign-ups, scholarship applications, etc.).”
+Alternative: “Manually check emails and university websites constantly, hoping I don’t miss anything.”
+Solution: “An app that automatically tracks deadlines for university-related tasks and sends personalized reminders or shows a calendar with dates for the student to check.”
+8.
+Problem: “I don’t know which elective courses to take, and the course descriptions don’t really help.”
+Alternative: “Ask senior students for recommendations or read reviews on random online forums.”
+Solution: “An app where students can leave reviews and ratings for courses and professors, helping others make informed decisions.”
+9.
+Problem: “I don’t know where I could study in the campus as a lot of places get crowded easily”
+Alternative: “Walk all throughout the campus to see if I can find somewhere available and comfortable.”
+Solution: “An app that provides real-time crowd density updates for various campus locations based on sensors or user check-ins.”
+10.
+Problem: “I want to attend interesting campus events, but I always find out about them too late.”
+Alternative: “Rely on posters around campus or university emails, which I might miss.”
+Solution: “An app that curates a personalized event feed based on interests and sends timely notifications for upcoming events.”
+11.  
+Problem: “I need to find someone to split the cost of a textbook or a software license with, but I don’t know who else needs it.”
+Alternative: “Ask around randomly or just buy it alone, spending more than necessary.”
+Solution: “A cost-sharing app where students can find others to split textbook or software costs.”
+12.
+Problem: “I need to practice for an upcoming exam, but I don’t have past exams or practice questions.”
+Alternative: “Search online or ask classmates, but I might not find reliable material.”
+Solution: “A campus-based app where students and professors can upload past exams and practice problems.”
+
+
 ### 4. Context Canvas
 
 ### 5. Business Questions
