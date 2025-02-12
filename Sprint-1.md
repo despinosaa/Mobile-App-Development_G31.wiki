@@ -323,7 +323,7 @@ practice questions. | Search online or ask classmates, but I might not find reli
 * xx
 
 **Miguel Gomez's contributions**
-* xx
+* Nada
 
 **Pablo Ortega's contributions**
 * xx
