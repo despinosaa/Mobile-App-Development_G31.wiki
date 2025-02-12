@@ -278,14 +278,15 @@ SeneFavores is a mobile platform that allows students to request, offer, and com
 | 9  | I don’t know where I could study on campus as a lot of places get crowded easily. | Walk all throughout the campus to see if I can find somewhere available and comfortable. | An app that provides real-time crowd density updates for various campus locations based on sensors or user check-ins. |
 | 10 | I want to attend interesting campus events, but I always find out about them too late. | Rely on posters around campus or university emails, which I might miss. | An app that curates a personalized event feed based on interests and sends timely notifications for upcoming events. |
 | 11 | I need to find someone to split the cost of a textbook or a software license with, but I don’t know who else needs it. | Ask around randomly or just buy it alone, spending more than necessary. | A cost-sharing app where students can find others to split textbook or software costs. |
-| 12 | I need to practice for an upcoming exam, but I don’t have past exams or practice questions. | Search online or ask classmates, but I might not find reliable material. | A campus-based app where students and professors can upload past exams and practice problems. |
+| 12 | I need to practice for an upcoming exam, but I don’t have past exams or 
+practice questions. | Search online or ask classmates, but I might not find reliable material. | A campus-based app where students and professors can upload past exams and practice problems. |
 
 
 ### 4. Context Canvas
 
-![Context canvas](https://github.com/user-attachments/assets/ea03cff7-c4e6-41fb-87ac-7810eca2275b)
+![Context Canvas](https://github.com/user-attachments/assets/33fea389-39c6-41da-b13b-d58e58fdae50)
 
-### 5. Business Questions
+### 5.Business Questions
 
 **Type 1: Descriptive**
 
