@@ -283,6 +283,8 @@ SeneFavores is a mobile platform that allows students to request, offer, and com
 
 ### 4. Context Canvas
 
+![Context canvas](https://github.com/user-attachments/assets/ea03cff7-c4e6-41fb-87ac-7810eca2275b)
+
 ### 5. Business Questions
 
 **Type 1: Descriptive**
