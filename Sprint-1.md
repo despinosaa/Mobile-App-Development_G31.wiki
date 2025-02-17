@@ -7,6 +7,7 @@ To view the tasks associated with each MS, please visit the respective links bel
 3. [Micro Sprint 3 (MS3)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-3-ms3)
 4. [Micro Sprint 4 (MS4)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-4-ms4)
 
+
 Each link will direct you to the detailed tasks and progress for each micro sprint.
 
 
@@ -317,6 +318,53 @@ practice questions. | Search online or ask classmates, but I might not find reli
 ### 6. VD Map
 ![VD map MS4 drawio](https://github.com/user-attachments/assets/09f8b2bc-d845-4957-8c8f-3b52c9c4277d)
 
+
+
+# SPRINT 1
+Deliverable Description
+
+### 1. [Max 5 points] Describe the selected problem, the proposed solution, itsrevenue model and the value proposal of the proposed solution. (This isevaluated in the Wiki)
+
+### 2. [Max 5 points] Describe your problem with YXPAS structure. (This isevaluated in the Wiki)YX:
+a. At least 12 PAS for the group of 6
+
+### 3. [Max 5 points] Provide a Context Canvas for your solution. The contextcanvas must include all the content specified on MS3-O1 template.
+
+### 4. [Max 5 points] Describe XZpersonas for your problem. (This is evaluatedin the Wiki) Each persona description should include at least: You must usethe template provided by the course.XZ:
+a. At least 3 prospective personas and an Analytics personas in totalfor the group of 6
+
+### 5. [Max 5 points] Describe XYempathy maps for your problem. You mustinclude an answer for the Thinks, Sees, Feels and Does sections relatingeach answer to the problems that were chosen (This is evaluated in theWiki).XY:
+a. At least 4 empathy maps in total for the group of 5 or 6.
+
+### 6.[Max 10 points] Provide a total of 14 business questions using the followingrestrictions (This is evaluated in the Wiki):
+a. At least 2 type 1 questions
+b. At least 4 type 2 questions
+c. At least 4 type 3 questions
+d. At least 2 type 4 questions
+e. At least 2 type 5 questions
+
+### 7. [Max 10 points] Provide aVD Map for your solution. The VD Map mustdisplay all 14 business questions, and the data sources used on it must beobtainable through the designed solution or are publicly available. This taskwill also be graded considering the quality of the provided businessquestions (This is evaluated in the Wiki).
+
+### 8. [Max 5 points] Provide FS functional scenarios for your solution. Thesescenarios are described using the book’s framework (user action, systemresponse and execution context).(This is evaluated in the Wiki).FS:
+a. At least 12 functional scenarios for the group of 6
+
+### 9. [Max 5 points] Provide QS quality scenarios for your solution. Thesescenarios are described with the book’s framework in mind (scenario name,quality attributes, app status and context, changes in the context andsystem reaction). (This is evaluated in the Wiki). QS: 
+a. At least 12 quality scenarios for the group of 6
+
+### 10. [Max 30 points] You are able to justify your design decisions and choiceswhen defining the context for a solution (questions + VD map). (This isevaluated in the Viva Voce).
+
+### 11. [Max 30 points] You are able to justify you design decisions and choiceswhen defining the context for a solution (persona, empathy maps, PAS,context canvas). (This is evaluated in the Viva Voce).
+
+### 12. [Max 30 points] You are able to justify your design decisions and choiceswhen defining the context for a solution (quality and functional scenarios).(This is evaluated in the Viva Voce).
+
+### 13. [Max 30 points] You are able to justify use design processes (DP) andartifacts to convert observations into solutions. (This is evaluated in theViva Voce).
+
+### Ethics [max 46 points]
+– See syllabus for instructions and more informationin the competences sheet. Collaboration 
+- Use technology Tools to Work Efficiently on a Team 
+– TeamCompetences (multiplier [between 0 and 1] for the co-evaluation points)
+- You manage your team repository in the right way, following the Git flow.In this case, everybody in your team must contribute (commits) andfollow instructions for publishing artifacts and information at the wiki(e.g., format).
+- You use the repository mechanism for reporting tasks and progress inthe group repository (for instance, when an issue is created, re-opened,closed...)
 
 # Contribution Tracking
 
