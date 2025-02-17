@@ -6,6 +6,7 @@ To view the tasks associated with each MS, please visit the respective links bel
 2. [Micro Sprint 2 (MS2)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-2-ms2)
 3. [Micro Sprint 3 (MS3)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-3-ms3)
 4. [Micro Sprint 4 (MS4)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-4-ms4)
+5. [Sprint 1 - Final Report](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#sprint-1)
 
 
 Each link will direct you to the detailed tasks and progress for each micro sprint.
