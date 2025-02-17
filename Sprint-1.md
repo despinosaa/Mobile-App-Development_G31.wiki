@@ -464,8 +464,10 @@ a. At least 12 quality scenarios for the group of 6
 ### 13. [Max 30 points] You are able to justify use design processes (DP) andartifacts to convert observations into solutions. (This is evaluated in theViva Voce).
 
 ### Ethics [max 46 points]
-– See syllabus for instructions and more informationin the competences sheet. Collaboration 
-- Use technology Tools to Work Efficiently on a Team 
+
+At the end of each sprint, each team should deliver (in the team WIKI) a video, no longer than 6 mins, in which each member makes a reflection concerning (i) the ethical implications of her work as part of the team, (ii) the societal and environmental impact of the proposed product, (iii) ethical implications of the product. This is a mandatory task, and the participation of all the members of a team must be visible in the video.
+
+### Collaboration - Use technology Tools to Work Efficiently on a Team 
 – TeamCompetences (multiplier [between 0 and 1] for the co-evaluation points)
 - You manage your team repository in the right way, following the Git flow.In this case, everybody in your team must contribute (commits) andfollow instructions for publishing artifacts and information at the wiki(e.g., format).
 - You use the repository mechanism for reporting tasks and progress inthe group repository (for instance, when an issue is created, re-opened,closed...)
@@ -489,7 +491,4 @@ a. At least 12 quality scenarios for the group of 6
 
 **Santiago Sinisterra's contributions**
 * xx
-
-# Ethics Component
-Video
 
