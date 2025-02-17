@@ -336,7 +336,7 @@ SeneFavores is a mobile platform that allows students to request, offer, and com
 **Revenue Model**
 
 
-**Value Proposal **
+**Value Proposal**
 
 
 
