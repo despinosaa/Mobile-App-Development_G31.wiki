@@ -455,14 +455,6 @@ a. At least 12 functional scenarios for the group of 6
 ### 9. [Max 5 points] Provide QS quality scenarios for your solution. Thesescenarios are described with the book’s framework in mind (scenario name,quality attributes, app status and context, changes in the context andsystem reaction). (This is evaluated in the Wiki). QS: 
 a. At least 12 quality scenarios for the group of 6
 
-### 10. [Max 30 points] You are able to justify your design decisions and choiceswhen defining the context for a solution (questions + VD map). (This isevaluated in the Viva Voce).
-
-### 11. [Max 30 points] You are able to justify you design decisions and choiceswhen defining the context for a solution (persona, empathy maps, PAS,context canvas). (This is evaluated in the Viva Voce).
-
-### 12. [Max 30 points] You are able to justify your design decisions and choiceswhen defining the context for a solution (quality and functional scenarios).(This is evaluated in the Viva Voce).
-
-### 13. [Max 30 points] You are able to justify use design processes (DP) andartifacts to convert observations into solutions. (This is evaluated in theViva Voce).
-
 ### Ethics [max 46 points]
 
 At the end of each sprint, each team should deliver (in the team WIKI) a video, no longer than 6 mins, in which each member makes a reflection concerning (i) the ethical implications of her work as part of the team, (ii) the societal and environmental impact of the proposed product, (iii) ethical implications of the product. This is a mandatory task, and the participation of all the members of a team must be visible in the video.
