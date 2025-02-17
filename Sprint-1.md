@@ -322,31 +322,134 @@ practice questions. | Search online or ask classmates, but I might not find reli
 
 
 # SPRINT 1
-Deliverable Description
 
-### 1. [Max 5 points] Describe the selected problem, the proposed solution, itsrevenue model and the value proposal of the proposed solution. (This isevaluated in the Wiki)
+### 1. [FALTA COMPLETAR] Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution. 
 
-### 2. [Max 5 points] Describe your problem with YXPAS structure. (This isevaluated in the Wiki)YX:
-a. At least 12 PAS for the group of 6
+**Problem Description**
 
-### 3. [Max 5 points] Provide a Context Canvas for your solution. The contextcanvas must include all the content specified on MS3-O1 template.
+University students often struggle to request small favors, such as running errands, tutoring, or deliveries, due to social hesitation and a lack of structured solutions. They rely on personal networks, which can be unreliable and inconsistent. At the same time, many students have free time between classes and could complete these favors but lack a clear way to find them. The absence of a structured, university-specific platform results in inefficiencies and missed opportunities.
 
-### 4. [Max 5 points] Describe XZpersonas for your problem. (This is evaluatedin the Wiki) Each persona description should include at least: You must usethe template provided by the course.XZ:
-a. At least 3 prospective personas and an Analytics personas in totalfor the group of 6
+**Proposed Solution**
 
-### 5. [Max 5 points] Describe XYempathy maps for your problem. You mustinclude an answer for the Thinks, Sees, Feels and Does sections relatingeach answer to the problems that were chosen (This is evaluated in theWiki).XY:
+SeneFavores is a mobile platform that allows students to request, offer, and complete favors in a structured and rewarding way. Users can post requests, specify rewards, and find available helpers efficiently. With secure transactions, user ratings, and a tutoring section, the app eliminates the awkwardness of asking for help while ensuring reliability. By optimizing students' free time, SeneFavores fosters a collaborative and efficient campus community.
+
+**Revenue Model**
+
+
+**Value Proposal **
+
+
+
+### 2. Problems-Alternative-Solutions (PAS) Diagram
+
+| #  | Problem | Alternative | Solution |
+|----|---------|------------|----------|
+| 1  | I don’t think I will be able to have lunch today as I have no time to get it between classes. | I will have to have lunch after all my classes, maybe buy an expensive snack in one of the vending machines nearby. | An app that asks for someone to bring you food wherever you are in the university by paying a small fee. |
+| 2  | I don’t know how to solve this problem of Design and Analysis of Algorithms, and it’s already somewhat late so the teacher and assistants don’t answer my doubts. | Search through internet or ask AI to see if they can give an answer, without proper understanding. | Have an app of independent tutors where you can post your need and someone with the knowledge can come and help you adequately. |
+| 3  | When I enter the university even though I got a tour I still get lost between buildings and get late to some classes. | Check the maps between the buildings until I find a route or ask a worker on the campus. | An app where you can put your schedule and it guides you to the next classroom you need to go to. |
+| 4  | I always have small problems in my life to which I could use the aid of someone, things such as picking stuff up or lending me a calculator, which don't demand much time but are still necessary. | Ask all of these between my friends, having a high possibility that they can't aid me or get tired of my constant solicitations. | An app that lets you ask for any type of favor and allows a payment corresponding so that you will have someone to help you in the small inconveniences. |
+| 5  | I forgot my things in the sports center, and I can’t go for them as I’m currently in class in the SD building. | Ask throughout my friends to see if someone may be able to get the object for me. | An app where you can ask for small favors such as this one on the campus. |
+| 6  | I’m a music student and want to make a recording but need other students with certain skills for specific instruments to aid me. | Go asking around for students if they know anyone with the skillsets that I search until I find everyone I need and start coordinating everything. | An app where you can post your profile as a musician and post job offers for your musical needs. |
+| 7  | I always miss important university deadlines (exam sign-ups, scholarship applications, etc.). | Manually check emails and university websites constantly, hoping I don’t miss anything. | An app that automatically tracks deadlines for university-related tasks and sends personalized reminders or shows a calendar with dates for the student to check. |
+| 8  | I don’t know which elective courses to take, and the course descriptions don’t really help. | Ask senior students for recommendations or read reviews on random online forums. | An app where students can leave reviews and ratings for courses and professors, helping others make informed decisions. |
+| 9  | I don’t know where I could study on campus as a lot of places get crowded easily. | Walk all throughout the campus to see if I can find somewhere available and comfortable. | An app that provides real-time crowd density updates for various campus locations based on sensors or user check-ins. |
+| 10 | I want to attend interesting campus events, but I always find out about them too late. | Rely on posters around campus or university emails, which I might miss. | An app that curates a personalized event feed based on interests and sends timely notifications for upcoming events. |
+| 11 | I need to find someone to split the cost of a textbook or a software license with, but I don’t know who else needs it. | Ask around randomly or just buy it alone, spending more than necessary. | A cost-sharing app where students can find others to split textbook or software costs. |
+| 12 | I need to practice for an upcoming exam, but I don’t have past exams or 
+practice questions. | Search online or ask classmates, but I might not find reliable material. | A campus-based app where students and professors can upload past exams and practice problems. |
+
+
+### 3. Context Canvas
+
+![Context Canvas](https://github.com/user-attachments/assets/33fea389-39c6-41da-b13b-d58e58fdae50)
+
+
+### 4. Personas
+
+**Persona that posts favor requests:**
+
+![Persona_pide](https://github.com/user-attachments/assets/78b31cde-de65-4b28-9d42-bb91685fb19e)
+
+**Persona that accept favor requests:**
+
+![Persona_acepta](https://github.com/user-attachments/assets/67ac79f6-ca00-4e2a-89df-b09f7aae8641)
+
+**Persona that accepts the tutoring requests:**
+
+![Moviles](https://github.com/user-attachments/assets/289c6064-be24-40d7-872f-2fd85901fb36)
+
+**Analytics Persona**
+
+![analytics_persona](https://github.com/user-attachments/assets/4fc6105d-a0a7-48cb-bc6c-0adba15fb8ab)
+
+### 5. [REVISAR] Empathy maps. You mustinclude an answer for the Thinks, Sees, Feels and Does sections relatingeach answer to the problems that were chosen.
 a. At least 4 empathy maps in total for the group of 5 or 6.
 
-### 6.[Max 10 points] Provide a total of 14 business questions using the followingrestrictions (This is evaluated in the Wiki):
+**Empathy map for users that post purchase requests:**
+
+![image](https://github.com/user-attachments/assets/6993f559-5f7b-49e0-972a-88f702c81710)
+
+**Empathy map for users that accepts favor requests**
+
+![image](https://github.com/user-attachments/assets/0dfd7fe4-79fc-4def-a1a2-d1adf81a659b)
+
+**Empathy map for users that post favor requests:**
+
+![image](https://github.com/user-attachments/assets/30094d80-ea35-4bcc-9592-a123fddd26b2)
+
+**Empathy map for user that accepts purchase requests:*
+
+![image](https://github.com/user-attachments/assets/c146c2b8-134c-4b91-b9dd-58ec39860c9e)
+
+**Empathy map for users that want to give private clases**
+
+![image](https://github.com/user-attachments/assets/b8a91009-6539-4df5-a92a-0ab022efd6a9)
+
+
+### 6.[FALTA ACTUALIZAR] Provide a total of 14 business questions using the following restrictions.
 a. At least 2 type 1 questions
 b. At least 4 type 2 questions
 c. At least 4 type 3 questions
 d. At least 2 type 4 questions
 e. At least 2 type 5 questions
 
-### 7. [Max 10 points] Provide aVD Map for your solution. The VD Map mustdisplay all 14 business questions, and the data sources used on it must beobtainable through the designed solution or are publicly available. This taskwill also be graded considering the quality of the provided businessquestions (This is evaluated in the Wiki).
+**Type 1: Descriptive**
 
-### 8. [Max 5 points] Provide FS functional scenarios for your solution. Thesescenarios are described using the book’s framework (user action, systemresponse and execution context).(This is evaluated in the Wiki).FS:
+1.	What are the most frequently requested favor categories?
+2.
+
+**Type 2: Diagnostic**
+
+1.	Why do certain favor categories receive more responses than others?
+2.	What factors influence students to accept or decline a task?
+3.	How does the time of day affect the availability of helpers?
+4.	Are users more likely to complete favors for monetary rewards or other incentives?
+
+**Type 3: Predictive**
+
+1.	What times of the semester see higher demand for tutoring favors?
+2.	Can we predict which favor types will have low fulfillment rates?
+3.	How likely is a user to return and request/offer another favor based on past interactions?
+4.
+
+**Type 4: Prescriptive**
+
+1.	What incentives should be introduced to encourage more participation?
+2.
+
+**Type 5: Outcome-Oriented**
+
+1.	How can the app maximize user retention and engagement over time?
+2.
+
+
+### 7. [FALTA ACTUALIZAR] Provide aVD Map for your solution. **The VD Map mustdisplay all 14 business questions, and the data sources used on it must beobtainable through the designed solution or are publicly available. This taskwill also be graded considering the quality of the provided businessquestions**
+
+![VD map MS4 drawio](https://github.com/user-attachments/assets/09f8b2bc-d845-4957-8c8f-3b52c9c4277d)
+
+## NUEVO
+
+### 8. [Max 5 points] Provide FS functional scenarios for your solution. Thesescenarios are described using the book’s framework (user action, systemresponse and execution context).(This is evaluated in the Wiki). FS:
 a. At least 12 functional scenarios for the group of 6
 
 ### 9. [Max 5 points] Provide QS quality scenarios for your solution. Thesescenarios are described with the book’s framework in mind (scenario name,quality attributes, app status and context, changes in the context andsystem reaction). (This is evaluated in the Wiki). QS: 
