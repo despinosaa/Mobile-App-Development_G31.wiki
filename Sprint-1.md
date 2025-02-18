@@ -323,7 +323,7 @@ practice questions. | Search online or ask classmates, but I might not find reli
 
 # SPRINT 1
 
-### 1. [FALTA COMPLETAR] Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution. 
+### 1. Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution. 
 
 **Problem Description**
 
