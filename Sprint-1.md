@@ -439,44 +439,34 @@ Some students prepare ahead to help others but lack a structured way to find con
 
 SeneFavores directly addresses the struggles observed in the empathy maps by providing a structured platform for favor requests. It eliminates social hesitation, ensures reliability, and maximizes efficiency in a way that benefits both those requesting and completing tasks.
 
-### 6.[FALTA ACTUALIZAR] Provide a total of 14 business questions using the following restrictions.
-a. At least 2 type 1 questions
-b. At least 4 type 2 questions
-c. At least 4 type 3 questions
-d. At least 2 type 4 questions
-e. At least 2 type 5 questions
+### 6. Business Questions  
 
-**Type 1: Descriptive**
+### **Type 1: Descriptive**  
+1. What are the most frequently requested favor categories?  
+2. What is the average completion time for different types of favors?  
 
-1.	What are the most frequently requested favor categories?
-2.
+### **Type 2: Diagnostic**  
+3. Why do certain favor categories receive more responses than others?  
+4. What factors influence students to accept or decline a task?  
+5. How does the time of day affect the availability of helpers?  
+6. Are users more likely to complete favors for monetary rewards or other incentives?  
 
-**Type 2: Diagnostic**
+### **Type 3: Predictive**  
+7. What times of the semester see higher demand for tutoring favors?  
+8. Can we predict which favor types will have low fulfillment rates?  
+9. How likely is a user to return and request/offer another favor based on past interactions?  
+10. What user behaviors indicate a high likelihood of app abandonment?  
 
-1.	Why do certain favor categories receive more responses than others?
-2.	What factors influence students to accept or decline a task?
-3.	How does the time of day affect the availability of helpers?
-4.	Are users more likely to complete favors for monetary rewards or other incentives?
+### **Type 4: Prescriptive**  
+11. What incentives should be introduced to encourage more participation?  
+12. How can we improve matchmaking between favor requesters and helpers to reduce response time?  
 
-**Type 3: Predictive**
-
-1.	What times of the semester see higher demand for tutoring favors?
-2.	Can we predict which favor types will have low fulfillment rates?
-3.	How likely is a user to return and request/offer another favor based on past interactions?
-4.
-
-**Type 4: Prescriptive**
-
-1.	What incentives should be introduced to encourage more participation?
-2.
-
-**Type 5: Outcome-Oriented**
-
-1.	How can the app maximize user retention and engagement over time?
-2.
+### **Type 5: Outcome-Oriented**  
+13. How can the app maximize user retention and engagement over time?  
+14. What strategies can be implemented to increase the overall completion rate of favors?  
 
 
-### 7. [FALTA ACTUALIZAR] Provide aVD Map for your solution. **The VD Map mustdisplay all 14 business questions, and the data sources used on it must beobtainable through the designed solution or are publicly available. This taskwill also be graded considering the quality of the provided businessquestions**
+### 7. [FALTA ACTUALIZAR] Provide a VD Map for your solution. **The VD Map mustdisplay all 14 business questions, and the data sources used on it must beobtainable through the designed solution or are publicly available. This taskwill also be graded considering the quality of the provided businessquestions**
 
 ![VD map MS4 drawio](https://github.com/user-attachments/assets/09f8b2bc-d845-4957-8c8f-3b52c9c4277d)
 
