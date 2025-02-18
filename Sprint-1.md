@@ -383,6 +383,7 @@ practice questions. | Search online or ask classmates, but I might not find reli
 ![analytics_persona](https://github.com/user-attachments/assets/4fc6105d-a0a7-48cb-bc6c-0adba15fb8ab)
 
 ### 5. [REVISAR] Empathy maps. You mustinclude an answer for the Thinks, Sees, Feels and Does sections relatingeach answer to the problems that were chosen.
+
 a. At least 4 empathy maps in total for the group of 5 or 6.
 
 **Empathy map for users that post purchase requests:**
@@ -404,6 +405,14 @@ a. At least 4 empathy maps in total for the group of 5 or 6.
 **Empathy map for users that want to give private clases**
 
 ![image](https://github.com/user-attachments/assets/b8a91009-6539-4df5-a92a-0ab022efd6a9)
+
+# Thinks
+* Many students in the empathy maps think about time management issues, whether it’s waiting in long lines, managing free time, or completing small tasks efficiently.  
+* They also think about how to maximize their skills and availability, as seen in the students who want to help others in exchange for some form of compensation.  
+
+**Relation to the problem:** University students hesitate to ask for help or complete favors because they lack a structured solution. SeneFavores addresses this by providing a clear way to request and complete favors efficiently.  
+
+
 
 
 ### 6.[FALTA ACTUALIZAR] Provide a total of 14 business questions using the following restrictions.
