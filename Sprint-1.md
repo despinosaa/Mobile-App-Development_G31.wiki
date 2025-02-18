@@ -406,14 +406,39 @@ a. At least 4 empathy maps in total for the group of 5 or 6.
 
 ![image](https://github.com/user-attachments/assets/b8a91009-6539-4df5-a92a-0ab022efd6a9)
 
-# Thinks
+**Thinks**
+
 * Many students in the empathy maps think about time management issues, whether it’s waiting in long lines, managing free time, or completing small tasks efficiently.  
 * They also think about how to maximize their skills and availability, as seen in the students who want to help others in exchange for some form of compensation.  
 
-**Relation to the problem:** University students hesitate to ask for help or complete favors because they lack a structured solution. SeneFavores addresses this by providing a clear way to request and complete favors efficiently.  
+**Relation to the problem:** University students hesitate to ask for help or complete favors because they lack a structured solution. SeneFavores addresses this by providing a clear way to request and complete favors efficiently.
 
+**Sees**
 
+* Students observe inefficiencies, such as long cafeteria lines, lack of structured favor requests, and classmates struggling but not knowing whom to ask.  
+* Some students see opportunities to help but are unsure how to connect with those in need.  
 
+**Relation to the problem:** Without a platform like SeneFavores, students rely on informal personal networks, which are inconsistent. The app would provide visibility on available helpers and pending requests.
+
+**Feels**
+
+* Many students feel frustrated due to inefficiencies, such as waiting in lines, missing opportunities, or having excessive free time without knowing how to use it productively.  
+* Others feel excited about helping but experience slight anxiety about meeting expectations.
+
+**Relation to the problem:** SeneFavores helps alleviate frustration by providing a structured, reliable way to request and complete tasks, reducing uncertainty and social hesitation.
+
+**Does**
+
+* Students currently rely on workarounds, such as leaving class early to avoid lines, asking friends for favors, or spending their free time unproductively.  
+Some students prepare ahead to help others but lack a structured way to find consistent favor requests.
+* Students wait some hours between classes, resting or looking for things to do with their free time.
+
+**Relation to the problem:** SeneFavores optimizes students’ time by connecting those who need help with those willing to assist, ensuring efficiency and reliability.
+
+**Conclusion**
+
+SeneFavores directly addresses the struggles observed in the empathy maps by providing a structured platform for favor requests.  
+It eliminates social hesitation, ensures reliability, and maximizes efficiency in a way that benefits both those requesting and completing tasks.
 
 ### 6.[FALTA ACTUALIZAR] Provide a total of 14 business questions using the following restrictions.
 a. At least 2 type 1 questions
