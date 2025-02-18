@@ -166,7 +166,7 @@ Because the video file was too large, we uploaded it to YouTube. Here’s the li
 
 ## MS3 Deliverables
 
-### 1. Brainstorming process
+### 1. Brainstorming process [modified]
 
 For the brainstorming session we decided to begin with the features of the app, considering which features could be included in our app considering its intended purpose. To which is to be highlightedthe main features: Publishing an errand, posting a favour and running an errand, with complementary features such as favor categories or rating an errand
 
@@ -175,6 +175,26 @@ Taking all the possible features, we filtered the ones that we considered releva
 With the screen considered we realized the initial sketch of the screens we discussed, where we debated about how the navigation could work, and how the User Interface could be made taking into consideration the User Experience. 
 
 Finally, we considered between all the elaborated products which monetization methods could be applied. 
+
+The main insights we got from this process were the following:
+
+**Essential features**
+
+* Posting a favor
+* Accepting a favor
+* Checking your published favor
+
+**Optimization and trust**
+
+We considered that favor categories and a rating system could aid in the usability and trust of the users.
+
+**Screen navigation**
+
+We considered that 6 screens were vital for the features that we desired to apply. And so we designed some initial sketches of them
+
+**Monetization strategies**
+
+We considered multiple monetization ideas, to which we considered comissions, suscription plans, adds and sponsored listings to be adequate ideas.
 
 ### 2. Decision  process
 To determine the best idea for our semester project, we applied a convergent and divergent thinking strategy to explore multiple possibilities and systematically narrow down our choice. Initially, we brainstormed various ideas (divergence), then evaluated each based on feasibility, uniqueness, and potential impact (convergence).
