@@ -335,7 +335,7 @@ SeneFavores is a mobile platform that allows students to request, offer, and com
 
 **Revenue Model**
 
-As for the revenue model we are considering to include multiple possible models:
+As for the revenue model we are considering to include an in app purchase model:
 
 We will have a freemimum version, where whenever you ask for a favor and whenever you accept a favor you have to see an interstitial ad before the contact number is given. This ensures monetization from every interaction while keeping the app free for all users.
 
