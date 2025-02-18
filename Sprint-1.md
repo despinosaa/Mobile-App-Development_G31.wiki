@@ -382,9 +382,7 @@ practice questions. | Search online or ask classmates, but I might not find reli
 
 ![analytics_persona](https://github.com/user-attachments/assets/4fc6105d-a0a7-48cb-bc6c-0adba15fb8ab)
 
-### 5. [REVISAR] Empathy maps. You mustinclude an answer for the Thinks, Sees, Feels and Does sections relatingeach answer to the problems that were chosen.
-
-a. At least 4 empathy maps in total for the group of 5 or 6.
+### 5. Empathy maps
 
 **Empathy map for users that post purchase requests:**
 
@@ -476,6 +474,7 @@ SeneFavores directly addresses the struggles observed in the empathy maps by pro
 a. At least 12 functional scenarios for the group of 6
 
 ### 9. Identified Quality Scenarios for SeneFavores
+
 | #  | Scenario Name                      | Quality Attribute | App Status & Context                                  | Changes in Context                                     | System Reaction                                       |
 |----|------------------------------------|-------------------|------------------------------------------------------|-------------------------------------------------------|------------------------------------------------------|
 | 1  | Fast Task Retrieval               | Performance       | User browses tutoring sessions and favor requests.  | User scrolls rapidly through listings.               | Firebase loads tasks within **500ms**.               |
@@ -504,24 +503,3 @@ At the end of each sprint, each team should deliver (in the team WIKI) a video, 
 – TeamCompetences (multiplier [between 0 and 1] for the co-evaluation points)
 - You manage your team repository in the right way, following the Git flow.In this case, everybody in your team must contribute (commits) andfollow instructions for publishing artifacts and information at the wiki(e.g., format).
 - You use the repository mechanism for reporting tasks and progress inthe group repository (for instance, when an issue is created, re-opened,closed...)
-
-# Contribution Tracking
-
-**Daniela Espinosa's contributions**
-* xx
-
-**Miguel Gomez's contributions**
-* Nada
-
-**Pablo Ortega's contributions**
-* xx
-
-**Daniel Pedroza's contributions**
-* xx
-
-**David Perez's contributions**
-* xx
-
-**Santiago Sinisterra's contributions**
-* xx
-
