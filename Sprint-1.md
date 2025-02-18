@@ -485,8 +485,26 @@ e. At least 2 type 5 questions
 ### 8. [Max 5 points] Provide FS functional scenarios for your solution. Thesescenarios are described using the book’s framework (user action, systemresponse and execution context).(This is evaluated in the Wiki). FS:
 a. At least 12 functional scenarios for the group of 6
 
-### 9. [Max 5 points] Provide QS quality scenarios for your solution. Thesescenarios are described with the book’s framework in mind (scenario name,quality attributes, app status and context, changes in the context andsystem reaction). (This is evaluated in the Wiki). QS: 
-a. At least 12 quality scenarios for the group of 6
+### 9. Identified Quality Scenarios for SeneFavores
+| #  | Scenario Name                      | Quality Attribute | App Status & Context                                  | Changes in Context                                     | System Reaction                                       |
+|----|------------------------------------|-------------------|------------------------------------------------------|-------------------------------------------------------|------------------------------------------------------|
+| 1  | Fast Task Retrieval               | Performance       | User browses tutoring sessions and favor requests.  | User scrolls rapidly through listings.               | Firebase loads tasks within **500ms**.               |
+| 2  | Secure User Authentication        | Security         | User logs in via Microsoft Authentication.          | Incorrect credentials entered.                       | Access denied, with login attempt limits.           |
+| 3  | Offline Task Viewing              | Availability     | User opens the app with no internet.                | No connectivity detected.                            | Cached task data is displayed for offline access.   |
+| 4  | Notification Timeliness           | Performance      | A user accepts a favor request.                     | Requester is waiting for confirmation.               | Push notification sent within **2 seconds**.        |
+| 5  | Secure Data Access                | Security        | A user tries to access another user’s profile.     | Unauthorized access attempt detected.                | Access denied, and failed attempt is logged.        |
+| 6  | Adaptive UI for Low-End Devices   | Usability        | User opens the app on an older smartphone.         | Limited RAM and processing power detected.           | UI is optimized by reducing animations and images.  |
+| 7  | Scalable Task Handling            | Scalability     | Peak usage before exams increases app traffic.      | Number of active users doubles.                      | Firebase scales resources to prevent crashes.       |
+| 8  | Quick Profile Image Upload        | Performance     | User uploads a profile picture.                    | Image file is large.                                 | Image is compressed before upload to Firestore.    |
+| 9  | Preventing Fake Task Listings     | Security        | User creates a favor request.                      | Repeated postings detected.                          | Posting is temporarily blocked, requiring CAPTCHA.  |
+| 10 | Data Backup & Recovery            | Availability    | Firebase outage occurs.                            | User data is temporarily inaccessible.               | Latest backup is restored upon service recovery.   |
+| 11 | Customizable Push Notifications   | Usability       | User receives frequent notifications.              | User wants to disable unnecessary alerts.            | Notification settings allow custom preferences.     |
+| 12 | Fraud Prevention in Task Completion | Security      | User claims to have completed a favor.            | Requester disputes the completion.                   | Task requires user confirmation before completion.  |
+| 13 | Handling Large File Uploads       | Performance     | User uploads a large tutoring document.            | File exceeds 10MB.                                   | File is compressed before upload to Firestore.     |
+| 14 | Location-Based Task Filtering     | Functionality   | User searches for nearby tutoring sessions.        | Location services are enabled.                       | App filters and displays tasks within **5km**.     |
+| 15 | Preventing Server Overload        | Scalability     | Many users request data simultaneously.            | Firebase read operations increase.                   | Caching and rate-limiting reduce database strain.  |
+| 16 | Preventing Account Impersonation  | Security        | User logs in from an unusual location.             | New country or device detected.                      | Additional verification is required.               |
+
 
 ### Ethics [max 46 points]
 
