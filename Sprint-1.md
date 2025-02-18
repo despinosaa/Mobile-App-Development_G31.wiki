@@ -437,8 +437,7 @@ Some students prepare ahead to help others but lack a structured way to find con
 
 **Conclusion**
 
-SeneFavores directly addresses the struggles observed in the empathy maps by providing a structured platform for favor requests.  
-It eliminates social hesitation, ensures reliability, and maximizes efficiency in a way that benefits both those requesting and completing tasks.
+SeneFavores directly addresses the struggles observed in the empathy maps by providing a structured platform for favor requests. It eliminates social hesitation, ensures reliability, and maximizes efficiency in a way that benefits both those requesting and completing tasks.
 
 ### 6.[FALTA ACTUALIZAR] Provide a total of 14 business questions using the following restrictions.
 a. At least 2 type 1 questions
