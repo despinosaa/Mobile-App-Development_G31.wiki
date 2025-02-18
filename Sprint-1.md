@@ -166,7 +166,7 @@ Because the video file was too large, we uploaded it to YouTube. Here’s the li
 
 ## MS3 Deliverables
 
-### 1. Brainstorming proces
+### 1. Brainstorming process
 
 For the brainstorming session we decided to begin with the features of the app, considering which features could be included in our app considering its intended purpose. To which is to be highlightedthe main features: Publishing an errand, posting a favour and running an errand, with complementary features such as favor categories or rating an errand
 
@@ -334,6 +334,7 @@ University students often struggle to request small favors, such as running erra
 SeneFavores is a mobile platform that allows students to request, offer, and complete favors in a structured and rewarding way. Users can post requests, specify rewards, and find available helpers efficiently. With secure transactions, user ratings, and a tutoring section, the app eliminates the awkwardness of asking for help while ensuring reliability. By optimizing students' free time, SeneFavores fosters a collaborative and efficient campus community.
 
 **Revenue Model**
+
 As for the revenue model we are considering to include multiple possible models:
 
 We will have a freemimum version, where whenever you ask for a favor and whenever you accept a favor you have to see an interstitial ad before the contact number is given. This ensures monetization from every interaction while keeping the app free for all users.
@@ -342,6 +343,7 @@ And a suscription version where you can pay to stop seeing the ads and also get 
 
 
 **Value Proposal**
+
 Senefavores is an app designed to connect university students, enabling those with free time or in need of extra income to assist others with tutoring, deliveries, or small tasks. This creates a mutually beneficial system where both parties solve their respective needs. This service also aids with the connection issue of asking for a favor, as it's usually inneficient or impossible to get favors done due to having to consult multiple friends, to know who is free and then ask them the favor if they decide to help.
 
 
