@@ -500,7 +500,6 @@ SeneFavores directly addresses the struggles observed in the empathy maps by pro
 
 ![VD map MS4 drawio](https://github.com/user-attachments/assets/09f8b2bc-d845-4957-8c8f-3b52c9c4277d)
 
-## NUEVO
 
 ### 8. Functional Scenarios:
 
@@ -588,9 +587,10 @@ SeneFavores directly addresses the struggles observed in the empathy maps by pro
 | 16 | Preventing Account Impersonation  | Security        | User logs in from an unusual location.             | New country or device detected.                      | Additional verification is required.               |
 
 
-### Ethics [max 46 points]
+### Ethics video
 
-At the end of each sprint, each team should deliver (in the team WIKI) a video, no longer than 6 mins, in which each member makes a reflection concerning (i) the ethical implications of her work as part of the team, (ii) the societal and environmental impact of the proposed product, (iii) ethical implications of the product. This is a mandatory task, and the participation of all the members of a team must be visible in the video.
+Link:
+
 
 ### Collaboration - Use technology Tools to Work Efficiently on a Team 
 – TeamCompetences (multiplier [between 0 and 1] for the co-evaluation points)
