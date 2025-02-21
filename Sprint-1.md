@@ -466,29 +466,29 @@ SeneFavores directly addresses the struggles observed in the empathy maps by pro
 
 ### 6. Business Questions  
 
-### **Type 1: Descriptive**  
-1. What are the most frequently requested favor categories?  
-2. What is the average completion time for different types of favors?  
+**Type 1 - App's telemetry**
+1. What are the main causes of app crashes, and on which screens do they occur most frequently?  
+2. What is the average response time of the app on different devices and operating system versions?  
 
-### **Type 2: Diagnostic**  
-3. Why do certain favor categories receive more responses than others?  
-4. What factors influence students to accept or decline a task?  
-5. How does the time of day affect the availability of helpers?  
-6. Are users more likely to complete favors for monetary rewards or other incentives?  
+**Type 2 - Direct user experience improvement**
+3. How many users have posted a favor request but have not received any responses in the last 24 hours?  
+4. What days and times show the highest request and response activity, allowing us to suggest the best times to post?  
+5. What is the average time it takes for users to receive a first response to their requests?  
+6. What is the acceptance rate of requests based on the offered reward, to recommend optimal amounts?  
 
-### **Type 3: Predictive**  
-7. What times of the semester see higher demand for tutoring favors?  
-8. Can we predict which favor types will have low fulfillment rates?  
-9. How likely is a user to return and request/offer another favor based on past interactions?  
-10. What user behaviors indicate a high likelihood of app abandonment?  
+**Type 3 - Features analysis**
+7. Which app features have a usage rate below 5% of weekly active users, suggesting possible improvements or removal?  
+8. What payment or reward methods are most used on the platform, and which generate less engagement?  
+9. What are the most common actions leading users to abandon the app before completing a favor?  
+10. How many users attempt to cancel a request after receiving responses, indicating the need for an edit or retraction feature?  
 
-### **Type 4: Prescriptive**  
-11. What incentives should be introduced to encourage more participation?  
-12. How can we improve matchmaking between favor requesters and helpers to reduce response time?  
+**Type 4 - Benefits from data**
+11. Which favor categories could be most attractive to potential sponsors or companies interested in targeted advertising?  
+12. What are the campus locations where favors are most frequently requested, and how could partnerships with local businesses benefit from this data?  
 
-### **Type 5: Outcome-Oriented**  
-13. How can the app maximize user retention and engagement over time?  
-14. What strategies can be implemented to increase the overall completion rate of favors?  
+**Type 5 - Cross-category**
+13. Are there patterns in the types of favors that require identity verification, and how can we improve user trust?  
+14. When during the semester does the app see peak activity, and how can we leverage these spikes to improve monetization and engagement?  
 
 
 ### 7. [FALTA ACTUALIZAR] Provide a VD Map for your solution. **The VD Map mustdisplay all 14 business questions, and the data sources used on it must beobtainable through the designed solution or are publicly available. This taskwill also be graded considering the quality of the provided businessquestions**
