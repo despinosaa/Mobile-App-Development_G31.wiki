@@ -497,8 +497,69 @@ SeneFavores directly addresses the struggles observed in the empathy maps by pro
 
 ## NUEVO
 
-### 8. [Max 5 points] Provide FS functional scenarios for your solution. Thesescenarios are described using the book’s framework (user action, systemresponse and execution context).(This is evaluated in the Wiki). FS:
-a. At least 12 functional scenarios for the group of 6
+### 8. Functional Scenarios:
+
+#### **FS1: User Registration**
+- **User Action:** A new user fills out the registration form with their university email and personal details.  
+- **System Response:** The system verifies the email, creates an account, and sends a confirmation email.  
+- **Execution Context:** The user is on the registration page for the first time.
+
+#### **FS2: Posting a Favor Request**
+- **User Action:** A user submits a favor request, specifying the task, location, and reward.  
+- **System Response:** The system validates the request, posts it on the platform, and notifies potential helpers.  
+- **Execution Context:** The user needs assistance with a task and posts it via the app.
+
+#### **FS3: Accepting a Favor**
+- **User Action:** A helper selects an available favor and clicks “Accept.”  
+- **System Response:** The system confirms the acceptance, notifies the requester, and shares the contact details after an ad (for free users).  
+- **Execution Context:** A user is looking for small jobs and wants to complete a favor.
+
+#### **FS4: Completing a Favor**
+- **User Action:** The helper marks the favor as completed after finishing the task.  
+- **System Response:** The system notifies the requester, who then confirms completion. The system updates both users' profiles and ratings.  
+- **Execution Context:** The helper successfully finishes the requested task.
+
+#### **FS5: User Profile Update**
+- **User Action:** A user edits their profile information (e.g., bio, skills, contact info).  
+- **System Response:** The system validates and saves the updates.  
+- **Execution Context:** A user wants to improve their profile for better credibility.
+
+#### **FS6: Viewing Favor Listings**
+- **User Action:** A user browses available favor requests.  
+- **System Response:** The system displays relevant favor requests based on location and category filters.  
+- **Execution Context:** The user is searching for favors they can complete.
+
+#### **FS7: In-App Purchase for Subscription**
+- **User Action:** A user subscribes to the premium version to remove ads and gain increased visibility.  
+- **System Response:** The system processes the payment, upgrades the user’s account, and removes ads.  
+- **Execution Context:** The user wants to enhance their experience with premium features.
+
+#### **FS8: Reporting a User**
+- **User Action:** A user reports another user for inappropriate behavior or fraudulent activities.  
+- **System Response:** The system logs the report, notifies the admin, and may suspend the reported account if necessary.  
+- **Execution Context:** A user has a bad experience and wants to report misconduct.
+
+#### **FS9: Favor Request Expiration**
+- **User Action:** A user posts a favor, but no one accepts it within a set time.  
+- **System Response:** The system automatically removes expired favor requests and notifies the requester.  
+- **Execution Context:** The requester’s favor was not fulfilled within the expected timeframe.
+
+#### **FS10: User Rating and Reviews**
+- **User Action:** After a favor is completed, both the requester and helper leave a rating and review.  
+- **System Response:** The system updates user profiles with ratings and stores feedback.  
+- **Execution Context:** Users want to build trust and reliability on the platform.
+
+#### **FS11: Favor Cancellation**
+- **User Action:** A user cancels a favor request before it is accepted.  
+- **System Response:** The system removes the favor from listings and notifies interested users.  
+- **Execution Context:** The requester no longer needs the favor.
+
+#### **FS12: Notifications for New Favor Requests**
+- **User Action:** A user enables notifications for specific favor categories.  
+- **System Response:** The system sends real-time notifications when relevant favors are posted.  
+- **Execution Context:** The user wants to be quickly informed about new opportunities.
+
+
 
 ### 9. Identified Quality Scenarios for SeneFavores
 
