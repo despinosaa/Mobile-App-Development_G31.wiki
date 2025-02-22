@@ -492,9 +492,10 @@ SeneFavores directly addresses the struggles observed in the empathy maps by pro
 14. When during the semester does the app see peak activity, and how can we leverage these spikes to improve monetization and engagement?  
 
 
-### 7. [FALTA ACTUALIZAR] Provide a VD Map for your solution. **The VD Map mustdisplay all 14 business questions, and the data sources used on it must beobtainable through the designed solution or are publicly available. This taskwill also be graded considering the quality of the provided businessquestions**
+### 7. VD map
 
-![VD map MS4 drawio](https://github.com/user-attachments/assets/09f8b2bc-d845-4957-8c8f-3b52c9c4277d)
+![VD map MS4 drawio (1)](https://github.com/user-attachments/assets/31f994d0-0453-4614-aac6-779312691c78)
+
 
 
 ### 8. Functional Scenarios:
