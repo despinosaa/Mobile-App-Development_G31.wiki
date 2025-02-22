@@ -286,7 +286,6 @@ SeneFavores is a mobile platform that allows students to request, offer, and com
 ![analytics_persona](https://github.com/user-attachments/assets/4fc6105d-a0a7-48cb-bc6c-0adba15fb8ab)
 
 ### 3. Problems-Alternative-Solutions (PAS) Diagram
-
 | #  | Problem | Alternative | Solution |
 |----|---------|------------|----------|
 | 1  | I don’t think I will be able to have lunch today as I have no time to get it between classes. | I will have to have lunch after all my classes, maybe buy an expensive snack in one of the vending machines nearby. | An app that asks for someone to bring you food wherever you are in the university by paying a small fee. |
@@ -300,8 +299,7 @@ SeneFavores is a mobile platform that allows students to request, offer, and com
 | 9  | I don’t know where I could study on campus as a lot of places get crowded easily. | Walk all throughout the campus to see if I can find somewhere available and comfortable. | An app that provides real-time crowd density updates for various campus locations based on sensors or user check-ins. |
 | 10 | I want to attend interesting campus events, but I always find out about them too late. | Rely on posters around campus or university emails, which I might miss. | An app that curates a personalized event feed based on interests and sends timely notifications for upcoming events. |
 | 11 | I need to find someone to split the cost of a textbook or a software license with, but I don’t know who else needs it. | Ask around randomly or just buy it alone, spending more than necessary. | A cost-sharing app where students can find others to split textbook or software costs. |
-| 12 | I need to practice for an upcoming exam, but I don’t have past exams or 
-practice questions. | Search online or ask classmates, but I might not find reliable material. | A campus-based app where students and professors can upload past exams and practice problems. |
+| 12 | I need to practice for an upcoming exam, but I don’t have past exams or practice questions. | Search online or ask classmates, but I might not find reliable material. | A campus-based app where students and professors can upload past exams and practice problems. |
 
 
 ### 4. Context Canvas
