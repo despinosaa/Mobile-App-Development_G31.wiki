@@ -310,28 +310,28 @@ SeneFavores is a mobile platform that allows students to request, offer, and com
 
 **Type 1: Descriptive**
 
-1.	What are the most frequently requested favor categories?
+1.	During what operation do users report crashes the most?
 
 **Type 2: Diagnostic**
 
-2.	Why do certain favor categories receive more responses than others?
-3.	What factors influence students to accept or decline a task?
-4.	How does the time of day affect the availability of helpers?
-5.	Are users more likely to complete favors for monetary rewards or other incentives?
+2.	How long does a user take to fill the form of a favor?
+3.	What is the most used filter when searching for a favor to make?
+4.	What is the less asked for favor category?
+5.	What factors lead users to cancel a favor request before it’s completed?
 
 **Type 3: Predictive**
 
 6.	What times of the semester see higher demand for tutoring favors?
-7.	Can we predict which favor types will have low fulfillment rates?
-8.	How likely is a user to return and request/offer another favor based on past interactions?
+7.	Which campus locations are most likely to have a high demand for favor requests in the future?
+8.	Which favors are the fastest to be accepted?
 
 **Type 4: Prescriptive**
 
-9.	What incentives should be introduced to encourage more participation?
+9.	Based on the ranking of favor categories from most to least requested, what strategies should be implemented to promote the less popular categories?
 
 **Type 5: Outcome-Oriented**
 
-10.	How can the app maximize user retention and engagement over time?
+10.	How can personalized notification settings increase the likelihood of users accepting favor requests?
 
 
 ### 6. VD Map
