@@ -385,8 +385,7 @@ Senefavores is an app designed to connect university students, enabling those wi
 
 ### 3. Context Canvas
 
-![Context Canvas](https://github.com/user-attachments/assets/33fea389-39c6-41da-b13b-d58e58fdae50)
-
+![Context Canvas](https://github.com/user-attachments/assets/c2fd847f-33cd-499a-be6f-d8ae25bf74f7)
 
 ### 4. Personas
 
