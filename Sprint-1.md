@@ -488,7 +488,7 @@ SeneFavores directly addresses the struggles observed in the empathy maps by pro
 
 **Type 5 - Cross-category**
 
-13. Are there patterns in the types of favors that require identity verification, and how can we improve user trust?  
+13. What patterns emerge in user interactions that lead to reported issues or conflicts, and how can we enhance the app's safety features?
 14. When during the semester does the app see peak activity, and how can we leverage these spikes to improve monetization and engagement?  
 
 
