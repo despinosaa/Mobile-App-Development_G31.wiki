@@ -586,7 +586,7 @@ SeneFavores directly addresses the struggles observed in the empathy maps by pro
 
 ### Ethics video
 
-Link:
+Link: [Video](https://youtu.be/hQE6LCJtE0o)
 
 
 ### Collaboration - Use technology Tools to Work Efficiently on a Team 
