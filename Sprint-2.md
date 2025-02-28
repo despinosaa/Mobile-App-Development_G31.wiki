@@ -33,15 +33,13 @@ The value proposition of SeneFavores lies in offering a comprehensive platform e
 
 # Micro Sprint 7 (MS7)
 
-### Objective
+1. At  this  point  you  have  identified basicvalue  proposition  of  your solution. Now,  youhave  to  complement  it  taking  into  account  the  following questions, How do the smart features help me to generate value?, Howdothe CAS features help me to generate value?.
 
-## MS2 Deliverables
+2. Now you must apply these aspects  and  concepts to your prototype. You mustdesignand  show  us  theseaspects in 2*X views(mockups). X is the number of members of your group
 
 
 # Micro Sprint 8 (MS8)
 
-### Objective
 
-## MS3 Deliverables
 
 
