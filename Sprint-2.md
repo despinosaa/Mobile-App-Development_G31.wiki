@@ -9,10 +9,26 @@ Each link will direct you to the detailed tasks and progress for each micro spri
 
 
 # Micro Sprint 6 (MS6)
+1. Value proposition of the solution
 
-### Objective
+The value proposition of SeneFavores lies in offering a comprehensive platform exclusively for university students, combining favor requests, on-campus purchases, and tutoring services in a single app. Unlike existing solutions like Rappi, which focus on city-wide delivery and favors without verifying user identity as students, SeneFavores creates a trusted environment by ensuring all users belong to the same university community. Furthermore, while students currently rely on informal channels like WhatsApp for tutoring requests, our app provides a structured and reliable space for both requesting and offering academic support. By integrating these services into one platform tailored specifically to student life, SeneFavores streamlines daily interactions and fosters collaboration within the campus.
 
-## MS1 Deliverables
+2. You must define important aspects of the UI/UX design: 
+
+(i) colour palette and its rationale
+
+
+(ii) fonts
+
+
+(iii) iconsand images
+
+
+(iv) UI prototype
+
+
+(v) navigational patterns
+
 
 
 # Micro Sprint 7 (MS7)
