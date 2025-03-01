@@ -20,6 +20,7 @@ The value proposition of SeneFavores lies in offering a comprehensive platform e
 
 (ii) fonts
 
+<img width="935" alt="image" src="https://github.com/user-attachments/assets/874c7e5f-5547-4f53-a5f2-0940cebeca22" />
 [Typography.pdf](https://github.com/user-attachments/files/19037336/Typography.pdf)
 
 
