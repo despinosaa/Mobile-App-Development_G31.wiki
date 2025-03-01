@@ -17,6 +17,10 @@ The value proposition of SeneFavores lies in offering a comprehensive platform e
 
 (i) colour palette and its rationale
 
+<img width="479" alt="image" src="https://github.com/user-attachments/assets/90badd02-09e2-4ca1-9348-cfa3813a54b9" />
+
+[colostyles.pdf](https://github.com/user-attachments/files/19037343/colostyles.pdf)
+
 
 (ii) fonts
 
@@ -27,13 +31,25 @@ The value proposition of SeneFavores lies in offering a comprehensive platform e
 
 (iii) iconsand images
 
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/b850d172-3166-402e-8eb8-361c343dc5d4" />
+
+[icons.pdf](https://github.com/user-attachments/files/19037345/icons.pdf)
+
 
 (iv) UI prototype
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/78ad0095-ce0a-4843-9940-c31456075165" />
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/261e4d51-a520-4835-befe-23372443f392" />
+
+[UIPrototype.pdf](https://github.com/user-attachments/files/19037350/UIPrototype.pdf)
 
 
 (v) navigational patterns
 
+![Screenshot 2025-03-01 011447](https://github.com/user-attachments/assets/992b1824-dc02-44cc-aae7-793efffe7caa)
 
+![flowchartDesign](https://github.com/user-attachments/assets/89a4875d-38f5-4952-91e9-3fc16e0fdd75)
 
 # Micro Sprint 7 (MS7)
 
