@@ -1,4 +1,4 @@
-In this sprint, we ...
+In this sprint, we will design our application's UI, incorporating everything we considered during the design thinking phase. Afterwards, we will start working on our product backlog, developing features while applying the concepts covered in class about architecture, design, and design patterns.
 
 To view the tasks associated with each MS, please visit the respective links below:
 - [Micro Sprint 6 (MS6)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2#micro-sprint-6-ms6)
