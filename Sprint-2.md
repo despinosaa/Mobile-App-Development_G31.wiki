@@ -53,7 +53,14 @@ The value proposition of SeneFavores lies in offering a comprehensive platform e
 
 # Micro Sprint 7 (MS7)
 
-1. At  this  point  you  have  identified basicvalue  proposition  of  your solution. Now,  youhave  to  complement  it  taking  into  account  the  following questions, How do the smart features help me to generate value?, Howdothe CAS features help me to generate value?.
+1. Value  proposition  of  the solution
+
+
+The value proposition of SeneFavores lies in offering a comprehensive platform exclusively for university students, combining favor requests, on-campus purchases, and tutoring services in a single app. Unlike existing solutions like Rappi, which focus on city-wide delivery and favors without verifying user identity as students, SeneFavores creates a trusted environment by ensuring all users belong to the same university community. Furthermore, while students currently rely on informal channels like WhatsApp for tutoring requests, our app provides a structured and reliable space for both requesting and offering academic support. By integrating these services into one platform tailored specifically to student life, SeneFavores streamlines daily interactions and fosters collaboration within the campus.
+
+The smart features of SeneFavores, such as personalized favor recommendations based on user behavior and activity patterns, help generate value by making the app more efficient and user-friendly. For example, the app can suggest popular time slots for tutoring sessions or highlight frequently requested favors, allowing users to quickly find and offer help. These features streamline the process, saving time and enhancing user satisfaction.
+
+Regarding CAS (Complex Adaptive System) features, SeneFavores generates value by fostering a dynamic, self-organizing community. As users interact—requesting favors, offering services, and completing tasks—the app continuously adapts by identifying demand trends and reward patterns. This adaptability ensures that the platform evolves alongside user needs, encouraging participation and trust within the student network. By balancing personalization and adaptability, SeneFavores creates a vibrant, efficient ecosystem tailored specifically to university life.
 
 2. Now you must apply these aspects  and  concepts to your prototype. You mustdesignand  show  us  theseaspects in 2*X views(mockups). X is the number of members of your group
 
