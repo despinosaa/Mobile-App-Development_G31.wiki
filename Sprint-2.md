@@ -62,7 +62,7 @@ The smart features of SeneFavores, such as personalized favor recommendations ba
 
 Regarding CAS (Complex Adaptive System) features, SeneFavores generates value by fostering a dynamic, self-organizing community. As users interact—requesting favors, offering services, and completing tasks—the app continuously adapts by identifying demand trends and reward patterns. This adaptability ensures that the platform evolves alongside user needs, encouraging participation and trust within the student network. By balancing personalization and adaptability, SeneFavores creates a vibrant, efficient ecosystem tailored specifically to university life.
 
-### 2. **12 mockup views:**
+### 2. **Mockup views:**
 
 
 
