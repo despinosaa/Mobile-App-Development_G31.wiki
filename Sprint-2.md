@@ -9,11 +9,12 @@ Each link will direct you to the detailed tasks and progress for each micro spri
 
 
 # Micro Sprint 6 (MS6)
-1. Value proposition of the solution
+
+### 1. **Value proposition of the solution**
 
 The value proposition of SeneFavores lies in offering a comprehensive platform exclusively for university students, combining favor requests, on-campus purchases, and tutoring services in a single app. Unlike existing solutions like Rappi, which focus on city-wide delivery and favors without verifying user identity as students, SeneFavores creates a trusted environment by ensuring all users belong to the same university community. Furthermore, while students currently rely on informal channels like WhatsApp for tutoring requests, our app provides a structured and reliable space for both requesting and offering academic support. By integrating these services into one platform tailored specifically to student life, SeneFavores streamlines daily interactions and fosters collaboration within the campus.
 
-2. You must define important aspects of the UI/UX design: 
+### 2. **UI/UX design**
 
 (i) colour palette and its rationale
 
@@ -53,8 +54,7 @@ The value proposition of SeneFavores lies in offering a comprehensive platform e
 
 # Micro Sprint 7 (MS7)
 
-1. Value  proposition  of  the solution
-
+### 1. **Value proposition of the solution**
 
 The value proposition of SeneFavores lies in offering a comprehensive platform exclusively for university students, combining favor requests, on-campus purchases, and tutoring services in a single app. Unlike existing solutions like Rappi, which focus on city-wide delivery and favors without verifying user identity as students, SeneFavores creates a trusted environment by ensuring all users belong to the same university community. Furthermore, while students currently rely on informal channels like WhatsApp for tutoring requests, our app provides a structured and reliable space for both requesting and offering academic support. By integrating these services into one platform tailored specifically to student life, SeneFavores streamlines daily interactions and fosters collaboration within the campus.
 
@@ -62,11 +62,7 @@ The smart features of SeneFavores, such as personalized favor recommendations ba
 
 Regarding CAS (Complex Adaptive System) features, SeneFavores generates value by fostering a dynamic, self-organizing community. As users interact—requesting favors, offering services, and completing tasks—the app continuously adapts by identifying demand trends and reward patterns. This adaptability ensures that the platform evolves alongside user needs, encouraging participation and trust within the student network. By balancing personalization and adaptability, SeneFavores creates a vibrant, efficient ecosystem tailored specifically to university life.
 
-2. Now you must apply these aspects  and  concepts to your prototype. You mustdesignand  show  us  theseaspects in 2*X views(mockups). X is the number of members of your group
-
-
-# Micro Sprint 8 (MS8)
-
+### 2. **12 mockup views:**
 
 
 
