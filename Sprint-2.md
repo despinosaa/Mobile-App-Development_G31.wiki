@@ -3,6 +3,7 @@ In this sprint, we will design our application's UI, incorporating everything we
 To view the tasks associated with each MS, please visit the respective links below:
 - [Micro Sprint 6 (MS6)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2#micro-sprint-6-ms6)
 - [Micro Sprint 7 (MS7)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2#micro-sprint-7-ms7)
+- [SPRINT 2 - FINAL REPORT](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2/_edit#sprint-2---final-report)
 
 Each link will direct you to the detailed tasks and progress for each micro sprint.
 
@@ -110,3 +111,7 @@ We choose this set of icons as they offer clarity, simplicity, and further memor
 ![Screenshot 2025-03-01 011447](https://github.com/user-attachments/assets/992b1824-dc02-44cc-aae7-793efffe7caa)
 
 ![flowchartDesign](https://github.com/user-attachments/assets/89a4875d-38f5-4952-91e9-3fc16e0fdd75)
+
+# SPRINT 2 - FINAL REPORT
+
+
