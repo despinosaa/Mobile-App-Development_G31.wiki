@@ -64,9 +64,9 @@ As a Complex Adaptive System (CAS), SeneFavores thrives on its ability to evolve
 
 ### 2. **Mockup views:**
 
-<img width="642" alt="image" src="https://github.com/user-attachments/assets/78ad0095-ce0a-4843-9940-c31456075165" />
+<img width="842" alt="image" src="https://github.com/user-attachments/assets/78ad0095-ce0a-4843-9940-c31456075165" />
 
-<img width="716" alt="image" src="https://github.com/user-attachments/assets/261e4d51-a520-4835-befe-23372443f392" />
+<img width="816" alt="image" src="https://github.com/user-attachments/assets/261e4d51-a520-4835-befe-23372443f392" />
 
 [UIPrototype.pdf](https://github.com/user-attachments/files/19037350/UIPrototype.pdf)
 
@@ -81,7 +81,7 @@ Rationale: Mucho texto
 
 (ii) fonts
 
-<img width="935" alt="image" src="https://github.com/user-attachments/assets/874c7e5f-5547-4f53-a5f2-0940cebeca22" />
+<img width="535" alt="image" src="https://github.com/user-attachments/assets/874c7e5f-5547-4f53-a5f2-0940cebeca22" />
 
 [Typography.pdf](https://github.com/user-attachments/files/19037336/Typography.pdf)
 
@@ -89,7 +89,7 @@ Rationale: We chose the Oswald font for the application because its clean, moder
 
 (iii) iconsand images
 
-<img width="683" alt="image" src="https://github.com/user-attachments/assets/b850d172-3166-402e-8eb8-361c343dc5d4" />
+<img width="483" alt="image" src="https://github.com/user-attachments/assets/b850d172-3166-402e-8eb8-361c343dc5d4" />
 
 [icons.pdf](https://github.com/user-attachments/files/19037345/icons.pdf)
 
