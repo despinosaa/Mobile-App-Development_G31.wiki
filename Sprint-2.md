@@ -64,9 +64,9 @@ As a Complex Adaptive System (CAS), SeneFavores thrives on its ability to evolve
 
 ### 2. **Mockup views:**
 
-<img width="442" alt="image" src="https://github.com/user-attachments/assets/78ad0095-ce0a-4843-9940-c31456075165" />
+<img width="642" alt="image" src="https://github.com/user-attachments/assets/78ad0095-ce0a-4843-9940-c31456075165" />
 
-<img width="516" alt="image" src="https://github.com/user-attachments/assets/261e4d51-a520-4835-befe-23372443f392" />
+<img width="716" alt="image" src="https://github.com/user-attachments/assets/261e4d51-a520-4835-befe-23372443f392" />
 
 [UIPrototype.pdf](https://github.com/user-attachments/files/19037350/UIPrototype.pdf)
 
