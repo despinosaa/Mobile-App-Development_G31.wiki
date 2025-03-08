@@ -3,7 +3,7 @@ In this sprint, we will design our application's UI, incorporating everything we
 To view the tasks associated with each MS, please visit the respective links below:
 - [Micro Sprint 6 (MS6)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2#micro-sprint-6-ms6)
 - [Micro Sprint 7 (MS7)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2#micro-sprint-7-ms7)
-- [SPRINT 2 - FINAL REPORT](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2/_edit#sprint-2---final-report)
+- [SPRINT 2 - FINAL REPORT](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2#sprint-2---final-report)
 
 Each link will direct you to the detailed tasks and progress for each micro sprint.
 
