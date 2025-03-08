@@ -64,5 +64,39 @@ As a Complex Adaptive System (CAS), SeneFavores thrives on its ability to evolve
 
 ### 2. **Mockup views:**
 
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/78ad0095-ce0a-4843-9940-c31456075165" />
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/261e4d51-a520-4835-befe-23372443f392" />
+
+[UIPrototype.pdf](https://github.com/user-attachments/files/19037350/UIPrototype.pdf)
 
 
+(i) colour palette and its rationale
+
+<img width="479" alt="image" src="https://github.com/user-attachments/assets/90badd02-09e2-4ca1-9348-cfa3813a54b9" />
+
+[colostyles.pdf](https://github.com/user-attachments/files/19037343/colostyles.pdf)
+
+Rationale: Mucho texto
+
+(ii) fonts
+
+<img width="935" alt="image" src="https://github.com/user-attachments/assets/874c7e5f-5547-4f53-a5f2-0940cebeca22" />
+
+[Typography.pdf](https://github.com/user-attachments/files/19037336/Typography.pdf)
+
+Rationale: We chose the Oswald font for the application because its clean, modern design enhances readability and lends a distinctive, contemporary aesthetic to the user interface. Oswald's bold and refined letterforms make it highly legible across various device sizes and resolutions, ensuring a consistent and engaging user experience. Additionally, its versatile style harmonizes well with the app’s overall visual design, helping to create a cohesive and professional look that supports both content clarity and brand identity.
+
+(iii) iconsand images
+
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/b850d172-3166-402e-8eb8-361c343dc5d4" />
+
+[icons.pdf](https://github.com/user-attachments/files/19037345/icons.pdf)
+
+Rationale: Mucho texto
+
+(v) navigational patterns
+
+![Screenshot 2025-03-01 011447](https://github.com/user-attachments/assets/992b1824-dc02-44cc-aae7-793efffe7caa)
+
+![flowchartDesign](https://github.com/user-attachments/assets/89a4875d-38f5-4952-91e9-3fc16e0fdd75)
