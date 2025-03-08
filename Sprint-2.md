@@ -85,8 +85,11 @@ Rationale: Mucho texto
 
 [Typography.pdf](https://github.com/user-attachments/files/19037336/Typography.pdf)
 
-Rationale: We chose the Oswald font for the application because its clean, modern design enhances readability and lends a distinctive, contemporary aesthetic to the user interface. Oswald's bold and refined letterforms make it highly legible across various device sizes and resolutions, ensuring a consistent and engaging user experience. Additionally, its versatile style harmonizes well with the app’s overall visual design, helping to create a cohesive and professional look that supports both content clarity and brand identity.
+Rationale: We picked the Oswald font for our app because it brings a modern, clean look that makes everything easy to read. Its clear, bold letters help key parts of our design stand out, making sure that headings and important details grab your attention. At the same time, it works really well in longer texts, so the content remains comfortable to read no matter where you see it.
 
+Another big reason for choosing Oswald is that it fits perfectly with our overall style. It gives the app a fresh and energetic vibe that matches our brand, making the interface feel friendly and modern. Whether you’re on a big tablet or a small phone screen, Oswald adapts nicely, keeping the text legible and the design consistent.
+
+In short, using Oswald helps us create an engaging, clear, and stylish experience for users. It’s a simple yet effective choice that enhances both the look and the usability of our app.
 (iii) iconsand images
 
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/b850d172-3166-402e-8eb8-361c343dc5d4" />
