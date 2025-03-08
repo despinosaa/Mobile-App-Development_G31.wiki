@@ -77,7 +77,11 @@ As a Complex Adaptive System (CAS), SeneFavores thrives on its ability to evolve
 
 [colostyles.pdf](https://github.com/user-attachments/files/19037343/colostyles.pdf)
 
-Rationale: Mucho texto
+Rationale: 
+
+We have selected for our application four colors, and a scale of gray. The scale of gray  promotes balance, sophistication, and clarity. They create a solid foundation for text readability and clean layouts, essential for user interfaces by providing enough variety to give a sense of dimension. Then for the four colors, we choose as our primary color in the app being mikado yellow (# FFA6A6) to relate with the Uniandes community, as this color is emblematic of the Uniandes color identity, though it’s not the exact yellow the university uses as we are not an official entity of the university, but we want to evoke the sense of familiarity to the students,  also  its vibrant and energetic, evoking optimism, and enthusiasm. This color naturally draws attention, making it ideal for calls-to-action, as for our app we need students to be motivated to help each other. 
+Following  this color, we choose three complementary colors for the app, that each have the role of representing an important category in our, the first one is Orange Web (# FFB14B) that it has the responsibility of representing private classes (“Tutorias”). We think this color symbolizes warmth, encouragement, and communication, qualities strongly associated with effective tutoring. Its vibrancy represents the dynamic and supportive relationship between tutor and learner, encouraging engagement and enthusiasm for learning.  Followed up, we chose light red (# FF9090)to symbolize favors (“Favores”), as it represents acts of kindness and support from the heart of students. It highlights the spirit of generosity and community collaboration, emphasizing the pure intent of assistance and shared knowledge. Finally the light sky blue (# 8DC4EC) symbolizes purchases (“compras”) as we wish to not represent greed through the choice of green, as this is usually related to money, we wish to go further from such ideals, and aim to evoke a calming and reassuring feeling, highlighting transparency and trustworthy exchanges between students, as we are trusting important resources as money to our community.
+
 
 (ii) fonts
 
@@ -97,7 +101,9 @@ In short, using Oswald helps us create an engaging, clear, and stylish experienc
 
 [icons.pdf](https://github.com/user-attachments/files/19037345/icons.pdf)
 
-Rationale: Mucho texto
+Rationale: 
+
+We choose this set of icons as they offer clarity, simplicity, and further memorability, enhancing the desired user experience through intuitive design and  thoughtful symbolism.  First we aimed towards functional clarity, with icons design specifically for the recognition of actions such as "Create Favour," "Profile," "Filter," "Edit Profile", “Phone”, "Favours History" and "Rating" as these have an universally recognizable design, this helps the user with understanding of the app, simplifying the user navigation and user experience. Icons like "Collapse Settings," "Expand Settings," and "Sort Favours" feature clear visual metaphors that reduce cognitive load, making actions quick and accessible. And finally the icon that represents home we decided to choose an igloo as it creates a unique visual shock factor. Unlike conventional home icons being a house, this is a playful and unexpected icon immediately capturing the attention of the user, providing a memorable and distinct visual cue. This choice not only helps differentiate the application from others but also supports strong brand recall. The igloo symbolizes shelter, warmth, and community, metaphorically reinforcing the application's core values of connectivity and supportive interaction in an easy-to-remember and impactful manner.
 
 (v) navigational patterns
 
