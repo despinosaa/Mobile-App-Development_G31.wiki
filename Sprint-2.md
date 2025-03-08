@@ -90,6 +90,7 @@ Rationale: We picked the Oswald font for our app because it brings a modern, cle
 Another big reason for choosing Oswald is that it fits perfectly with our overall style. It gives the app a fresh and energetic vibe that matches our brand, making the interface feel friendly and modern. Whether you’re on a big tablet or a small phone screen, Oswald adapts nicely, keeping the text legible and the design consistent.
 
 In short, using Oswald helps us create an engaging, clear, and stylish experience for users. It’s a simple yet effective choice that enhances both the look and the usability of our app.
+
 (iii) iconsand images
 
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/b850d172-3166-402e-8eb8-361c343dc5d4" />
