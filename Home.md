@@ -9,7 +9,7 @@ This space will provide you with all the necessary information regarding our ong
   * [Micro Sprint 2 (MS2)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-2-ms2)
   * [Micro Sprint 3 (MS3)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-3-ms3)
   * [Micro Sprint 4 (MS4)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#micro-sprint-4-ms4)
-  * [SPRINT 1 - Final Report](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-1#sprint-1)
+  * [SPRINT 1 - Final Report](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2#sprint-2---final-report)
 
 [Sprint 2](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2)
   * [Micro Sprint 6 (MS6)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-2#micro-sprint-2-ms2)
