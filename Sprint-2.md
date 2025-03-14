@@ -114,4 +114,16 @@ We choose this set of icons as they offer clarity, simplicity, and further memor
 
 # SPRINT 2 - FINAL REPORT
 
+## Implemented business questions:
+
+
+* Type 4
+What are the campus locations where favors are most frequently requested, and how could partnerships with local businesses benefit from this data?
+
+## Analytics pipeline
+
+
+## Implemented features
+* Register / Log in through Microsoft Azure
+
 
