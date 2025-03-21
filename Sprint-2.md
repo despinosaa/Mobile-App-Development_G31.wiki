@@ -127,3 +127,20 @@ What are the campus locations where favors are most frequently requested, and ho
 * Register / Log in through Microsoft Azure
 
 
+## Architectural design
+
+![image](https://github.com/user-attachments/assets/fbe3cced-4c3a-4ef5-a689-54a3f03465d1)
+
+## Architectural patterns
+
+![image](https://github.com/user-attachments/assets/a294ea8a-e05d-40c5-bd11-0a8db79560f9)
+
+![image](https://github.com/user-attachments/assets/f76df9b9-ee1b-45db-ade4-c610a9cb85a3)
+
+![image](https://github.com/user-attachments/assets/29372b2f-23da-4717-b930-383a90415387)
+
+![image](https://github.com/user-attachments/assets/a88b0458-f411-4ebf-91b0-d0ddd8c7bbfe)
+
+
+
+
