@@ -135,7 +135,7 @@ What are the campus locations where favors are most frequently requested, and ho
 
 ![image](https://github.com/user-attachments/assets/e654356a-4ae8-46ab-93e6-e1e36a194bc7)
 
-![image](https://github.com/user-attachments/assets/f76df9b9-ee1b-45db-ade4-c610a9cb85a3)
+![image](https://github.com/user-attachments/assets/fb2a3d6b-bce4-4eb6-9105-71c26bef1528)
 
 ![image](https://github.com/user-attachments/assets/6d8b2427-0660-43d1-934d-df4b76d994c0)
 
