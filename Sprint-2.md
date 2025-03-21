@@ -133,7 +133,7 @@ What are the campus locations where favors are most frequently requested, and ho
 
 ## Architectural patterns
 
-![image](https://github.com/user-attachments/assets/a294ea8a-e05d-40c5-bd11-0a8db79560f9)
+![image](https://github.com/user-attachments/assets/e654356a-4ae8-46ab-93e6-e1e36a194bc7)
 
 ![image](https://github.com/user-attachments/assets/f76df9b9-ee1b-45db-ade4-c610a9cb85a3)
 
