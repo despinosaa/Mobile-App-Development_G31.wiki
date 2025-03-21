@@ -114,20 +114,27 @@ We choose this set of icons as they offer clarity, simplicity, and further memor
 
 # SPRINT 2 - FINAL REPORT
 
-## Implemented business questions:
+## 1. Business questions 
+
+List all the business questions that you
+will implement, in this sprint, with their respective type (and rationale if necessary).
+The implemented BQ should be part of the list you made for the Sprint 1
+deliverable. (This is evaluated in the Wiki). Remember it is mandatory that the BQs
+must be implemented in the analytics system.
+Note 1: “If you received some feedback about it and you had to change some
+questions, please leave a comment about it.”
+Note 2: “You have to do this in order to enable the presentation of the Viva-Voce.”
 
 
-* Type 4
-What are the campus locations where favors are most frequently requested, and how could partnerships with local businesses benefit from this data?
 
-## Analytics pipeline
+## 2. Analytics pipeline
 
-
-## Implemented features
-* Register / Log in through Microsoft Azure
+Describe and deliver a diagram of your
+design of your analytics stack/pipeline. (This is evaluated in the Wiki)
 
 
-## Architectural design
+## 3. Architectural design
+You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. 
 
 ![image](https://github.com/user-attachments/assets/fbe3cced-4c3a-4ef5-a689-54a3f03465d1)
 
@@ -144,4 +151,11 @@ What are the campus locations where favors are most frequently requested, and ho
 ![image](https://github.com/user-attachments/assets/2d6161f3-8e3c-46ad-a050-24219afd69b8)
 
 
+## 4. List of implemented features
 
+a. 1 functionality that uses at least one sensor in the phone.
+b. 1 functionality that answers type 2 questions.
+c. 1 functionality that is context aware.
+d. 1 functionality that is considered smart features.
+e. 1 functionality that allows users authentication.
+f. 1 functionality that uses external services.
