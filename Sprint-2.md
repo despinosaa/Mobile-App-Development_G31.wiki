@@ -171,8 +171,7 @@ The following business questions were implemented in this sprint, each categoriz
 ### FLUTTER AD
 ### Architectural patterns
 ![image](https://github.com/user-attachments/assets/3f38665c-ca84-46b0-9433-e9cef7460a0d)
-![image](https://github.com/user-attachments/assets/fd965950-b121-4160-aa77-0cf61644af92)
-![image](https://github.com/user-attachments/assets/ba5b8227-8212-438e-b76a-6644d73801f3)
+![image](https://github.com/user-attachments/assets/f8c23c80-52f6-4570-a5cb-3849c6a521e5)![image](https://github.com/user-attachments/assets/ba5b8227-8212-438e-b76a-6644d73801f3)
 ![image](https://github.com/user-attachments/assets/151d5e85-1a16-4b92-a07a-3b617f00f2d9)
 ![image](https://github.com/user-attachments/assets/8024c4e7-181e-48b6-a5d2-3bfe214a1df7)
 
