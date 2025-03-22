@@ -194,3 +194,7 @@ User authentication is implemented on the `LogInScreen`, allowing users to sign 
 
 **f. External Service Integration (Supabase Connection)**  
 The app integrates with Supabase as an external service for data persistence and authentication. `FavorRepository` and `UserRepository` connect to Supabase to manage favor data (e.g., creating, fetching favors) and user data (e.g., profiles, authentication). This enables real-time data synchronization and secure storage, ensuring a reliable and scalable platform.
+
+## Ethics video
+
+Link: 
