@@ -153,14 +153,14 @@ You should provide a complete architecture design that shows us the Architecture
 
 The SeneFavores app implements the following six features, each meeting specific requirements and enhancing the user experience for university students:
 
-**a. Sensor-Based Functionality (GPS for Favor Creation Restriction)**  
-We implemented a feature that uses the phone’s GPS sensor to restrict favor creation. When a user attempts to create a favor of type "Favor" or "Compra" on the `CreateFavorScreen`, the app checks their location via `LocationHelper`. If the user is not within the campus boundaries, the creation is disabled, ensuring campus-specific favors are only created by on-campus users.
+**a. Sensor-Based Functionality (GPS for Storing Favor Location)**  
+We implemented a feature that uses the phone’s GPS sensor to capture the user’s location when creating a favor. On the `CreateFavorScreen`, `LocationHelper` retrieves the user’s current location, which is then stored in Supabase alongside the favor details (e.g., latitude and longitude). This allows each favor to record the location where it was requested, providing valuable context for future analysis.
 
 **b. Type 2 Question Response (Average Response Time for Favors)**  
 This feature answers the Type 2 question, "What is the average time it takes for users to receive a first response to their requests?" On the `CreateFavorScreen`, when a user selects a favor category, a message displays the average response time for that category (e.g., "The average response time for this type of favor is: 15 minutes"). This is calculated using historical data stored in Supabase, providing users with valuable insights before creating a favor.
 
-**c. Context-Aware Functionality (GPS for Favor Acceptance Restriction)**  
-A context-aware feature uses GPS to restrict favor acceptance. On the `FavorScreen`, users can only accept favors of type "Favor" or "Compra" if they are inside the campus, as determined by `LocationHelper`. If the user is outside the campus, the "Accept" button is disabled, ensuring that location-specific favors are only accepted by on-campus users, enhancing the app’s contextual relevance.
+**c. Context-Aware Functionality (GPS for Favor Creation and Acceptance Restriction)**  
+A context-aware feature uses GPS to restrict both favor creation and acceptance based on the user’s location. On the `CreateFavorScreen` and `FavorScreen`, `LocationHelper` checks if the user is inside the campus boundaries (latitude 4.598 to 4.605, longitude -74.069 to -74.062). If the user is outside the campus, the app disables creating and accepting favors of type "Favor" or "Compra," ensuring these actions are only available to on-campus users.
 
 **d. Smart Feature (Smart Sorting Based on User History)**  
 We implemented a smart feature that sorts favors on the `HomeScreen` based on the user’s history. Using data from Supabase, the app identifies the favor category the user accepts most frequently (e.g., "Tutoría") and prioritizes those favors in the list. This personalized sorting, driven by `FavorViewModel`, enhances user experience by making relevant favors more accessible.
