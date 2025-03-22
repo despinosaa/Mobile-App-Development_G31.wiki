@@ -116,9 +116,33 @@ We choose this set of icons as they offer clarity, simplicity, and further memor
 
 ## 1. Business questions 
 
-List all the business questions that you will implement, in this sprint, with their respective type (and rationale if necessary).
-Remember it is mandatory that the BQs must be implemented in the analytics system.
+The following business questions were implemented in this sprint, each categorized by type and answered using appropriate methods to support SeneFavores’ development and user experience:
 
+- **Type 1 - App's Telemetry**  
+  - **Question**: What are the main causes of app crashes, and on which screens do they occur most frequently?  
+    - **Implementation**: Answered using a Power BI dashboard connected to Supabase, which collects crash logs and screen usage data to identify patterns.  
+    - **Rationale**: Understanding crash causes and their locations helps prioritize bug fixes, improving app stability and user satisfaction.  
+  - **Question**: What is the average response time of the app on different devices and operating system versions?  
+    - **Implementation**: Answered via the Power BI dashboard, analyzing performance metrics stored in Supabase across devices and OS versions.  
+    - **Rationale**: Identifying performance bottlenecks ensures the app runs smoothly for all users, enhancing accessibility and retention.  
+
+- **Type 2 - User Experience**  
+  - **Question**: What is the average time it takes for users to receive a first response to their requests?  
+    - **Implementation**: Answered within the app on the `CreateFavorScreen`. When a user selects a favor category, a message displays the average response time (e.g., "The average response time for this type of favor is: 15 minutes"), calculated using historical data from Supabase.  
+    - **Rationale**: Providing this information helps users set expectations for their favor requests, improving transparency and user experience.
+
+- **Type 4 - Benefits from Data**  
+  - **Question**: Which favor categories could be most attractive to potential sponsors or companies interested in targeted advertising?  
+    - **Implementation**: Answered using the Power BI dashboard, which analyzes favor category usage data from Supabase to identify trends.  
+    - **Rationale**: Highlighting popular categories enables targeted advertising opportunities, creating potential revenue streams for the app.  
+  - **Question**: What are the campus locations where favors are most frequently requested, and how could partnerships with local businesses benefit from this data?  
+    - **Implementation**: Answered via the Power BI dashboard, leveraging location data stored with each favor in Supabase to map request hotspots.  
+    - **Rationale**: Identifying high-demand locations allows for strategic partnerships with local businesses (e.g., coffee shops near popular spots), enhancing user convenience and monetization.
+
+- **Type 5 - Cross-Category**  
+  - **Question**: When during the semester does the app see peak activity, and how can we leverage these spikes to improve monetization and engagement?  
+    - **Implementation**: Answered using the Power BI dashboard, analyzing temporal usage patterns in Supabase to identify peak activity periods.  
+    - **Rationale**: Understanding peak times enables targeted promotions or features (e.g., increased rewards during exams), boosting engagement and potential revenue.
 
 
 ## 2. Analytics pipeline
