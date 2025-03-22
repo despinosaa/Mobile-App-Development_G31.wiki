@@ -197,4 +197,4 @@ The app integrates with Supabase as an external service for data persistence and
 
 ## Ethics video
 
-Link: 
+Link: [Ethics Video](https://youtu.be/KihAeFF3BOA)
