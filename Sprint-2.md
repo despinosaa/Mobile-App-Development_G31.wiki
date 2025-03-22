@@ -159,9 +159,7 @@ The following business questions were implemented in this sprint, each categoriz
 ### Architectural patterns
 
 ![image](https://github.com/user-attachments/assets/e654356a-4ae8-46ab-93e6-e1e36a194bc7)
-
-![image](https://github.com/user-attachments/assets/fb2a3d6b-bce4-4eb6-9105-71c26bef1528)
-
+![image](https://github.com/user-attachments/assets/49fc0d9d-41b4-4506-993f-45812c0a773c)
 ![image](https://github.com/user-attachments/assets/6d8b2427-0660-43d1-934d-df4b76d994c0)
 
 ### Navigation component
