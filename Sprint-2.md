@@ -170,12 +170,6 @@ The following business questions were implemented in this sprint, each categoriz
 
 ### Architectural tactics
 
-Below are the architectural tactics for your SeneFavores app, described in text format (without diagrams). Each tactic includes a description, rationale, and benefits, focusing on the design decisions that address specific quality attributes like usability, maintainability, and performance.
-
----
-
-### Architectural Tactics in SeneFavores
-
 **1. Location-Based Access Control**  
 - **Description**: This tactic uses the phone’s GPS to restrict favor creation and acceptance based on the user’s location. On the `CreateFavorScreen` and `FavorScreen`, `LocationHelper` checks if the user is within the campus boundaries (latitude 4.598 to 4.605, longitude -74.069 to -74.062). If the user is outside, the app disables creating and accepting favors of type "Favor" or "Compra."  
 - **Rationale**: Ensures that campus-specific favors are only accessible to users physically present on campus, aligning with the app’s goal of facilitating localized favor exchanges within the university community.  
