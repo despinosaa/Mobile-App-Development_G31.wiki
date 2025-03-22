@@ -116,29 +116,24 @@ We choose this set of icons as they offer clarity, simplicity, and further memor
 
 ## 1. Business questions 
 
-List all the business questions that you
-will implement, in this sprint, with their respective type (and rationale if necessary).
-The implemented BQ should be part of the list you made for the Sprint 1
-deliverable. (This is evaluated in the Wiki). Remember it is mandatory that the BQs
-must be implemented in the analytics system.
-Note 1: “If you received some feedback about it and you had to change some
-questions, please leave a comment about it.”
-Note 2: “You have to do this in order to enable the presentation of the Viva-Voce.”
+List all the business questions that you will implement, in this sprint, with their respective type (and rationale if necessary).
+Remember it is mandatory that the BQs must be implemented in the analytics system.
 
 
 
 ## 2. Analytics pipeline
 
-Describe and deliver a diagram of your
-design of your analytics stack/pipeline. (This is evaluated in the Wiki)
+Describe and deliver a diagram of your design of your analytics stack/pipeline.
 
 
 ## 3. Architectural design
 You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. 
 
+### KOTLIN AD
+
 ![image](https://github.com/user-attachments/assets/fbe3cced-4c3a-4ef5-a689-54a3f03465d1)
 
-## Architectural patterns
+### Architectural patterns
 
 ![image](https://github.com/user-attachments/assets/e654356a-4ae8-46ab-93e6-e1e36a194bc7)
 
@@ -146,16 +141,32 @@ You should provide a complete architecture design that shows us the Architecture
 
 ![image](https://github.com/user-attachments/assets/6d8b2427-0660-43d1-934d-df4b76d994c0)
 
-## Navigation component
+### Navigation component
 
 ![image](https://github.com/user-attachments/assets/2d6161f3-8e3c-46ad-a050-24219afd69b8)
+
+### FLUTTER AD
+
 
 
 ## 4. List of implemented features
 
-a. 1 functionality that uses at least one sensor in the phone.
-b. 1 functionality that answers type 2 questions.
-c. 1 functionality that is context aware.
-d. 1 functionality that is considered smart features.
-e. 1 functionality that allows users authentication.
-f. 1 functionality that uses external services.
+The SeneFavores app implements the following six features, each meeting specific requirements and enhancing the user experience for university students:
+
+**a. Sensor-Based Functionality (GPS for Favor Creation Restriction)**  
+We implemented a feature that uses the phone’s GPS sensor to restrict favor creation. When a user attempts to create a favor of type "Favor" or "Compra" on the `CreateFavorScreen`, the app checks their location via `LocationHelper`. If the user is not within the campus boundaries, the creation is disabled, ensuring campus-specific favors are only created by on-campus users.
+
+**b. Type 2 Question Response (Average Response Time for Favors)**  
+This feature answers the Type 2 question, "What is the average time it takes for users to receive a first response to their requests?" On the `CreateFavorScreen`, when a user selects a favor category, a message displays the average response time for that category (e.g., "The average response time for this type of favor is: 15 minutes"). This is calculated using historical data stored in Supabase, providing users with valuable insights before creating a favor.
+
+**c. Context-Aware Functionality (GPS for Favor Acceptance Restriction)**  
+A context-aware feature uses GPS to restrict favor acceptance. On the `FavorScreen`, users can only accept favors of type "Favor" or "Compra" if they are inside the campus, as determined by `LocationHelper`. If the user is outside the campus, the "Accept" button is disabled, ensuring that location-specific favors are only accepted by on-campus users, enhancing the app’s contextual relevance.
+
+**d. Smart Feature (Smart Sorting Based on User History)**  
+We implemented a smart feature that sorts favors on the `HomeScreen` based on the user’s history. Using data from Supabase, the app identifies the favor category the user accepts most frequently (e.g., "Tutoría") and prioritizes those favors in the list. This personalized sorting, driven by `FavorViewModel`, enhances user experience by making relevant favors more accessible.
+
+**e. User Authentication (Microsoft Authenticator Integration)**  
+User authentication is implemented on the `LogInScreen`, allowing users to sign in using Microsoft Authenticator (via Azure). `UserViewModel` and `UserRepository` handle the authentication process, connecting to Supabase Auth to verify user identity. This ensures that only verified university students can access the app, fostering a trusted campus community.
+
+**f. External Service Integration (Supabase Connection)**  
+The app integrates with Supabase as an external service for data persistence and authentication. `FavorRepository` and `UserRepository` connect to Supabase to manage favor data (e.g., creating, fetching favors) and user data (e.g., profiles, authentication). This enables real-time data synchronization and secure storage, ensuring a reliable and scalable platform.
