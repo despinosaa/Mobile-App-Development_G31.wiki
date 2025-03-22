@@ -147,7 +147,7 @@ The following business questions were implemented in this sprint, each categoriz
 
 ## 2. Analytics pipeline
 
-Describe and deliver a diagram of your design of your analytics stack/pipeline.
+![image](https://github.com/user-attachments/assets/c750ac17-af6f-43aa-82e6-6c5800080ecb)
 
 
 ## 3. Architectural design
