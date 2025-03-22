@@ -151,7 +151,6 @@ The following business questions were implemented in this sprint, each categoriz
 
 
 ## 3. Architectural design
-You should provide a complete architecture design that shows us the Architecture design, architecture, and design patterns and tactics that you are going to use. 
 
 ### KOTLIN AD
 
