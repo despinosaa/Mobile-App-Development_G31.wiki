@@ -168,6 +168,30 @@ The following business questions were implemented in this sprint, each categoriz
 
 ![image](https://github.com/user-attachments/assets/2d6161f3-8e3c-46ad-a050-24219afd69b8)
 
+### Architectural tactics
+
+Below are the architectural tactics for your SeneFavores app, described in text format (without diagrams). Each tactic includes a description, rationale, and benefits, focusing on the design decisions that address specific quality attributes like usability, maintainability, and performance.
+
+---
+
+### Architectural Tactics in SeneFavores
+
+**1. Location-Based Access Control**  
+- **Description**: This tactic uses the phone’s GPS to restrict favor creation and acceptance based on the user’s location. On the `CreateFavorScreen` and `FavorScreen`, `LocationHelper` checks if the user is within the campus boundaries (latitude 4.598 to 4.605, longitude -74.069 to -74.062). If the user is outside, the app disables creating and accepting favors of type "Favor" or "Compra."  
+- **Rationale**: Ensures that campus-specific favors are only accessible to users physically present on campus, aligning with the app’s goal of facilitating localized favor exchanges within the university community.  
+- **Benefits**: Enhances security by preventing off-campus users from participating in location-specific favors, improves user experience with clear feedback (e.g., disabled actions with messages), and allows flexibility for extending location-based rules in the future.
+
+**2. Centralized Navigation**  
+- **Description**: Jetpack Navigation is used to manage screen transitions centrally in `AppNavHost.kt`, defining all navigation routes (e.g., `login`, `home`, `favorScreen`) in a single place for screens like `LogInScreen`, `HomeScreen`, and `FavorScreen`.  
+- **Rationale**: Centralizing navigation ensures a consistent and predictable flow across the app, simplifying the management of screen transitions and data passing (e.g., `Favor` objects) between screens.  
+- **Benefits**: Provides predictable navigation for users (e.g., seamless transitions from `FavorScreen` to `HistoryScreen`), improves maintainability by reducing navigation bugs, and supports scalability by allowing new screens to be added easily with new routes.
+
+**3. Dependency Injection with Hilt**  
+- **Description**: Hilt is used for dependency injection to provide instances of `FavorViewModel`, `UserViewModel`, `FavorRepository`, and `UserRepository`. `UserRepository` is marked as `@Singleton` for a single instance, while ViewModels are scoped to their lifecycle using `@HiltViewModel` and `@Inject`.  
+- **Rationale**: Dependency injection simplifies the creation and management of dependencies, ensuring proper initialization and scoping while reducing manual dependency passing across the app.  
+- **Benefits**: Decouples components (e.g., `FavorViewModel` doesn’t need to know how `FavorRepository` is created), enhances testability by allowing dependency mocking (e.g., for unit tests), and ensures consistency with a single `UserRepository` instance for user session management.
+
+
 ### FLUTTER AD
 ### Architectural patterns
 ![image](https://github.com/user-attachments/assets/3f38665c-ca84-46b0-9433-e9cef7460a0d)
