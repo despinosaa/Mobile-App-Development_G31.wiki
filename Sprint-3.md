@@ -2,11 +2,6 @@
 
 In this sprint, we continued developing our mobile application, incorporating advanced features such as eventual connectivity strategies, multithreading, local storage, and caching. Below are the required components for the deliverable.
 
----
-
-## Eventual Connectivity Strategy
-
-Network Falling Back to Cache
 
 ---
 
@@ -23,6 +18,12 @@ Network Falling Back to Cache
 
 ### Type 3 - Features analysis
 * Which app features have a usage rate below 5% of weekly active users, suggesting possible improvements or removal?
+
+---
+
+## Eventual Connectivity Strategy
+
+Network Falling Back to Cache
 
 
 ---
