@@ -4,48 +4,31 @@ En este sprint continuamos con el desarrollo de nuestra aplicación móvil, incl
 
 ---
 
-# 1. Funcionalidades implementadas
+# 1. Nuevas Pregunta de negocio implementadas
 
 ---
 
-# 2. Pregunta de negocio (BQ) implementada
+# 2. Estrategia de conectividad eventual
 
 ---
 
-# 3. Estrategia de conectividad eventual
+# 3. Estrategia de almacenamiento local
 
 ---
 
-# 4. Estrategia de almacenamiento local
+# 4. Estrategia de multithreading/concurrencia
 
 ---
 
-# 5. Estrategia de multithreading/concurrencia
+# 5. Estrategia de caching
 
 ---
 
-# 6. Estrategia de caching
+# 6. Explicación de las estrategias implementadas por otros miembros del equipo
 
 ---
 
-# 7. Explicación de las estrategias implementadas por otros miembros del equipo
+# 7. Ética y buenas prácticas
 
 ---
 
-# 8. Pruebas en dispositivo real
-
----
-
-# 9. Evidencia de subida del APK (Firebase / TestFlight)
-
----
-
-# 10. Evidencia del uso correcto de Git y herramientas de colaboración
-
----
-
-# 11. Ética y buenas prácticas
-
----
-
-# 12. Observaciones y aprendizajes del Sprint
