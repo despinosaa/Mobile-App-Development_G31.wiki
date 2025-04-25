@@ -53,10 +53,6 @@ We’ll implement a simple in memory LRU cache (using Androids LruCache<K, V>) t
 
 ---
 
-## Explanation of Strategies Implemented by Other Team Members
-
----
-
 ## Ethics and Best Practices
 
 ---
