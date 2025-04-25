@@ -1,34 +1,33 @@
 # Sprint 3 - Final Report
 
-En este sprint continuamos con el desarrollo de nuestra aplicación móvil, incluyendo funcionalidades avanzadas como estrategias de conectividad eventual, multithreading, almacenamiento local, y caching. A continuación, se detallan los componentes requeridos para el entregable.
+In this sprint, we continued developing our mobile application, incorporating advanced features such as eventual connectivity strategies, multithreading, local storage, and caching. Below are the required components for the deliverable.
 
 ---
 
-# 1. Nuevas Pregunta de negocio implementadas
+# 1. New Business Questions Implemented
 
 ---
 
-# 2. Estrategia de conectividad eventual
+# 2. Eventual Connectivity Strategy
 
 ---
 
-# 3. Estrategia de almacenamiento local
+# 3. Local Storage Strategy
 
 ---
 
-# 4. Estrategia de multithreading/concurrencia
+# 4. Multithreading/Concurrency Strategy
 
 ---
 
-# 5. Estrategia de caching
+# 5. Caching Strategy
 
 ---
 
-# 6. Explicación de las estrategias implementadas por otros miembros del equipo
+# 6. Explanation of Strategies Implemented by Other Team Members
 
 ---
 
-# 7. Ética y buenas prácticas
+# 7. Ethics and Best Practices
 
 ---
-
