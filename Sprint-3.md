@@ -45,6 +45,9 @@ We implemented a multithreading strategy using Futures and Isolates, native to t
 
 ## Caching Strategy
 
+### Hive (Flutter)
+To support offline access and improve load performance, we implemented a persistent caching strategy using the local storage setup provided by Hive. By leveraging Hive's lightweight, high-speed NoSQL database, we are able to cache favor request data directly on the device, ensuring it persists across sessions. This allows users to access previously fetched content even without an internet connection. Our caching layer is tightly integrated with the app’s data flow, enabling quick reads and writes while maintaining data integrity. This persistent caching strategy enhances the user experience by reducing loading times and providing a reliable fallback when network access is unavailable, all without the complexity of more traditional database solutions.
+
 ---
 
 ## Explanation of Strategies Implemented by Other Team Members
