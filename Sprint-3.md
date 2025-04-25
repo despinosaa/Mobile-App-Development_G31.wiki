@@ -1,63 +1,51 @@
-In this sprint, we ...
+# Sprint 3 - Final Report
 
-To view the tasks associated with each MS, please visit the respective links below:
+En este sprint continuamos con el desarrollo de nuestra aplicación móvil, incluyendo funcionalidades avanzadas como estrategias de conectividad eventual, multithreading, almacenamiento local, y caching. A continuación, se detallan los componentes requeridos para el entregable.
 
-1. [Micro Sprint 1 (MS1)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-3#micro-sprint-1-ms1)
-2. [Micro Sprint 2 (MS2)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-3#micro-sprint-2-ms2)
-3. [Micro Sprint 3 (MS3)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-3#micro-sprint-3-ms3)
-4. [Micro Sprint 4 (MS4)](https://github.com/despinosaa/Mobile-App-Development_G31/wiki/Sprint-3#micro-sprint-4-ms4)
+---
 
-Each link will direct you to the detailed tasks and progress for each micro sprint.
+# 1. Funcionalidades implementadas
 
+---
 
-# Micro Sprint 1 (MS1)
+# 2. Pregunta de negocio (BQ) implementada
 
-### Objective
+---
 
-## MS1 Deliverables
+# 3. Estrategia de conectividad eventual
 
+---
 
-# Micro Sprint 2 (MS2)
+# 4. Estrategia de almacenamiento local
 
-### Objective
+---
 
-## MS2 Deliverables
+# 5. Estrategia de multithreading/concurrencia
 
+---
 
-# Micro Sprint 3 (MS3)
+# 6. Estrategia de caching
 
-### Objective
+---
 
-## MS3 Deliverables
+# 7. Explicación de las estrategias implementadas por otros miembros del equipo
 
+---
 
-# Micro Sprint 4 (MS4)
+# 8. Pruebas en dispositivo real
 
-### Objective
+---
 
-## MS4 Deliverables
+# 9. Evidencia de subida del APK (Firebase / TestFlight)
 
+---
 
-# Contribution Tracking
+# 10. Evidencia del uso correcto de Git y herramientas de colaboración
 
-**Daniela Espinosa's contributions**
-* xx
+---
 
-**Miguel Gomez's contributions**
-* xx
+# 11. Ética y buenas prácticas
 
-**Pablo Ortega's contributions**
-* xx
+---
 
-**Daniel Pedroza's contributions**
-* xx
-
-**David Perez's contributions**
-* xx
-
-**Santiago Sinisterra's contributions**
-* xx
-
-# Ethics Component
-Video
-
+# 12. Observaciones y aprendizajes del Sprint
