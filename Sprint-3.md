@@ -25,14 +25,13 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 Network Falling Back to Cache
 
+---
+
+## Local Storage Strategy
 
 ---
 
 ## Multithreading/Concurrency Strategy
-
----
-
-## Local Storage Strategy
 
 ---
 
