@@ -8,8 +8,8 @@ In this sprint, we continued developing our mobile application, incorporating ad
 ## Business Questions Implemented
 
 ### Type 1 – App's Telemetry
-* How long does the app stay in the background before users reopen it?
-* What percentage of API requests result in timeouts or failed responses?
+* What is the average response time of each screen?
+* What is the average response time of the app through time?
 
 ### Type 2 - Direct user experience improvement
 * How many users have posted a favor request but have not received any responses in the last 24 hours?
