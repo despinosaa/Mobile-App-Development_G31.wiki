@@ -2,6 +2,23 @@
 
 In this sprint, we continued developing our mobile application, incorporating advanced features such as eventual connectivity strategies, multithreading, local storage, and caching. Below are the required components for the deliverable.
 
+---
+
+## Features
+
+- List all pending favors
+- Sort favors by category
+- Sort favors by publish time (ascending or descending)
+- Sort favors using the smart feature
+- Log in with Microsoft authentication
+- Accept a favor
+- Publish a favor
+- View accepted favors
+- View requested favors
+- View profile data
+- Update mobile number
+- View profile reviews
+- Log out
 
 ---
 
