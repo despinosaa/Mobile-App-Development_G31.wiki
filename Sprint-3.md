@@ -6,6 +6,10 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 # 1. Business Questions Implemented
 
+Type 1 – App's Telemetry
+How often do users experience errors during signup or login?
+What percentage of API requests result in timeouts or failed responses?
+
 Type 2 - Direct user experience improvement
 
 How many users have posted a favor request but have not received any responses in the last 24 hours?
