@@ -23,7 +23,9 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 ## Eventual Connectivity Strategy
 
-Network Falling Back to Cache
+### Network Falling Back to Cache
+
+For our favor app, we adopted the Network Falling Back to Cache strategy as our eventual connectivity solution. This approach ensures that users always see relevant content, even when there is no internet connection. When the app is opened with an active connection, it fetches the latest 50 favor requests from Supabase, displays them to the user, and stores them locally using Hive or SQLite. If the app is opened without connectivity, or if the request to Supabase fails due to a network error or server issue, the app automatically loads and displays the most recently cached favor data. This ensures continuity of experience, allowing users to browse favor requests even in offline environments. Additionally, if the connection is lost while browsing or submitting a favor, the app queues the actions locally and retries them once the connection is restored, notifying the user that the operation will be completed later. This strategy was chosen to provide a robust user experience that prioritizes real-time data when available but guarantees functionality during offline scenarios. It aligns with our application's goals of responsiveness, reliability, and user trust.
 
 ---
 
