@@ -4,7 +4,13 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 ---
 
-## 1. Business Questions Implemented
+## Eventual Connectivity Strategy
+
+Network Falling Back to Cache
+
+---
+
+## Business Questions Implemented
 
 ### Type 1 – App's Telemetry
 * How long does the app stay in the background before users reopen it?
@@ -21,28 +27,22 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 ---
 
-## 2. Eventual Connectivity Strategy
-
-Network Falling Back to Cache
+## Multithreading/Concurrency Strategy
 
 ---
 
-## 3. Local Storage Strategy
+## Local Storage Strategy
 
 ---
 
-## 4. Multithreading/Concurrency Strategy
+## Caching Strategy
 
 ---
 
-## 5. Caching Strategy
+## Explanation of Strategies Implemented by Other Team Members
 
 ---
 
-## 6. Explanation of Strategies Implemented by Other Team Members
-
----
-
-## 7. Ethics and Best Practices
+## Ethics and Best Practices
 
 ---
