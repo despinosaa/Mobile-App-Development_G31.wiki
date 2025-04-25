@@ -39,7 +39,7 @@ For flutter we implemented a local storage strategy using Hive, a lightweight No
 ## Multithreading/Concurrency Strategy
 
 ### Future & Isolate (Flutter)
-We implemented a multithreading strategy using Futures and Isolates, which are native concurrency mechanisms in Flutter. We use Futures to handle non-blocking operations such as fetching favors from Supabase and writing to local storage with Hive, allowing these tasks to run asynchronously without interrupting the UI thread. Additionally, for more demanding tasks—such as parsing large JSON responses or preparing complex data to display—we utilize Isolates, which execute code in a separate memory space, ensuring that heavy processing does not affect the responsiveness of the app. With this approach, we fulfill the requirement of incorporating at least one multithreading strategy, ensuring better performance and a smooth user experience even under concurrent workloads.
+We implemented a multithreading strategy using Futures and Isolates, which are native concurrency mechanisms in Flutter. We use Futures to handle non-blocking operations such as fetching favors from Supabase and writing to local storage with Hive, allowing these tasks to run asynchronously without interrupting the UI thread. Additionally, for more demanding tasks such as parsing large JSON responses or preparing complex data to display we utilize Isolates, which execute code in a separate memory space, ensuring that heavy processing does not affect the responsiveness of the app. With this approach, we fulfill the requirement of incorporating at least one multithreading strategy, ensuring better performance and a smooth user experience even under concurrent workloads.
 
 ---
 
