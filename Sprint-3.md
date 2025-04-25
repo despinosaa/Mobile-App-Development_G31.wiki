@@ -4,7 +4,7 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 ---
 
-# 1. New Business Questions Implemented
+# 1. Business Questions Implemented
 
 ---
 
