@@ -31,9 +31,14 @@ For our favor app, we adopted the Network Falling Back to Cache strategy as our 
 
 ## Local Storage Strategy
 
+### Hive (Flutter)
+In our favor app, we implemented a local storage strategy using Hive, a lightweight NoSQL database designed for efficient local persistence of structured data such as JSON. Hive allows us to store and retrieve the most recent favor requests quickly and without complex setup. This approach provides a fast and reliable way to maintain essential data across sessions, ensuring that users can access previously loaded content even when the app is offline. Hive was chosen over alternatives like SQLite or SharedPreferences due to its simplicity, performance, and native support for storing lists of objects, making it an ideal solution for our caching needs.
+
 ---
 
 ## Multithreading/Concurrency Strategy
+
+
 
 ---
 
