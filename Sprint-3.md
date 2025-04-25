@@ -23,6 +23,8 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 ## 2. Eventual Connectivity Strategy
 
+Network Falling Back to Cache
+
 ---
 
 ## 3. Local Storage Strategy
