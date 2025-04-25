@@ -7,7 +7,8 @@ In this sprint, we continued developing our mobile application, incorporating ad
 # 1. Business Questions Implemented
 
 Type 1 – App's Telemetry
-How often do users experience errors during signup or login?
+
+How long does the app stay in the background before users reopen it?
 What percentage of API requests result in timeouts or failed responses?
 
 Type 2 - Direct user experience improvement
@@ -17,6 +18,7 @@ What days and times show the highest request and response activity, allowing us 
 What is the acceptance rate of requests based on the offered reward, to recommend optimal amounts?
 
 Type 3 - Features analysis
+
 Which app features have a usage rate below 5% of weekly active users, suggesting possible improvements or removal?
 
 
