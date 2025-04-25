@@ -34,12 +34,18 @@ For both kotlin and flutter we adopted the Network Falling Back to Cache strateg
 ### Hive (Flutter)
 For flutter we implemented a local storage strategy using Hive, a lightweight NoSQL database designed for efficient local persistence of structured data such as JSON. Hive allows us to store and retrieve the most recent favor requests quickly and without complex setup. This approach provides a fast and reliable way to maintain essential data across sessions, ensuring that users can access previously loaded content even when the app is offline. Hive was chosen over alternatives like SQLite or SharedPreferences due to its simplicity, performance, and native support for storing lists of objects, making it an ideal solution for our caching needs.
 
+### Local Persistence with Room and DataStore (Kotlin)
+In our Kotlin module we’ll persist recent favours in a lightweight on device database by using Jetpack’s Room ORM: each favour is stored as a simple entity with its JSON payload and a syncedAt timestamp, and we expose a Flow<List<FavourEntity>> so the UI always reads the latest snapshot without blocking the main thread. For very small helper data we’ll lean on Proto DataStore schema driven ideal for key value pairs so we don’t overburden Room with trivial records. This combination gives us a pure Kotlin, Jetpack first solution that keeps essential data across sessions, survives process death, and ensures offline resilience without the complexity of manual file I/O or custom serializers.
+
 ---
 
 ## Multithreading/Concurrency Strategy
 
 ### Future & Isolate (Flutter)
 We implemented a multithreading strategy using Futures and Isolates, native to the Flutter framework. We use Futures to manage asynchronous operations such as network requests to Supabase and local caching with Hive, ensuring the main UI thread remains unblocked. Additionally, we use an Isolate specifically during the process of extracting and processing all the favor requests. This operation involves parsing potentially large amounts of data, which could impact the performance of the app if executed on the main thread. By offloading this task to an isolate, we ensure that the data processing happens in parallel without affecting the user experience. This implementation fulfills the requirement of applying at least one multithreading/concurrency strategy in our app and enhances the app's ability to handle large datasets efficiently.
+
+### Concurrency with Coroutines & WorkManager (Kotlin)
+We’ll adopt a coroutine based model where all non UI work, such as network calls, data storage or heavier data processing, runs off the main thread on appropriate background dispatchers. The UI thread remains entirely free for rendering. Any longer lived synchronization or cleanup tasks are handed off to our background work framework which manages retries and system constraints. This approach keeps the user interface smooth, simplifies our concurrency code, and relies solely on Kotlin’s native tooling rather than platform specific hacks.
 
 ---
 
