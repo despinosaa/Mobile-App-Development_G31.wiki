@@ -21,26 +21,26 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 ---
 
-# 2. Eventual Connectivity Strategy
+## 2. Eventual Connectivity Strategy
 
 ---
 
-# 3. Local Storage Strategy
+## 3. Local Storage Strategy
 
 ---
 
-# 4. Multithreading/Concurrency Strategy
+## 4. Multithreading/Concurrency Strategy
 
 ---
 
-# 5. Caching Strategy
+## 5. Caching Strategy
 
 ---
 
-# 6. Explanation of Strategies Implemented by Other Team Members
+## 6. Explanation of Strategies Implemented by Other Team Members
 
 ---
 
-# 7. Ethics and Best Practices
+## 7. Ethics and Best Practices
 
 ---
