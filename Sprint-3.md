@@ -81,4 +81,6 @@ We’ll implement a simple in memory LRU cache (using Androids LruCache<K, V>) t
 
 ## Ethics and Best Practices
 
+Link: [Ethics Video](https://www.youtube.com/watch?v=VOqjN96FU7k)
+
 ---
