@@ -1,5 +1,5 @@
 In this sprint, we ...
 
-# Ethics Component
+## Ethics Component
 Video
 
