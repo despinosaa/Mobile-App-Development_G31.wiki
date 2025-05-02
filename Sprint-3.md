@@ -33,8 +33,9 @@ In this sprint, we continued developing our mobile application, incorporating ad
 * What days and times show the highest request and response activity, allowing us to suggest the best times to post?
 * What is the acceptance rate of requests based on the offered reward, to recommend optimal amounts?
 
-### Type 3 - Features analysis
-* Which app features have a usage rate below 5% of weekly active users, suggesting possible improvements or removal?
+### Type 5 - Cross category
+* What percentage of users engage in both offering and requesting?
+
 
 ---
 
