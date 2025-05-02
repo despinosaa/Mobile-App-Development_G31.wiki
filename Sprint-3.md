@@ -30,7 +30,7 @@ In this sprint, we continued developing our mobile application, incorporating ad
 
 ### Type 2 - Direct user experience improvement
 * How many users have posted a favor request but have not received any responses in the last 24 hours?
-* What days and times show the highest request and response activity, allowing us to suggest the best times to post?
+* At what time shows the highest request and response activity, allowing us to suggest the best times to post?
 * What is the acceptance rate of requests based on the offered reward, to recommend optimal amounts?
 
 ### Type 5 - Cross category
