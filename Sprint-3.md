@@ -34,7 +34,7 @@ In this sprint, we continued developing our mobile application, incorporating ad
 * What is the acceptance rate of requests based on the offered reward, to recommend optimal amounts?
 
 ### Type 5 - Cross category
-* What percentage of users engage in both offering and requesting?
+* What percentage of active users engage in both offering and requesting?
 
 
 ---
