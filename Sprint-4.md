@@ -10,11 +10,118 @@
 
 
 # 3. Implemented features by Sprint
+
 ## Sprint 2
+
+### User Authentication & Account Management
+- **Log in with Microsoft Authentication**  
+  Users can sign in using Microsoft Authenticator (via Azure) on the `LogInScreen`. `UserViewModel` and `UserRepository` handle authentication with Supabase Auth, ensuring only verified university students can access the app.
+- **View Profile Data**  
+  Users can view their profile information (e.g., name, email, phone, profile picture, and stars/rating) on a dedicated profile screen.
+
+### Favor Creation & Management
+- **Publish a Favor**  
+  Users can create and publish a favor on the `CreateFavorScreen`. This includes specifying details like title, description, category, reward, and favor time.
+- **GPS for Storing Favor Location** (Sensor-Based Functionality)  
+  When creating a favor, the app uses the phone’s GPS sensor (via `LocationHelper`) to capture and store the user’s location (latitude and longitude) in Supabase. This adds location context to each favor.
+- **GPS-Based Restriction for Favor Creation** (Context-Aware Functionality)  
+  The app restricts favor creation for "Favor" and "Compra" categories to users within campus boundaries (latitude 4.598 to 4.605, longitude -74.069 to -74.062). `LocationHelper` checks the user’s location on the `CreateFavorScreen`.
+- **Average Response Time for Favors** (Type 2 Question Response)  
+  On the `CreateFavorScreen`, when a user selects a favor category, the app displays the average response time for that category (e.g., "The average response time for this type of favor is: 15 minutes"), calculated using historical data from Supabase.
+- **View Requested Favors**  
+  Users can view a list of favors they have requested, likely on the `HistoryScreen` under the "Solicitados" tab.
+
+### Favor Browsing & Interaction
+- **List All Pending Favors**  
+  Users can view a list of all pending favors on the `HomeScreen`.
+- **Sort Favors by Category**  
+  Favors can be sorted by category (e.g., "Favor", "Compra", "Tutoría") on the `HomeScreen`.
+- **Smart Sorting Based on User History** (Smart Feature)  
+  On the `HomeScreen`, favors are sorted based on the user’s history. The app prioritizes favors in the category the user accepts most frequently (e.g., "Tutoría"), using data from Supabase and managed by `FavorViewModel`.
+- **Accept a Favor**  
+  Users can accept a pending favor on the `FavorScreen`, updating its status to "accepted" (handled by `FavorViewModel`).
+- **GPS-Based Restriction for Favor Acceptance** (Context-Aware Functionality)  
+  The app restricts favor acceptance for "Favor" and "Compra" categories to users within campus boundaries, using `LocationHelper` on the `FavorScreen`.
+
+### Navigation & UI
+- **Bottom Navigation Bar**  
+  The app includes a `BottomNavigationBar` for easy navigation between main screens: "Home" (`HomeScreen`), "Create Favor" (`CreateFavorScreen`), and "History" (`HistoryScreen`).
+- **Account Access from Header**  
+  The `SenefavoresHeader` includes an account icon that navigates to the account/profile screen.
+
+### Data Management & External Integration
+- **Supabase Connection** (External Service Integration)  
+  The app integrates with Supabase for data persistence and authentication. `FavorRepository` and `UserRepository` manage favor data (e.g., creating, fetching, updating favors) and user data (e.g., profiles, authentication), ensuring real-time synchronization and secure storage.
+
 
 ## Sprint 3
 
+### User Authentication & Account Management
+- **Log out**  
+  Users can log out of the app, likely from the account or profile section.
+- **Change Password**  
+  Users can change their password in their profile.
+- **View Profile Reviews**  
+  Users can view reviews associated with their profile, likely showing feedback from other users about their favor interactions.
+- **Offline Support for Login and Registration**  
+  On the `LogInScreen` and registration screen, if there’s no internet connection, the app blocks login/registration attempts and displays a warning: "No connection."
+- **Offline Support for Account Information**  
+  On the account screen, user profile information (e.g., name, email, phone) is stored in local storage and displayed even when offline. The "Change Password" button is disabled with a warning: "Connect to the internet to change your password."
+- **Offline Support for Change Password**  
+  On the change password screen, the "Change Password" button is blocked when offline, displaying a warning: "Connect to the internet to change your password."
+
+### Favor Creation & Management
+- **Cancel a Favor**  
+  On the `PendingFavorDetailScreen` and `AcceptedFavorDetailScreen`, users can cancel a favor they requested by updating its status to "cancelled" (handled by `FavorViewModel`).
+- **Offline Support for Favor Creation**  
+  On the `CreateFavorScreen`, if there’s no internet connection, the app displays a warning: "The favor will be published when there is an internet connection." The favor is saved locally, and on the `HistoryScreen`, it appears with an indication that it’s "pending publication."
+
+### Favor Browsing & Interaction
+- **Sort Favors by Publish Time**  
+  Favors can be sorted by publish time in ascending or descending order on the `HomeScreen`.
+- **View Accepted Favors**  
+  Users can view a list of favors they have accepted, likely on the `HistoryScreen` under the "Aceptados" tab.
+- **Offline Support for Home Screen**  
+  On the `HomeScreen`, pending favors are saved in local storage and displayed even when offline. A warning "No connection" is shown, but the list remains accessible.
+- **Offline Support for History Screen**  
+  On the `HistoryScreen`, requested and accepted favors are saved in local storage and displayed when offline. A warning "No connection" is shown, and buttons (e.g., "Cancelar", "Finalizar", "Hacer Reseña") are disabled.
+- **Offline Support for Favor Acceptance**  
+  On the `FavorScreen`, the "Accept" button is disabled when offline, with a warning: "No connection. Connect to the internet to accept favors."
+
+### Review & Rating System
+- **Submit a Review**  
+  After a favor is completed, users can submit a review for the senetendero on the review screen (accessed from `DoneFavorDetailScreen` via the "Hacer Reseña" button). This likely includes a rating (stars) and comments.
+- **Offline Support for Reviews**  
+  On the review screen (accessed from `DoneFavorDetailScreen`), the "Submit Review" button (e.g., "Hacer Reseña") is blocked when offline, displaying a warning: "No connection."
+
+### Additional Features
+- **Favor Status Tracking**  
+  The app tracks favor statuses ("pending", "accepted", "done", "cancelled") and displays them on the detail screens with appropriate colors (e.g., green for "Finalizado", yellow for "Pendiente", green for "Aceptado").
+- **Favor Time Specification**  
+  Users can specify a `favor_time` when creating a favor, which is stored and displayed as part of the favor details.
+
 ## Sprint 4
+
+### Favor Browsing & Interaction
+- **View Favor Details**  
+  Users can view detailed information about a favor (e.g., title, description, category, reward, location, status, requester/senetendero info) on the `DoneFavorDetailScreen`, `PendingFavorDetailScreen`, and `AcceptedFavorDetailScreen`.
+- **Finalize an Accepted Favor**  
+  On the `AcceptedFavorDetailScreen`, users can mark a favor as "done" by updating its status (handled by `FavorViewModel`).
+- **Cancel an Accepted Favor**  
+  On the `AcceptedFavorDetailScreen`, users can mark a favor as "canelled" by updating its status (handled by `FavorViewModel`).
+- **Cancel a Pending Favor**  
+  On the `PendingFavorDetailScreen`, users can mark a favor as "canelled" by updating its status (handled by `FavorViewModel`).
+- **View Senetendero Information**  
+  On the `AcceptedFavorDetailScreen`, users can view detailed information about the senetendero (e.g., name, email, phone, profile picture, rating) via a dialog.
+- **Make a review on a Completed Favor**  
+  On the `DoneFavorDetailScreen`, users can make a review on a completed favor (handled by `FavorViewModel`).
+- **Offline Support for DoneFavorDetailScreen**  
+  On the `DoneFavorDetailScreen`, a "No connection" warning is shown, and buttons ("Hacer Reseña") are disabled.
+- **Offline Support for PendingFavorDetailScreen**  
+  On the `PendingFavorDetailScreen`, a "No connection" warning is shown, and buttons ("Cancelar") are disabled.
+- **Offline Support for AcceptedFavorDetailScreen**  
+  On the `AcceptedFavorDetailScreen`, a "No connection" warning is shown, and buttons ("Finalizar, Cancelar, Senetendero") are disabled.
+
 
 # 3. Implemented BQ by Sprint
 
@@ -57,8 +164,7 @@
 - How do peak activity periods correlate with academic events (e.g., exams or project deadlines), and what monetization strategies could capitalize on these trends?
 
 ### Type 5 - Cross category
-- What is the overlap between users who frequently request favors and those who leave reviews, and how can this inform a loyalty program?
-
+- What percentage of completed favors receive a review, and how can this metric guide improvements in user engagement or review incentives?
 
 # 4. Eventual Connectivity Strategies
 
