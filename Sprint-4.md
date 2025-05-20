@@ -1,7 +1,25 @@
 # 1. Senefavores value proposition
 
+SeneFavores redefines campus life by delivering a robust, student-exclusive platform that empowers university students to request, offer, and complete favors ranging from errands and purchases to tutoring seamlessly within a trusted community. Building on its foundation, Sprint 4 enhances this value with advanced features, actionable insights, and resilient connectivity, making it an indispensable tool for academic and social collaboration.
+
+### Built on Implemented Features
+SeneFavores now offers a comprehensive suite of tools tailored to student needs. From secure Microsoft Authentication and detailed favor management, to smart sorting based on user history, the app simplifies finding and completing tasks. Sprint 4 introduces detailed favor views, senetendero information, and a review system for completed favors, fostering accountability and trust. Offline support across all screens storing favors and profiles locally, disabling actions with clear warnings ensures uninterrupted access, even without internet. This resilience, powered by local storage strategies like Hive and Room, and concurrency models like coroutines, keeps the app responsive and reliable, adapting to real-world connectivity challenges.
+
+### Driven by Implemented Business Questions
+The app’s value is amplified by data-driven insights. Telemetry questions, such as identifying frequent crash locations, optimize performance across devices and screens, ensuring a smooth experience. User experience questions reveal response times and peak activity periods, guiding students on when to post favors for maximum engagement. Benefits from data highlight lucrative sponsorship opportunities tying peak activity to academic events like exams and campus hotspots for local partnerships. Cross-category analysis, including the percentage of reviewed completed favors, informs engagement strategies, encouraging a culture of feedback that enhances community trust.
+
+### Supported by the Revenue Model
+SeneFavores’ dual revenue model fuels its growth while delivering value. The freemium version, with interstitial ads before favor interactions, keeps the app accessible, generating revenue from every request or acceptance. The subscription tier eliminates ads and offers a daily favor with increased visibility, incentivizing upgrades with enhanced functionality. This model, refined by data on reward-based acceptance rates and activity spikes, ensures sustainability while rewarding active users, aligning financial success with student needs.
+
+### Enhanced by Collected Data
+Real-time data from Supabase, enriched by offline capabilities and caching (e.g., LRU for location data), provides a dynamic ecosystem. Students benefit from personalized favor suggestions and reliable offline access, while the app captures trends such as favor locations and review rates to attract sponsors and partners. This data-driven adaptability, as a Complex Adaptive System, anticipates demand (e.g., tutoring spikes before exams) and adjusts rewards, creating a self-improving network that maximizes engagement and monetization.
+
+### Justification of Value
+For students, SeneFavores eliminates the inefficiencies of informal favor networks, replacing awkward requests with a structured, verified platform. Its offline-first design ensures accessibility during unreliable campus Wi-Fi, while smart features and detailed interactions save time and build connections. For the university and businesses, the app’s data unlocks targeted advertising and partnerships, turning student activity into economic opportunities. This holistic value convenience, trust, and revenue potential positions SeneFavores as the ultimate campus collaboration solution, evolving with its users to meet their ever-changing needs.
+
 
 # 2. Performance evaluation
+
 ## Evaluation before micro-optimizations
 
 ## Micro-optimizations design and justification
