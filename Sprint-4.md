@@ -229,9 +229,11 @@ As a group, we noticed that our **Tips** section was recalculating four differen
 So we wrapped each calculation in a `remember(...)` block keyed only on the data it actually depends on (`allFavors` and `selectedCategory`). That way, each expensive filter+sum operation only runs when those inputs change, not on every frame.
 
 New variables:
+
 ![image](https://github.com/user-attachments/assets/74ca0f7a-ccfd-4c21-8806-38f5b209a8d7)
 
 New column:
+
 ![image](https://github.com/user-attachments/assets/84e151a2-06b6-4c93-8bb0-3134f9ad089b)
 
 # Micro-Optimization: Hoisting `painterResource` Calls
@@ -241,6 +243,20 @@ In our “Accept Tutoring Favor” screens `RatingStars` composable, we original
 So we moved the two `painterResource` calls outside of the loop, so each drawable is loaded **once** per recomposition and then reused for all five stars.
 
 ![image](https://github.com/user-attachments/assets/91180289-a86c-4be7-9084-55e25f7ddc31)
+
+# Micro-Optimization: Memoize `AnnotatedString`s in a `LaunchedEffect`
+
+In our **Create Review** screen we originally rebuilt five separate `AnnotatedString.Builder` instances on every recomposition just to render the favor’s metadata (Título, Descripción, Hora, Estado, Senetendero). By hoisting those builds into a single `LaunchedEffect` that only runs once—after `favor` is loaded—we eliminate repeated allocations and GC churn.
+
+So we declared state holders for each `AnnotatedString` then we loaded the `favor` in one `LaunchedEffect, then built all five annotated strings in a second `LaunchedEffect(favor, acceptUserName)` so they could be used in our UI `Text(...)` calls
+
+Information in variables: 
+
+![image](https://github.com/user-attachments/assets/007795fc-7715-471f-846d-cf5901855f08)
+
+UI display:
+
+![image](https://github.com/user-attachments/assets/9f83b70a-82c0-4331-bf55-00e7bd747e90)
 
 
 ## Evaluation after micro-optimization
