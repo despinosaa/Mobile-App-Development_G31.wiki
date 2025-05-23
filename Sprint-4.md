@@ -33,40 +33,49 @@ Explanation: This scenario involves a user initiating a favor request, which is 
 
 ![image](https://github.com/user-attachments/assets/f64d048f-40d2-4517-b906-cd087e68b5f2)
 
+In this picture we can see the Profilers summary for the apps main thread (ple.senefavores) over a 17.78 s capture. The state breakdown shows it spending most of its time sleeping (≈71 %), with ≈18 % running and occasional runnable and waiting slices. The “Longest running events” list highlights frame related work Choreographer#doFrame calls of ~150 ms, animation and Recomposer:recompose tasks of ~127 ms, indicating that a significant portion of time is spent driving UI updates and recomposition on the main thread.
+
 **RenderThread**
 
 ![image](https://github.com/user-attachments/assets/10e37e5c-2d14-492c-825b-d10f85b262f9)
+
+In this picture we can see the RenderThreads summary view, where nearly all of its 17.78 s capture (~99 %) shows “No thread activity,” punctuated by six short sleeping intervals. A handful of DrawFrames, dispatchFrameCallbacks, and prepareAndDraw events each lasting ~20–23 ms demonstrate that actual GPU command emission is infrequent and generally completes within the per-frame budget.
 
 **GPU completion**
 
 ![image](https://github.com/user-attachments/assets/59a9ed62-b502-4b9b-9850-ab9de52e6570)
 
+In this picture we can see the dedicated GPU completion threads timeline. It spends the bulk of its time sleeping (≈88 %), waking only to wait for GPU work to finish. The “waiting for GPU completion” events dominate the top 10 list, lasting up to ~3 ms, reflecting the CPU’s synchronization stalls as it awaits the GPU signal that rendering commands have been executed.
 
 ##### GPU Rendering
 
 **Profile HWUI rendering:**
-
 
 ![image](https://github.com/user-attachments/assets/24a1464a-8bcb-4c65-804b-3ca9f3d63894)
 ![image](https://github.com/user-attachments/assets/6aeefd9c-e7a0-458c-9688-230626ee814f)
 ![image](https://github.com/user-attachments/assets/c726e7ab-a5f7-445b-8db4-090ad50c6213)
 ![image](https://github.com/user-attachments/assets/21df17d7-454c-4d65-9009-531ba5c32669)
 
+In these pictures we can see the HWUI rendering timeline broken down into its constituent pipeline stages record, measure, layout, draw, and GPU submission, for four key moments in the “Create Favor” flow (initial list, empty form, typed form, keyboard open). Each colored bar stack shows exactly how long each phase takes per frame, for example, when the form appears you get a big spike in measure/layout, and when the keyboard pops up theres extra draw and GPU work. In short, the app is doing a lot of heavy lifting every time the UI changes, multiple full hierarchy traversals, redraws, and GPU uploads, which eats into your 16 ms frame budget and is the root cause of the jank we observed
+
 **Janky frames:**
 
 ![image](https://github.com/user-attachments/assets/725c4fc5-2bfe-4385-a23e-839ee3eeb280)
 
+In this picture we can see the Janky Frames panel: each vertical block is a frame, and the tall red bars mark those that exceeded the 16 ms VSync deadline. Multiple red blocks scattered across the timeline confirm that the UI experienced frame drops (stutters) during the scenario, likely when form fields appeared or the list scrolled.
 
 **Janky frames zoom in**
 
 ![image](https://github.com/user-attachments/assets/77e9c475-ced4-488f-a569-040ad8ad0afa)
 
+In this picture we can see a zoomed-in slice of the main and RenderThread timelines on janky frames. Labeled phases, dispatchFrameCallbacks, Choreographer#doFrame, animation, traversal, Record View#draw(), VRI[MainActivity], overlap and push total frame time beyond the threshold, clearly illustrating which steps (layout, drawing, recomposition) contribute most to the jank.
 
 ##### Overdrawing
 ![image](https://github.com/user-attachments/assets/1f3e9399-6aa3-4a64-9d03-f546fde1cdbe)
 ![image](https://github.com/user-attachments/assets/6331d7d8-6d8b-458a-831b-c8e977a5600c)
 ![image](https://github.com/user-attachments/assets/227504c7-c46d-4022-ae15-b732b915b44e)
 
+In this picture we can see the overdraw debug overlay on three screens of the flow (list, empty form, keyed form). Bright red regions indicate pixels that are being rendered multiple times in one frame, in this case, heavy red over the list backgrounds and form card indicates excessive overdraw that should be reduced to improve GPU efficiency.
 
 ##### Memory management
 ![image](https://github.com/user-attachments/assets/faf92e8d-bdf3-40d7-8784-6f71d37f145d)
@@ -76,7 +85,7 @@ Explanation: This scenario involves a user initiating a favor request, which is 
 ![image](https://github.com/user-attachments/assets/62f9c679-050f-4495-8979-96d4bdd73114)
 ![image](https://github.com/user-attachments/assets/74bf2cef-3618-46b8-a84f-deb95185eb92)
 
-
+In these pictures we can see overall and snapshot memory usage during the “Create Favor” scenario. The first graph shows a stable total around 250–270 MB, broken down into Java heap (~40–50 MB), native (~38 MB), graphics (~80–90 MB), code, and stack. The two snapshots side-by-side reveal a small Java heap growth (~39 → 48 MB) and slight fluctuation in graphics memory as views are inflated and bitmaps are buffered, while other regions (native, code) remain roughly constant.
 
 #### Scenario 2. Accept tutoring favor
 Action: User selects a tutoring favor request from the app's list and confirms their intent to fulfill it.
