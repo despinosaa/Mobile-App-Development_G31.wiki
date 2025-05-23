@@ -6,16 +6,16 @@ SeneFavores redefines campus life by delivering a robust, student-exclusive plat
 SeneFavores now offers a comprehensive suite of tools tailored to student needs. From secure Microsoft Authentication and detailed favor management, to smart sorting based on user history, the app simplifies finding and completing tasks. Sprint 4 introduces detailed favor views, senetendero information, and a review system for completed favors, fostering accountability and trust. Offline support across all screens storing favors and profiles locally, disabling actions with clear warnings ensures uninterrupted access, even without internet. This resilience, powered by local storage strategies like Hive and Room, and concurrency models like coroutines, keeps the app responsive and reliable, adapting to real-world connectivity challenges.
 
 ### Driven by Implemented Business Questions
-The app’s value is amplified by data-driven insights. Telemetry questions, such as identifying frequent crash locations, optimize performance across devices and screens, ensuring a smooth experience. User experience questions reveal response times and peak activity periods, guiding students on when to post favors for maximum engagement. Benefits from data highlight lucrative sponsorship opportunities tying peak activity to academic events like exams and campus hotspots for local partnerships. Cross-category analysis, including the percentage of reviewed completed favors, informs engagement strategies, encouraging a culture of feedback that enhances community trust.
+The apps value is amplified by data-driven insights. Telemetry questions, such as identifying frequent crash locations, optimize performance across devices and screens, ensuring a smooth experience. User experience questions reveal response times and peak activity periods, guiding students on when to post favors for maximum engagement. Benefits from data highlight lucrative sponsorship opportunities tying peak activity to academic events like exams and campus hotspots for local partnerships. Cross-category analysis, including the percentage of reviewed completed favors, informs engagement strategies, encouraging a culture of feedback that enhances community trust.
 
 ### Supported by the Revenue Model
-SeneFavores’ dual revenue model fuels its growth while delivering value. The freemium version, with interstitial ads before favor interactions, keeps the app accessible, generating revenue from every request or acceptance. The subscription tier eliminates ads and offers a daily favor with increased visibility, incentivizing upgrades with enhanced functionality. This model, refined by data on reward-based acceptance rates and activity spikes, ensures sustainability while rewarding active users, aligning financial success with student needs.
+SeneFavores dual revenue model fuels its growth while delivering value. The freemium version, with interstitial ads before favor interactions, keeps the app accessible, generating revenue from every request or acceptance. The subscription tier eliminates ads and offers a daily favor with increased visibility, incentivizing upgrades with enhanced functionality. This model, refined by data on reward-based acceptance rates and activity spikes, ensures sustainability while rewarding active users, aligning financial success with student needs.
 
 ### Enhanced by Collected Data
 Real-time data from Supabase, enriched by offline capabilities and caching (e.g., LRU for location data), provides a dynamic ecosystem. Students benefit from personalized favor suggestions and reliable offline access, while the app captures trends such as favor locations and review rates to attract sponsors and partners. This data-driven adaptability, as a Complex Adaptive System, anticipates demand (e.g., tutoring spikes before exams) and adjusts rewards, creating a self-improving network that maximizes engagement and monetization.
 
 ### Justification of Value
-For students, SeneFavores eliminates the inefficiencies of informal favor networks, replacing awkward requests with a structured, verified platform. Its offline-first design ensures accessibility during unreliable campus Wi-Fi, while smart features and detailed interactions save time and build connections. For the university and businesses, the app’s data unlocks targeted advertising and partnerships, turning student activity into economic opportunities. This holistic value convenience, trust, and revenue potential positions SeneFavores as the ultimate campus collaboration solution, evolving with its users to meet their ever-changing needs.
+For students, SeneFavores eliminates the inefficiencies of informal favor networks, replacing awkward requests with a structured, verified platform. Its offline-first design ensures accessibility during unreliable campus Wi-Fi, while smart features and detailed interactions save time and build connections. For the university and businesses, the apps data unlocks targeted advertising and partnerships, turning student activity into economic opportunities. This holistic value convenience, trust, and revenue potential positions SeneFavores as the ultimate campus collaboration solution, evolving with its users to meet their ever-changing needs.
 
 
 # 2. Performance evaluation
@@ -26,7 +26,7 @@ For students, SeneFavores eliminates the inefficiencies of informal favor networ
 
 #### Scenario 1. Create favor 
 Action: User submits a request for a favor through the app, specifying details.
-Explanation: This scenario involves a user initiating a favor request, which is stored in the app's database and made visible to other users who can offer help. It tests the app's ability to handle data input, validation, and storage.
+Explanation: This scenario involves a user initiating a favor request, which is stored in the apps database and made visible to other users who can offer help. It tests the apps ability to handle data input, validation, and storage.
 
 ##### Threading
 **Main thread**
@@ -45,7 +45,7 @@ In this picture we can see the RenderThreads summary view, where nearly all of i
 
 ![image](https://github.com/user-attachments/assets/59a9ed62-b502-4b9b-9850-ab9de52e6570)
 
-In this picture we can see the dedicated GPU completion threads timeline. It spends the bulk of its time sleeping (≈88 %), waking only to wait for GPU work to finish. The “waiting for GPU completion” events dominate the top 10 list, lasting up to ~3 ms, reflecting the CPU’s synchronization stalls as it awaits the GPU signal that rendering commands have been executed.
+In this picture we can see the dedicated GPU completion threads timeline. It spends the bulk of its time sleeping (≈88 %), waking only to wait for GPU work to finish. The “waiting for GPU completion” events dominate the top 10 list, lasting up to ~3 ms, reflecting the CPUs synchronization stalls as it awaits the GPU signal that rendering commands have been executed.
 
 ##### GPU Rendering
 
@@ -88,8 +88,8 @@ In this picture we can see the overdraw debug overlay on three screens of the fl
 In these pictures we can see overall and snapshot memory usage during the “Create Favor” scenario. The first graph shows a stable total around 250–270 MB, broken down into Java heap (~40–50 MB), native (~38 MB), graphics (~80–90 MB), code, and stack. The two snapshots side-by-side reveal a small Java heap growth (~39 → 48 MB) and slight fluctuation in graphics memory as views are inflated and bitmaps are buffered, while other regions (native, code) remain roughly constant.
 
 #### Scenario 2. Accept tutoring favor
-Action: User selects a tutoring favor request from the app's list and confirms their intent to fulfill it.
-Explanation: This involves a user agreeing to provide tutoring in response to a favor request, updating the favor status for both soliciter and accepter. It tests the app's matching, notification, and status update functionalities.
+Action: User selects a tutoring favor request from the apps list and confirms their intent to fulfill it.
+Explanation: This involves a user agreeing to provide tutoring in response to a favor request, updating the favor status for both soliciter and accepter. It tests the apps matching, notification, and status update functionalities.
 
 ##### Threading
 
@@ -97,19 +97,25 @@ Explanation: This involves a user agreeing to provide tutoring in response to a 
 
 ![image](https://github.com/user-attachments/assets/a36485a6-d50a-4518-8b23-633cb97c117e)
 
+In this picture we can see the main UI thread (ple.senefavores) during the “Accept tutoring favor” flow over a 9.59 s capture. It spends roughly half its time sleeping (≈50 %) and about 22 % running; the “Longest running events” are dominated by successive Choreographer#doFrame callbacks, each hovering around 180–193 ms of wall time, plus animation and Recomposer:recompose steps of ≈172 ms. This indicates that handling the screen transition, rendering the favor details, and bringing up the confirmation dialog each trigger heavy frame work that far exceeds the 16 ms VSync budget.
+
 **Render thread**
 
 ![image](https://github.com/user-attachments/assets/53af2c19-88d0-4395-94fc-e8bd4d47ef6e)
+
+In this picture we can see the RenderThreads activity summary for the same 9.59 s window. It is idle or sleeping about 66 % of the time, with only ≈8 % spent running GPU command submission. Its top events (DrawFrames of 13–17 ms, dispatchFrameCallbacks, prepareAndDraw, beginFrame) all complete within the frame budget, showing that once commands are recorded, actual draw calls are relatively efficient.
 
 **GPU completion**
 
 ![image](https://github.com/user-attachments/assets/ac72eb97-f93a-4db6-80d8-e60ed3994598)
 
+In this picture we can see the GPU completion threads timeline: it sleeps most of the time (≈73 %), waking only to wait for the GPU to finish rendering work. The “waiting for GPU completion” entries (1.2 ms down to ≈0.5 ms) dominate the top events, indicating the CPU is frequently synchronizing on the GPUs done signal but only briefly blocking each frame.
+
 **arch_disk_io**
 
 ![image](https://github.com/user-attachments/assets/021e6159-8aa1-46a8-82f5-ad40f2bb7514)
 
-Esto es como importante pa room
+In this picture we can see the disk I/O threads during the accept-favor flow. The arch_disk_io_3 thread sleeps ≈60 % of the time and runs ≈7 % of the time, with its longest events (lock contention, suspend checks) under 200 µs. A few small bursts of green I/O activity align with when the app likely updated the favors status in the local database, indicating efficient, non-blocking persistence.
 
 ##### GPU Rendering
 **Profile HWUI rendering:**
@@ -119,14 +125,19 @@ Esto es como importante pa room
 ![image](https://github.com/user-attachments/assets/7a8b9802-8b57-451e-87a0-18a0ab87f1af)
 ![image](https://github.com/user-attachments/assets/3e086ad3-acb5-4fe4-9ac8-bcc638c7dc8d)
 
+In this picture we can see the HWUI pipeline bar chart beneath the series of “Accept Favor” screens (list -> details -> dialog -> accepted list). Each colored segment record, measure, layout, draw, GPU submission—shows that opening the detail view and dialog invokes a full view traversal and redraw, then uploads commands to the GPU. Notice especially the deeper stacks (taller bars) when the dialog appears, reflecting extra layout and draw work for the popup UI.
+
 **Janky frames**
 
 ![image](https://github.com/user-attachments/assets/262b7bab-0321-4dda-94de-d1cbc1d38d5a)
+
+In this picture we can see the Janky Frames lane: red bars mark frames that exceed the 16 ms deadline during the transition into and out of the accept dialog. The clusters of taller red blocks correspond to the heavy main thread events seen earlier, confirming the visible stutter as the UI reorganizes and animates.
 
 **Janky frames zoom in**
 
 ![image](https://github.com/user-attachments/assets/24d438b9-56ff-4866-8901-343a94efde50)
 
+In this picture we can see a zoomed-in view of those janky frames, with the main threads colored event blocks (dispatch, Choreographer, animation, recomposition, draw) stacked vertically. Their combined duration clearly overruns the VSync interval, pinpointing exactly which Compose and view-draw operations must be optimized to eliminate the stutter.
 
 ##### Overdrawing
 ![image](https://github.com/user-attachments/assets/15774057-76b8-4b30-9e7c-9ce17d86e557)
@@ -134,20 +145,21 @@ Esto es como importante pa room
 ![image](https://github.com/user-attachments/assets/dedcf2a4-cfed-4962-922a-83f77af07796)
 ![image](https://github.com/user-attachments/assets/35f33695-4ea4-4531-af7e-5c391fbf1267)
 
+In these pictures we can see the overdraw debug overlay on the “Accept Favor” screens: solid red highlights over the list items, detail view background, and dialog frame indicate pixels being painted multiple times in a single pass. Reducing view overlap or flattening backgrounds here would cut unnecessary GPU work.
 
 ##### Memory management
 ![image](https://github.com/user-attachments/assets/bc905854-48f5-43b3-a953-4b73f6d78551)
-
 
 ![image](https://github.com/user-attachments/assets/6d0748a9-87ad-4296-89e3-fa359eeacee0)
 ![image](https://github.com/user-attachments/assets/e66e767c-ebb4-4c95-9ae1-65c36535c1f5)
 ![image](https://github.com/user-attachments/assets/be5a03de-f63f-4ff1-ad49-679391e48d70)
 ![image](https://github.com/user-attachments/assets/c473d19b-10bd-46c3-ad36-529c23a671d4)
 
+In these pictures we can see the memory footprint during the accept-favor scenario. The first graph shows a steady total around 250–260 MB (Java ≈39 MB, native ≈35 MB, graphics ≈87 MB), with mild growth when the detail view and dialog load. The snapshot grid confirms small fluctuations, Java heap climbs from ≈25 MB to ≈40 MB and graphics from ≈87 MB to ≈124 MB at peak, then stabilizes, indicating that view inflation and bitmap buffering happen predictably and dont leak memory over the flow.
 
 #### Scenario 3. Create review
 Action: User submits a review for a completed favor, including a rating and comments about the experience.
-Explanation: After a favor is fulfilled, the user rates and provides feedback on the helper's performance, which is stored and displayed on the helper's profile. This tests the app's review system, data storage, and user profile integration.
+Explanation: After a favor is fulfilled, the user rates and provides feedback on the helpers performance, which is stored and displayed on the helpers profile. This tests the apps review system, data storage, and user profile integration.
 
 ##### Threading
 
@@ -389,10 +401,10 @@ We’ll adopt a coroutine based model where all non UI work, such as network cal
 # 8. Caching Strategies
 
 ### Hive (Flutter)
-To support offline access and improve load performance, we implemented a persistent caching strategy using the local storage setup provided by Hive. By leveraging Hive's lightweight, high-speed NoSQL database, we are able to cache favor request data directly on the device, ensuring it persists across sessions. This allows users to access previously fetched content even without an internet connection. Our caching layer is tightly integrated with the app’s data flow, enabling quick reads and writes while maintaining data integrity. This persistent caching strategy enhances the user experience by reducing loading times and providing a reliable fallback when network access is unavailable, all without the complexity of more traditional database solutions.
+To support offline access and improve load performance, we implemented a persistent caching strategy using the local storage setup provided by Hive. By leveraging Hives lightweight, high-speed NoSQL database, we are able to cache favor request data directly on the device, ensuring it persists across sessions. This allows users to access previously fetched content even without an internet connection. Our caching layer is tightly integrated with the apps data flow, enabling quick reads and writes while maintaining data integrity. This persistent caching strategy enhances the user experience by reducing loading times and providing a reliable fallback when network access is unavailable, all without the complexity of more traditional database solutions.
 
 ### LRU (Kotlin)
-We’ll implement a simple in memory LRU cache (using Androids LruCache<K, V>) to store each user last‐known location and the exact timestamp when the app was last used. On any screen or background operation that needs geo-data, we first consult this cache, if the entry exists (and isn’t older than our chosen freshness window, 30 seconds), we instantly retrieve its Location object and associated LocalDateTime in O(1) time and update the UI without invoking the location services or hitting the network; if it’s missing or stale, we launch a coroutine to fetch fresh coordinates, insert the new (location, timestamp) pair into the LRU cache, and then notify observers. Because LruCache automatically evicts the least recently used entries under memory pressure, we get good performance and negligible risk of leaks or manual cleanup because all is within pure Kotlin and Jetpack libraries.
+Well implement a simple in memory LRU cache (using Androids LruCache<K, V>) to store each user last‐known location and the exact timestamp when the app was last used. On any screen or background operation that needs geo-data, we first consult this cache, if the entry exists (and isnt older than our chosen freshness window, 30 seconds), we instantly retrieve its Location object and associated LocalDateTime in O(1) time and update the UI without invoking the location services or hitting the network; if its missing or stale, we launch a coroutine to fetch fresh coordinates, insert the new (location, timestamp) pair into the LRU cache, and then notify observers. Because LruCache automatically evicts the least recently used entries under memory pressure, we get good performance and negligible risk of leaks or manual cleanup because all is within pure Kotlin and Jetpack libraries.
 
 
 # Ethics Component
