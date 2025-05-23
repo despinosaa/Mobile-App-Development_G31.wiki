@@ -246,7 +246,7 @@ So we moved the two `painterResource` calls outside of the loop, so each drawabl
 
 # Micro-Optimization: Memoize `AnnotatedString`s in a `LaunchedEffect`
 
-In our **Create Review** screen we originally rebuilt five separate `AnnotatedString.Builder` instances on every recomposition just to render the favor’s metadata (Título, Descripción, Hora, Estado, Senetendero). By hoisting those builds into a single `LaunchedEffect` that only runs once—after `favor` is loaded—we eliminate repeated allocations and GC churn.
+In our **Create Review** screen we originally rebuilt five separate `AnnotatedString.Builder` instances on every recomposition just to render the favor’s metadata (Título, Descripción, Hora, Estado, Senetendero). By hoisting those builds into a single `LaunchedEffect` that only runs once, after `favor` is loaded, we eliminate repeated allocations.
 
 So we declared state holders for each `AnnotatedString` then we loaded the `favor` in one `LaunchedEffect, then built all five annotated strings in a second `LaunchedEffect(favor, acceptUserName)` so they could be used in our UI `Text(...)` calls
 
