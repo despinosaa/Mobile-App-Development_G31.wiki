@@ -167,14 +167,19 @@ Explanation: After a favor is fulfilled, the user rates and provides feedback on
 
 ![image](https://github.com/user-attachments/assets/81c665e5-b664-4031-bce4-c80bcc0a467e)
 
+In this picture we can see the main UI thread over a 21.85 s capture of the “Create Review” flow. It spends about 77 % of its time sleeping, 16 % running, and only a few milliseconds waiting or runnable. The “Longest running events” are dominated by Choreographer#FrameHandler->Choreographer#doFrame calls, one as long as ~276 ms, followed by animation (~194 ms) and Recomposer:recompose (~194 ms). That tells us that driving the screen transitions into the review form and handling text input is triggering very heavy frame work that far exceeds the 16 ms VSync budget
+
 **Render thread**
 
 ![image](https://github.com/user-attachments/assets/fecdf736-7620-42a1-a503-7f5f46e56d38)
+
+In this picture we can see the RenderThreads 21.85 s summary: it’s almost entirely idle (≈95 %) with just a handful of short “running” bursts (< 1 % of the time). Its top events are DrawFrames calls of ~23–31 ms, beginFrame, and eglQuerySurface ops, all comfortably within the frame window once the commands have been recorded. This indicates that, after the main thread composes the frame, handing off to the GPU is efficient and isn’t the jank culprit.
 
 **GPU Completion**
 
 ![image](https://github.com/user-attachments/assets/21233291-5e0f-47a9-868a-782a757fd4f9)
 
+In this picture we can see the GPU completion thread: it sleeps ~91 % of the time, waking briefly to “wait for GPU completion” (~0.5–3 ms). Those waits dominate its top 10 events (several ~3 ms), showing that the CPU only stalls briefly each frame while ensuring the GPU has finished rendering, but these stalls themselves are small compared to the main thread frame overruns.
 
 ##### GPU Rendering
 **Profile HWUI rendering:**
@@ -184,20 +189,26 @@ Explanation: After a favor is fulfilled, the user rates and provides feedback on
 ![image](https://github.com/user-attachments/assets/9ea1ebf9-17d4-4a56-ba74-dc07a0cd15b8)
 ![image](https://github.com/user-attachments/assets/d17609b3-1c26-4c42-9523-86611ad448ef)
 
+In these pictures we can see the HWUI pipeline breakdown (record -> measure -> layout -> draw -> GPU submission) across the key “Review” screens, list of completed favors, empty review form, and filled-in text entry with the keyboard. The stacked bars show a moderate spike in measure/layout when the form opens, then a taller draw+GPU segment when the keyboard appears. That reveals exactly which UI phases (hierarchy traversal vs draw vs GPU upload) consume the most time in each step of the review process.
+
 **Janky frames**
 
 ![image](https://github.com/user-attachments/assets/85198f8c-e8eb-494d-9ad7-7a76d3f498bc)
+
+In this picture we can see the Janky Frames lane: tall red bars mark every frame that exceeded the 16 ms deadline during the review flow particularly clustered when the review form first appears and again when the on-screen keyboard animates in. These red spikes correspond directly to the heavy main thread events we saw.
 
 **Janky frames zoom in**
 
 ![image](https://github.com/user-attachments/assets/b831772c-a6f8-48e7-bb52-9a44d72ea989)
 
+In this picture we can see a zoomed-in view of those janky frames on the main thread: colored segments labeled dispatchFrameCallbacks, Choreographer#doFrame, animation, traversal, Record View#draw(), and HWUI draw calls all overlap, pushing total frame time well past the VSync interval. This makes it clear which combination of Compose recomposition and view drawing steps must be optimized.
 
 ##### Overdrawing
 ![image](https://github.com/user-attachments/assets/6c419310-c43d-4400-b8d0-b9b1cdc6a61e)
 ![image](https://github.com/user-attachments/assets/04155654-f03a-40a6-9efc-fb52c60ca405)
 ![image](https://github.com/user-attachments/assets/0f0e267a-27b4-45f7-9c74-fdd62d637b6e)
 
+In these pictures we can see the overdraw debug overlay on the review screens: bright red regions over the completed favor list entries, the review forms background, and the keyboard container indicate pixels being painted multiple times per frame. Reducing view stacking flattening or clipping those backgrounds—would cut unnecessary GPU fill work.
 
 ##### Memory management
 ![image](https://github.com/user-attachments/assets/89ff4408-f19c-4d88-aa42-6e9e9d87ec39)
@@ -207,6 +218,7 @@ Explanation: After a favor is fulfilled, the user rates and provides feedback on
 ![image](https://github.com/user-attachments/assets/b798bed9-23c1-4da6-8a72-cd842b58263e)
 ![image](https://github.com/user-attachments/assets/986ac858-9164-4936-97e8-8cb1a5afa7fd)
 
+In these pictures we can see the apps memory footprint during the “Create Review” flow. The live graph holds total memory steady at ~257 MB, broken down into Java (~39 MB), native (~35 MB), graphics (~87 MB), code (~59 MB), stack (~3 MB) and others (~32 MB). The two snapshot tables show Java heap climbing from ~42 MB to ~44 MB and graphics memory peaking at ~91 MB when the form and keyboard assets load, then settling back confirming predictable, non-leaky allocation during the review submission.
 
 ## Micro-optimizations design and justification
 
