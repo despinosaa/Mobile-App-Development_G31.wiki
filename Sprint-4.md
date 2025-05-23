@@ -414,8 +414,13 @@ UI display:
 ### Type 1 – App's Telemetry
 - Where do crashes occur most frequently in the app?
 
+### Type 3 - Features analysis
+- what is the acceptance rate per reward?
+
 ### Type 4 - Benefits from data
 - How do peak activity periods correlate with academic events (e.g., exams or project deadlines), and what monetization strategies could capitalize on these trends?
+- What is the best rated “Senetendero” and what reward should we give them?
+- Which favor categories show the highest repeat request patterns, and how can this data be used to create bundled service offerings for local businesses?
 
 ### Type 5 - Cross category
 - What percentage of completed favors receive a review, and how can this metric guide improvements in user engagement or review incentives?
