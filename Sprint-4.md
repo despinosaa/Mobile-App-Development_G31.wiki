@@ -22,6 +22,14 @@ For students, SeneFavores eliminates the inefficiencies of informal favor networ
 
 ## Evaluation before micro-optimizations
 
+### Fluter profiling
+
+#### Scenario 1. Create favor
+Action: User submits a request for a favor through the app, specifying details.
+Explanation: This scenario involves a user initiating a favor request, which is stored in the apps database and made visible to other users who can offer help. It tests the apps ability to handle data input, validation, and storage.
+
+
+
 ### Kotlin profiling
 
 #### Scenario 1. Create favor 
