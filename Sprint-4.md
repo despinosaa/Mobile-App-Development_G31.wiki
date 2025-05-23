@@ -27,9 +27,12 @@ For students, SeneFavores eliminates the inefficiencies of informal favor networ
 #### Scenario 1. Create favor
 Action: User submits a request for a favor through the app, specifying details.
 Explanation: This scenario involves a user initiating a favor request, which is stored in the apps database and made visible to other users who can offer help. It tests the apps ability to handle data input, validation, and storage.
-![image](https://github.com/user-attachments/assets/c5ddfdaf-9cf0-4c2c-8d10-ea49d5dd06df)
-![image](https://github.com/user-attachments/assets/1e06402a-91e5-4aa1-9ab4-557229f26138)
-![image](https://github.com/user-attachments/assets/9d62254c-90fd-484e-8934-d1d6b27c1c7b)
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/c5ddfdaf-9cf0-4c2c-8d10-ea49d5dd06df" width="200"/>
+  <img src="https://github.com/user-attachments/assets/1e06402a-91e5-4aa1-9ab4-557229f26138" width="200"/>
+  <img src="https://github.com/user-attachments/assets/9d62254c-90fd-484e-8934-d1d6b27c1c7b" width="200"/>
+</p>
+
 
 ![image](https://github.com/user-attachments/assets/767e8c47-729a-45fa-81f6-67f2ffe7584f)
 GPU profiling report
@@ -40,7 +43,7 @@ Memory profiling report
 ![image](https://github.com/user-attachments/assets/b2a11226-5fd6-4df0-9365-ce4c1fe0c736)
 Performance profiling report
 
-#### 1. GPU Rendering Analysis
+##### 1. GPU Rendering Analysis
 From the Performance tab, the rendered graphs indicate consistent UI thread activity with heavy jank. Specifically, you’re averaging around 50 FPS, significantly below the ideal 60 FPS. Several bars exceed the 16 ms frame time budget (red bars), meaning the app struggles to render frames on time. This is especially prominent between frame indexes 137 to 160, where the Frame Time (Raster) and Frame Time (UI) spike together — suggesting that the GPU and UI thread are both struggling under load.
 
 This kind of rendering lag often points to expensive widget builds or complicated painting operations, especially when they coincide with frequent user interaction (e.g., scrolling, animations, or dynamic layout updates). The high raster time implies that the rendering pipeline is bogged down with drawing operations, possibly caused by large images, gradients, shadows, or layers being redrawn unnecessarily each frame.
@@ -49,7 +52,7 @@ It is also important to note that this profiling is done in debug mode, as clear
 
 One mitigation strategy here is to leverage RepaintBoundary widgets around parts of your UI that do not change frequently. This allows Flutter’s rendering engine to cache and reuse previously rendered content, significantly reducing the GPU load. If you're animating or rebuilding large UI sections, isolating them in this way can dramatically cut down on the work the GPU must do each frame.
 
-#### 2. Overdrawing
+##### 2. Overdrawing
 While Flutter DevTools currently does not provide a direct visual overdraw heatmap, we can infer overdrawing issues from the patterns in your performance data — particularly the frame drops during UI-heavy interactions. Overdrawing typically occurs when widgets with opaque backgrounds are stacked without proper clipping or visibility control. In your case, raster time spikes suggest the GPU is repainting the same screen pixels multiple times per frame, even when only parts of the screen change.
 
 Common culprits for overdraw in Flutter apps include deeply nested Stack widgets, Container layers with backgrounds or shadows, and layout constructs like ListView.builder where off-screen elements still undergo layout computation. Based on the jank profile shown, your application likely features dynamic lists or animations where full redraws are happening instead of partial diffs, which is unnecessary and inefficient.
@@ -58,7 +61,7 @@ To validate this further, consider enabling Flutter's built-in overdraw diagnost
 
 Optimizations should focus on flattening widget trees where possible, replacing opaque containers with transparent ones when backgrounds aren't needed, and deferring building widgets that are not visible on screen. Leveraging Visibility widgets or using Offstage/Opacity smartly can help reduce unnecessary paints and save GPU resources.
 
-#### 3. Memory Management
+##### 3. Memory Management
 Memory profiling shows a total Dart heap size of around 118.2 MB, which is reasonable and stable for a Flutter application with multiple reactive streams and user interactions. The Memory tab presents multiple regular GC events (blue dots), indicating that the Dart VM is actively reclaiming unused memory. This is a positive sign, suggesting your application is managing short-lived objects well, and there are no signs of memory leaks or uncollected garbage lingering over time.
 
 The instance table shows a variety of lightweight model classes (FavorModel, Push, Binding, etc.) that occupy minimal heap space. The largest class by instance count is FavorModel, but even at 100 instances, it consumes only 6.3 KB of memory. No class dominates the heap, and no sudden jumps in memory allocation are observed. This reinforces that the memory footprint is both stable and efficiently managed across frames and user interactions.
@@ -67,7 +70,7 @@ However, since your app uses reactive streams and in-memory data layers (via Beh
 
 Lastly, while no heap dumps or suspicious allocations are shown here, it’s worth running heap snapshot diffs before and after navigation or intense interaction (e.g., editing, image uploading). This can expose retained objects or unexpected references that don’t get cleared. Even in the absence of visible issues, preventative diagnostics like these can ensure the app scales well under heavy use.
 
-#### 4. Threading
+##### 4. Threading
 Threading and asynchronous execution appear to be implemented properly based on both code and profiler behavior. Your app utilizes Future-based operations extensively — for example, when reading/writing from disk with SharedPreferences, or updating the state of a todo. These operations are non-blocking and help maintain UI responsiveness by offloading work from the main thread.
 
 In the CPU flame chart, however, we observe prolonged activity in the drawFrame, handleDrawFrame, and performRebuild phases. This means the UI thread is still doing too much work during build/render cycles. While this isn't a direct threading failure, it’s an indication that too much work is happening synchronously in the build phase, rather than being deferred or optimized. This affects frame pacing and can introduce jank during interaction-heavy tasks.
