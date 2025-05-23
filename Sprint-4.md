@@ -374,6 +374,7 @@ UI display:
   On the `PendingFavorDetailScreen`, a "No connection" warning is shown, and buttons ("Cancelar") are disabled.
 - **Offline Support for AcceptedFavorDetailScreen**  
   On the `AcceptedFavorDetailScreen`, a "No connection" warning is shown, and buttons ("Finalizar, Cancelar, Senetendero") are disabled.
+- Caching of users Rating and Email in Shared Preferences, whenever the user logs in their complete information is stored on Cache such that you can see it without internet connection
 
 
 # 4. Implemented BQ by Sprint
