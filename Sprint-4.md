@@ -81,8 +81,8 @@ Overall, your use of asynchronous architecture is a core strength — the app av
 
 
 #### Scenario 2. Accept Favor
-Action: User submits a request for a favor through the app, specifying details.
-Explanation: This scenario involves a user initiating a favor request, which is stored in the apps database and made visible to other users who can offer help. It tests the apps ability to handle data input, validation, and storage.
+Action: User selects a favor that he/she would like to perform and accepts it.
+Explanation: This scenario involves a user accepting a favor request, which is stored in the apps database and made visible to other users who requested it and accepted it. It tests the apps ability to handle user activity.
 
 <p float="left">
   <img src="https://github.com/user-attachments/assets/0df978f7-9620-4f21-819a-38a6304b436c" width="200"/>
