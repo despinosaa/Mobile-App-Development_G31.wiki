@@ -43,37 +43,41 @@ Memory profiling report
 ![image](https://github.com/user-attachments/assets/b2a11226-5fd6-4df0-9365-ce4c1fe0c736)
 Performance profiling report
 
-##### 1. GPU Rendering Analysis
-From the Performance tab, the rendered graphs indicate consistent UI thread activity with heavy jank. Specifically, you’re averaging around 50 FPS, significantly below the ideal 60 FPS. Several bars exceed the 16 ms frame time budget (red bars), meaning the app struggles to render frames on time. This is especially prominent between frame indexes 137 to 160, where the Frame Time (Raster) and Frame Time (UI) spike together — suggesting that the GPU and UI thread are both struggling under load.
+##### GPU Rendering Analysis
+According to the data captured in the Flutter DevTools Performance tab, the application exhibits consistent UI thread activity, accompanied by notable jank during several execution windows. The reported average frame rate is approximately 50 FPS, which is notably below the ideal 60 FPS target. Multiple frame bars exceed the 16-millisecond rendering budget, with clear red jank indicators. This issue is particularly pronounced between frames 137 and 160, where spikes in both UI and Raster frame times suggest simultaneous strain on the UI thread and the GPU.
 
-This kind of rendering lag often points to expensive widget builds or complicated painting operations, especially when they coincide with frequent user interaction (e.g., scrolling, animations, or dynamic layout updates). The high raster time implies that the rendering pipeline is bogged down with drawing operations, possibly caused by large images, gradients, shadows, or layers being redrawn unnecessarily each frame.
+These rendering delays are often symptomatic of expensive widget builds, deep widget trees, or intensive painting operations. The issue may be further exacerbated by high-frequency user interactions, such as scrolling, form editing, or dynamic layout rendering. The elevated raster time, in particular, points to the GPU being burdened with redundant paint cycles—potentially due to gradients, large images, shadows, or complex composition layers being redrawn too frequently.
 
-It is also important to note that this profiling is done in debug mode, as clearly indicated by the yellow warning at the top of each panel. Debug builds are inherently slower due to lack of compiler optimizations and extra diagnostics overhead. However, even in debug mode, this amount of jank is concerning, and would likely still reflect performance challenges in release mode—just slightly less severe. One mitigation strategy here is to leverage RepaintBoundary widgets around parts of your UI that do not change frequently. This allows Flutter’s rendering engine to cache and reuse previously rendered content, significantly reducing the GPU load.
+It is essential to consider that this performance profiling was conducted in debug mode, which introduces additional diagnostic overhead and disables compiler optimizations. While performance in release mode would likely improve, the current level of jank is significant enough that similar challenges may still manifest—albeit to a lesser extent. The underlying inefficiencies detected here warrant attention, regardless of build mode.
 
-##### 2. Overdrawing
-While Flutter DevTools currently does not provide a direct visual overdraw heatmap, we can infer overdrawing issues from the patterns in your performance data — particularly the frame drops during UI-heavy interactions. Overdrawing typically occurs when widgets with opaque backgrounds are stacked without proper clipping or visibility control. Raster time spikes suggest the GPU is repainting the same screen pixels multiple times per frame, even when only parts of the screen change.
+To mitigate the issue, it is recommended that the development team implement RepaintBoundary widgets around UI segments that remain static across frames. This approach can effectively cache rendered layers and reduce GPU workload. Additional strategies include limiting setState usage, promoting use of const constructors, and refactoring widget structures to reduce rebuild overhead.
 
-Common culprits for overdraw in Flutter apps include deeply nested Stack widgets, Container layers with backgrounds or shadows, and layout constructs like ListView.builder where off-screen elements still undergo layout computation. Based on the jank profile shown, your application likely features dynamic lists or animations where full redraws are happening instead of partial diffs, which is unnecessary and inefficient.
+##### Overdrawing
+Although Flutter DevTools currently lacks a built-in overdraw heatmap, indirect evidence of overdrawing can be derived from the performance data—particularly from frame timing irregularities during visually complex user interactions. Overdraw occurs when multiple widgets render over the same pixel area without being properly clipped or layered efficiently, causing the GPU to repeat work unnecessarily.
 
-To validate this further, consider enabling Flutter's built-in overdraw diagnostic using the debugDrawOverdraw setting in the Flutter framework, or using Android’s “Show GPU Overdraw” option in developer settings. This will provide a real-time overlay to help identify where overdrawing is happening on screen.
+This pattern is especially prevalent in Flutter applications that use deeply nested Stack widgets, Container layers with decorative elements like shadows or borders, or UI lists that aggressively repaint off-screen items. The raster time spikes visible in the profiler are suggestive of such conditions. While the frames do not exceed the jank threshold in this session, the consistency of raster time variation implies inefficiencies rooted in the visual layer hierarchy.
 
-Optimizations should focus on flattening widget trees where possible, replacing opaque containers with transparent ones when backgrounds aren't needed, and deferring building widgets that are not visible on screen. Leveraging Visibility widgets or using Offstage/Opacity smartly can help reduce unnecessary paints and save GPU resources.
+To further investigate this, developers are encouraged to activate debugDrawOverdraw within the Flutter framework, or use Android’s system-level "Show GPU Overdraw" setting. These tools can visually highlight which parts of the screen are being overdrawn, enabling targeted optimizations.
 
-##### 3. Memory Management
-Memory profiling shows a total Dart heap size of around 118.2 MB, which is reasonable and stable for a Flutter application with multiple reactive streams and user interactions. The Memory tab presents multiple regular GC events (blue dots), indicating that the Dart VM is actively reclaiming unused memory. This is a positive sign, suggesting your application is managing short-lived objects well, and there are no signs of memory leaks or uncollected garbage lingering over time.
+Optimizations in this area should prioritize flattening widget trees, replacing opaque elements with transparent counterparts when decorative layers are not essential, and minimizing layout overlap through Visibility, Opacity, and Offstage. These changes not only reduce rendering overhead but also extend battery life and improve responsiveness on lower-end devices.
 
-The instance table shows a variety of lightweight model classes (FavorModel, Push, Binding, etc.) that occupy minimal heap space. The largest class by instance count is FavorModel, but even at 100 instances, it consumes only 6.3 KB of memory. No class dominates the heap, and no sudden jumps in memory allocation are observed. This reinforces that the memory footprint is both stable and efficiently managed across frames and user interactions.
+##### Memory Management
+Memory profiling revealed a total Dart heap size of approximately 118.2 MB, which remained steady throughout the profiling session. The memory chart displayed a series of regular garbage collection (GC) events, marked by blue dots. This behavior indicates effective memory reclamation and suggests that short-lived objects are not being retained longer than necessary. There are no visible signs of memory leaks or excessive memory growth over time.
 
-Since the app uses reactive streams and in-memory data layers (via BehaviorSubject and custom stream handling), it's crucial to ensure subscriptions are properly disposed of. Leaking stream subscriptions — especially from long-lived widgets or view models — is one of the most common causes of memory leaks in Flutter apps. Using the LeakTracker package can help verify that these objects are being garbage collected after use.
+A breakdown of instance usage shows that lightweight models such as FavorModel, Push, Message, and Binding dominate the memory landscape. Even the most instantiated class, FavorModel, occupies only 6.3 KB across 100 instances. Importantly, no class shows uncontrolled growth or heap dominance, reinforcing the conclusion that memory management is disciplined and efficient.
 
-Lastly, while no heap dumps or suspicious allocations are shown here, it’s worth running heap snapshot diffs before and after navigation or intense interaction (e.g., editing, image uploading). This can expose retained objects or unexpected references that don’t get cleared. Even in the absence of visible issues, preventative diagnostics like these can ensure the app scales well under heavy use.
+Given the architecture of the application, which relies on reactive streams (e.g., via BehaviorSubject) and in-memory state management, special care should be taken to dispose of stream subscriptions when they are no longer in use. Retained subscriptions are a common source of memory leaks in Flutter applications. While this session did not show leak symptoms, tools such as leak_tracker can offer valuable assistance in confirming proper cleanup of long-lived objects.
 
-##### 4. Threading
-Threading and asynchronous execution appear to be implemented properly based on both code and profiler behavior. The app utilizes Future-based operations extensively — for example, when reading/writing from disk with SharedPreferences, or updating the state of a todo. These operations are non-blocking and help maintain UI responsiveness by offloading work from the main thread.
+Although no heap dumps or anomalous allocations are evident in this run, it is advised that heap snapshot comparisons be conducted before and after critical user flows (e.g., navigation, image uploads, bulk edits). Doing so can reveal hidden references and prevent regressions as application complexity grows.
 
-In the CPU flame chart, however, we observe prolonged activity in the drawFrame, handleDrawFrame, and performRebuild phases. This means the UI thread is still doing too much work during build/render cycles. While this isn't a direct threading failure, it’s an indication that too much work is happening synchronously in the build phase, rather than being deferred or optimized. This affects frame pacing and can introduce jank during interaction-heavy tasks.
+##### Threading
+Threading analysis based on the CPU Profiler indicates that the application largely adheres to Flutter’s single-isolate model, with the UI thread handling all layout, build, and paint operations. The flame chart reveals a concentration of processing time in methods such as _drawFrame, SchedulerBinding.handleDrawFrame, and BuildScope._flushDirtyElements. These entries suggest that the UI thread is undertaking a substantial workload, particularly during widget rebuilds and layout recalculations.
 
-Flutter runs user code mostly on the main isolate (UI thread), with separate isolate support available via compute() or manually created Isolates. In this case, long-running or expensive operations like list serialization, image processing, or batch updates could benefit from being offloaded to a background isolate. This would free up the main thread and reduce visual stalls during interaction.
+Despite this, asynchronous execution appears to be handled appropriately in the application. The use of Future and async/await ensures that I/O-bound operations, such as reading and writing to SharedPreferences, are non-blocking and executed outside of frame rendering cycles. This design prevents UI freezes during tasks like saving or loading data and is a core strength of the application’s architecture.
+
+However, the lack of dedicated background isolates indicates untapped multithreading potential. Long-running operations—such as serializing JSON, performing image processing, or complex sorting/filtering—could be offloaded to Dart isolates via the compute() function. This would reduce frame-time pressure on the main isolate and improve responsiveness during interaction-heavy workflows.
+
+In summary, the threading model demonstrates sound async design, but could benefit from additional concurrency in select operations. By identifying and migrating computationally expensive logic to background threads, the application could further optimize frame consistency and system resource distribution.
 
 
 #### Scenario 2. Accept Favor
@@ -96,6 +100,42 @@ Memory profiling
 
 ![image](https://github.com/user-attachments/assets/db67dbd9-7027-483a-a133-e496118f9820)
 Performance profiling
+
+#### GPU Rendering Analysis
+According to the performance data observed in Flutter DevTools, the application runs at an average frame rate of approximately 50 frames per second (FPS). While this falls below the optimal 60 FPS threshold, the profiler indicates that no slow frames (jank) were detected during the session, which suggests a reasonably efficient rendering pipeline in this particular test. Nevertheless, the variability in frame times points to potential inconsistencies in the workload per frame, particularly in sections where the UI and raster frame times deviate more significantly.
+
+These fluctuations likely arise from dynamic widget rebuilding or complex UI rendering, especially during user interaction events such as navigation, animations, or live list updates. When widgets rebuild excessively or layouts shift frequently, rendering becomes more volatile even if performance technically remains within the target frame budget. Although these micro-delays may go unnoticed visually in some cases, they still reflect areas for optimization within the rendering pipeline.
+
+It is important to note that all data was collected in debug mode, where performance metrics are known to be less accurate due to additional runtime overhead. However, even within this context, the data reveals signs of rendering inefficiencies that could persist in release builds, albeit less noticeably. As such, this performance profile still serves as a valid indicator of where further improvements might be beneficial.
+
+To enhance GPU rendering performance, strategies such as wrapping infrequently changing widgets with RepaintBoundary, minimizing redundant setState calls, and leveraging const constructors were identified as potential improvements. These changes would help reduce paint operations and maintain a more stable frame rate across user interactions.
+
+#### Overdrawing
+Although DevTools does not provide explicit overdraw visualizations, the collected data suggests a moderate risk of overdrawing, inferred from frame time inconsistencies and CPU activity during layout and paint operations. Overdrawing occurs when multiple layers of widgets are rendered on top of each other unnecessarily, causing the GPU to redraw the same screen pixels multiple times in a single frame.
+
+Flutter applications are particularly susceptible to overdraw in cases where nested Stack, Container, or decorative widgets (e.g., shadows, background gradients, and borders) are used without clipping or visibility optimizations. In the reviewed session, raster frame times exhibit frequent mild spikes—an indication that although frame budget limits are not exceeded, the GPU is performing more work than necessary due to overlapping UI elements.
+
+While not directly measured here, it is likely that some UI structures—especially those involving dynamic layouts or scrollable lists—are incurring avoidable rendering costs. The use of tools like debugDrawOverdraw or Android’s GPU overdraw visualization is recommended for real-time detection of such inefficiencies.
+
+As a recommendation, the report suggests reducing overdraw by simplifying layout hierarchies, combining visual layers, limiting use of non-transparent backgrounds, and employing conditional widget rendering (Visibility, Offstage, Opacity). Such strategies could further decrease the raster workload and lead to even smoother user interface performance.
+
+#### Memory Management
+The memory profiling session reveals that the application maintains a stable Dart heap usage of around 118.2 MB, with no evidence of memory leaks or uncontrolled allocation patterns. The memory chart shows consistent behavior over time, punctuated by regular garbage collection (GC) events, denoted by blue markers. These GC activities suggest that short-lived objects are being cleaned up effectively and that there is no accumulation of unused memory.
+
+Instance data highlights several lightweight classes (e.g., FavorModel, Push, Message, etc.), none of which show excessive memory retention. The most frequent class, FavorModel, accounts for only 6.3 KB across 100 instances. No signs of class instance growth or retained references are observed, indicating that memory is being efficiently reclaimed across interaction cycles.
+
+Given the reactive architecture of the application—particularly the use of BehaviorSubject and stream-based state management—care should be taken to ensure all stream subscriptions are properly disposed of when no longer needed. While no issues were observed in this session, tools such as leak_tracker are recommended to identify possible memory leaks tied to long-lived widgets or controllers.
+
+Overall, the memory profile indicates strong memory discipline, with healthy GC patterns, stable RAM usage, and well-contained heap growth. These behaviors are essential for scalable, real-time applications and are a sign of a well-managed Flutter state architecture.
+
+#### Threading
+The CPU Profiler's flame chart reveals that the majority of the app's processing time occurs within the main isolate, especially during frame rendering and widget lifecycle methods such as drawFrame, handleDrawFrame, and flushDirtyElements. These functions indicate that while the UI thread is appropriately handling frame processing, it is also doing a significant amount of synchronous work during frame construction.
+
+The application leverages Dart’s async/await and Future features effectively for handling asynchronous operations such as disk I/O (e.g., SharedPreferences usage). This design choice helps prevent main-thread blocking in most user-initiated tasks. However, based on profiler data, it is evident that rendering and layout calculations are still heavily loaded, and there is little evidence of offloading complex operations to background isolates.
+
+While no explicit thread contention or synchronous blocking was detected, the concentration of activity on the UI thread suggests that operations such as parsing, sorting, and updating complex data structures could benefit from execution in dedicated Dart isolates. This would free the main isolate to focus on rendering, thereby enhancing frame pacing and responsiveness during complex interactions.
+
+In conclusion, while the threading model in this application avoids major pitfalls such as main-thread locks or UI freezing, there is untapped potential to further enhance performance by shifting heavier non-UI workloads to background execution contexts. Doing so would distribute system resources more efficiently and lead to smoother runtime behavior, especially as app complexity increases.
 
 
 #### Scenario 3. Marked Favor As Done
