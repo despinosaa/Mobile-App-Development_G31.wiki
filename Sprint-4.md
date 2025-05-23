@@ -222,6 +222,27 @@ In these pictures we can see the apps memory footprint during the “Create Revi
 
 ## Micro-optimizations design and justification
 
+# Micro-Optimization: Memoizing “Tips” Calculations
+
+As a group, we noticed that our **Tips** section was recalculating four different aggregate functions (`calculateAverageReward`, `calculateAverageAcceptanceHour`, `calculateAverageAcceptanceTime`, `getUsersWithNoResponsesInLast24Hours`) on every recomposition even when the user was merely typing in the title field. This unnecessary work was contributing to CPU load spikes and UI jank.
+
+So we wrapped each calculation in a `remember(...)` block keyed only on the data it actually depends on (`allFavors` and `selectedCategory`). That way, each expensive filter+sum operation only runs when those inputs change, not on every frame.
+
+New variables:
+![image](https://github.com/user-attachments/assets/74ca0f7a-ccfd-4c21-8806-38f5b209a8d7)
+
+New column:
+![image](https://github.com/user-attachments/assets/84e151a2-06b6-4c93-8bb0-3134f9ad089b)
+
+# Micro-Optimization: Hoisting `painterResource` Calls
+
+In our “Accept Tutoring Favor” screens `RatingStars` composable, we originally called `painterResource(...)` inside the loop five times on every recomposition. Even though `painterResource` is cheap, those repeated lookups add up when the UI is redrawn rapidly.
+
+So we moved the two `painterResource` calls outside of the loop, so each drawable is loaded **once** per recomposition and then reused for all five stars.
+
+![image](https://github.com/user-attachments/assets/91180289-a86c-4be7-9084-55e25f7ddc31)
+
+
 ## Evaluation after micro-optimization
 
 
