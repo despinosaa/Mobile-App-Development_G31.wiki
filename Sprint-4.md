@@ -22,6 +22,171 @@ For students, SeneFavores eliminates the inefficiencies of informal favor networ
 
 ## Evaluation before micro-optimizations
 
+### Kotlin profiling
+
+#### Scenario 1. Create favor 
+Action: User submits a request for a favor through the app, specifying details.
+Explanation: This scenario involves a user initiating a favor request, which is stored in the app's database and made visible to other users who can offer help. It tests the app's ability to handle data input, validation, and storage.
+
+##### Threading
+**Main thread**
+
+![image](https://github.com/user-attachments/assets/f64d048f-40d2-4517-b906-cd087e68b5f2)
+
+**RenderThread**
+
+![image](https://github.com/user-attachments/assets/10e37e5c-2d14-492c-825b-d10f85b262f9)
+
+**GPU completion**
+
+![image](https://github.com/user-attachments/assets/59a9ed62-b502-4b9b-9850-ab9de52e6570)
+
+
+##### GPU Rendering
+
+**Profile HWUI rendering:**
+
+
+![image](https://github.com/user-attachments/assets/24a1464a-8bcb-4c65-804b-3ca9f3d63894)
+![image](https://github.com/user-attachments/assets/6aeefd9c-e7a0-458c-9688-230626ee814f)
+![image](https://github.com/user-attachments/assets/c726e7ab-a5f7-445b-8db4-090ad50c6213)
+![image](https://github.com/user-attachments/assets/21df17d7-454c-4d65-9009-531ba5c32669)
+
+**Janky frames:**
+
+![image](https://github.com/user-attachments/assets/725c4fc5-2bfe-4385-a23e-839ee3eeb280)
+
+
+**Janky frames zoom in**
+
+![image](https://github.com/user-attachments/assets/77e9c475-ced4-488f-a569-040ad8ad0afa)
+
+
+##### Overdrawing
+![image](https://github.com/user-attachments/assets/1f3e9399-6aa3-4a64-9d03-f546fde1cdbe)
+![image](https://github.com/user-attachments/assets/6331d7d8-6d8b-458a-831b-c8e977a5600c)
+![image](https://github.com/user-attachments/assets/227504c7-c46d-4022-ae15-b732b915b44e)
+
+
+##### Memory management
+![image](https://github.com/user-attachments/assets/faf92e8d-bdf3-40d7-8784-6f71d37f145d)
+
+
+![image](https://github.com/user-attachments/assets/10450b1d-a150-4a95-a2c4-e68743bc2285)
+![image](https://github.com/user-attachments/assets/62f9c679-050f-4495-8979-96d4bdd73114)
+![image](https://github.com/user-attachments/assets/74bf2cef-3618-46b8-a84f-deb95185eb92)
+
+
+
+#### Scenario 2. Accept tutoring favor
+Action: User selects a tutoring favor request from the app's list and confirms their intent to fulfill it.
+Explanation: This involves a user agreeing to provide tutoring in response to a favor request, updating the favor status for both soliciter and accepter. It tests the app's matching, notification, and status update functionalities.
+
+##### Threading
+
+**Main thread**
+
+![image](https://github.com/user-attachments/assets/a36485a6-d50a-4518-8b23-633cb97c117e)
+
+**Render thread**
+
+![image](https://github.com/user-attachments/assets/53af2c19-88d0-4395-94fc-e8bd4d47ef6e)
+
+**GPU completion**
+
+![image](https://github.com/user-attachments/assets/ac72eb97-f93a-4db6-80d8-e60ed3994598)
+
+**arch_disk_io**
+
+![image](https://github.com/user-attachments/assets/021e6159-8aa1-46a8-82f5-ad40f2bb7514)
+
+Esto es como importante pa room
+
+##### GPU Rendering
+**Profile HWUI rendering:**
+
+![image](https://github.com/user-attachments/assets/bb69458c-518f-470d-a82e-18b04e1b6aad)
+![image](https://github.com/user-attachments/assets/03d1689e-129f-48df-9f79-32381320a948)
+![image](https://github.com/user-attachments/assets/7a8b9802-8b57-451e-87a0-18a0ab87f1af)
+![image](https://github.com/user-attachments/assets/3e086ad3-acb5-4fe4-9ac8-bcc638c7dc8d)
+
+**Janky frames**
+
+![image](https://github.com/user-attachments/assets/262b7bab-0321-4dda-94de-d1cbc1d38d5a)
+
+**Janky frames zoom in**
+
+![image](https://github.com/user-attachments/assets/24d438b9-56ff-4866-8901-343a94efde50)
+
+
+##### Overdrawing
+![image](https://github.com/user-attachments/assets/15774057-76b8-4b30-9e7c-9ce17d86e557)
+![image](https://github.com/user-attachments/assets/eb90ace8-46d1-4611-a826-cfb35c3bda44)
+![image](https://github.com/user-attachments/assets/dedcf2a4-cfed-4962-922a-83f77af07796)
+![image](https://github.com/user-attachments/assets/35f33695-4ea4-4531-af7e-5c391fbf1267)
+
+
+##### Memory management
+![image](https://github.com/user-attachments/assets/bc905854-48f5-43b3-a953-4b73f6d78551)
+
+
+![image](https://github.com/user-attachments/assets/6d0748a9-87ad-4296-89e3-fa359eeacee0)
+![image](https://github.com/user-attachments/assets/e66e767c-ebb4-4c95-9ae1-65c36535c1f5)
+![image](https://github.com/user-attachments/assets/be5a03de-f63f-4ff1-ad49-679391e48d70)
+![image](https://github.com/user-attachments/assets/c473d19b-10bd-46c3-ad36-529c23a671d4)
+
+
+#### Scenario 3. Create review
+Action: User submits a review for a completed favor, including a rating and comments about the experience.
+Explanation: After a favor is fulfilled, the user rates and provides feedback on the helper's performance, which is stored and displayed on the helper's profile. This tests the app's review system, data storage, and user profile integration.
+
+##### Threading
+
+**Main thread**
+
+![image](https://github.com/user-attachments/assets/81c665e5-b664-4031-bce4-c80bcc0a467e)
+
+**Render thread**
+
+![image](https://github.com/user-attachments/assets/fecdf736-7620-42a1-a503-7f5f46e56d38)
+
+**GPU Completion**
+
+![image](https://github.com/user-attachments/assets/21233291-5e0f-47a9-868a-782a757fd4f9)
+
+
+##### GPU Rendering
+**Profile HWUI rendering:**
+
+![image](https://github.com/user-attachments/assets/bf4993a1-5dec-47a3-8fd2-061a6c239d48)
+![image](https://github.com/user-attachments/assets/fefb28e1-729d-4e24-bb54-14a46bbd2662)
+![image](https://github.com/user-attachments/assets/9ea1ebf9-17d4-4a56-ba74-dc07a0cd15b8)
+![image](https://github.com/user-attachments/assets/d17609b3-1c26-4c42-9523-86611ad448ef)
+
+**Janky frames**
+
+![image](https://github.com/user-attachments/assets/85198f8c-e8eb-494d-9ad7-7a76d3f498bc)
+
+**Janky frames zoom in**
+
+![image](https://github.com/user-attachments/assets/b831772c-a6f8-48e7-bb52-9a44d72ea989)
+
+
+##### Overdrawing
+![image](https://github.com/user-attachments/assets/6c419310-c43d-4400-b8d0-b9b1cdc6a61e)
+![image](https://github.com/user-attachments/assets/04155654-f03a-40a6-9efc-fb52c60ca405)
+![image](https://github.com/user-attachments/assets/0f0e267a-27b4-45f7-9c74-fdd62d637b6e)
+
+
+##### Memory management
+![image](https://github.com/user-attachments/assets/89ff4408-f19c-4d88-aa42-6e9e9d87ec39)
+
+
+![image](https://github.com/user-attachments/assets/75c993b5-4dec-4bf4-bf3d-b27377d53a91)
+![image](https://github.com/user-attachments/assets/b798bed9-23c1-4da6-8a72-cd842b58263e)
+![image](https://github.com/user-attachments/assets/986ac858-9164-4936-97e8-8cb1a5afa7fd)
+
+
 ## Micro-optimizations design and justification
 
 ## Evaluation after micro-optimization
