@@ -84,6 +84,24 @@ Overall, your use of asynchronous architecture is a core strength — the app av
 Action: User submits a request for a favor through the app, specifying details.
 Explanation: This scenario involves a user initiating a favor request, which is stored in the apps database and made visible to other users who can offer help. It tests the apps ability to handle data input, validation, and storage.
 
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/0df978f7-9620-4f21-819a-38a6304b436c" width="200"/>
+  <img src="https://github.com/user-attachments/assets/2e8833cb-d721-490e-82a6-240e4114aebc" width="200"/>
+  <img src="https://github.com/user-attachments/assets/def89ff0-fd92-436d-865e-74ec8a201943" width="200"/>
+  <img src="https://github.com/user-attachments/assets/71505503-bfd9-4f4d-81f9-0d9753544218" width="200"/>
+</p>
+
+
+![image](https://github.com/user-attachments/assets/b007a830-5b89-41fe-9878-782b494b4190)
+GPU profiling report
+
+![image](https://github.com/user-attachments/assets/f73b2c14-e95a-473a-ac33-dd3869138f0d)
+Memory profiling
+
+![image](https://github.com/user-attachments/assets/db67dbd9-7027-483a-a133-e496118f9820)
+Performance profiling
+
+
 #### Scenario 3. Marked Favor As Done
 Action: User submits a request for a favor through the app, specifying details.
 Explanation: This scenario involves a user initiating a favor request, which is stored in the apps database and made visible to other users who can offer help. It tests the apps ability to handle data input, validation, and storage.
