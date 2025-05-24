@@ -917,4 +917,4 @@ Well implement a simple in memory LRU cache (using Androids LruCache<K, V>) to s
 
 # Ethics Component
 Video
-
+[Ethics Video](https://youtu.be/j3zGc-NXfs8)
