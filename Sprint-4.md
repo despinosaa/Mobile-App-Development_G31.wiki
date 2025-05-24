@@ -139,8 +139,70 @@ In conclusion, while the threading model in this application avoids major pitfal
 
 
 #### Scenario 3. Marked Favor As Done
-Action: User submits a request for a favor through the app, specifying details.
-Explanation: This scenario involves a user initiating a favor request, which is stored in the apps database and made visible to other users who can offer help. It tests the apps ability to handle data input, validation, and storage.
+Action: User marks a favor that it has requested as done.
+Explanation: This scenario involves a user marking a favor request that a user has requested as donde, assuming that another user already completed the request and the user who has requested this faver marks it as done.
+
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/ce99a377-a4f2-491b-a4de-cfb15b24fca6" width="160" style="margin:5px"/>
+  <img src="https://github.com/user-attachments/assets/15f40536-80d6-4b3f-97e7-24ff39ac301e" width="160" style="margin:5px"/>
+  <img src="https://github.com/user-attachments/assets/c86765a8-ee96-4f4f-85e5-0b5f36162fcf" width="160" style="margin:5px"/>
+  <img src="https://github.com/user-attachments/assets/4d71b33c-26cb-444c-aea5-3de1f1f32f93" width="160" style="margin:5px"/>
+  <img src="https://github.com/user-attachments/assets/5ed58c41-0845-4ca4-9fa3-783c872c5d35" width="160" style="margin:5px"/>
+  <img src="https://github.com/user-attachments/assets/28e7aafa-658e-407d-8235-4f76e0805407" width="160" style="margin:5px"/>
+</p>
+
+![image](https://github.com/user-attachments/assets/9fcd3b89-0f17-444e-8045-f826acdb6e97)
+CPU profiling
+
+![image](https://github.com/user-attachments/assets/2b80c8bb-cb36-4d29-8445-43b384dbed30)
+Memory profiling
+
+![image](https://github.com/user-attachments/assets/44f9debb-ded0-4ee2-b74e-f574ed85e566)
+Performance profiling
+
+#####  GPU Rendering Analysis
+The GPU rendering performance of the application exhibits signs of stress and inefficiency, as evidenced by the Flutter DevTools performance timeline. The graph indicates an average framerate of approximately 50 frames per second (FPS), which is below the ideal target of 60 FPS for fluid and responsive UI rendering. Several red bars are present, indicating frames that exceeded the 16ms rendering budget—these are clear symptoms of jank, meaning some frames were too slow to render smoothly.
+
+Between frames indexed roughly from 137 to 160, there is a dense cluster of red jank bars where both UI and Raster times spike concurrently. This pattern signifies that both the UI thread and GPU are overloaded simultaneously. Such bottlenecks often stem from a combination of intensive layout rebuilding and heavy painting operations, particularly during complex user interactions like scrolling through lists, navigating between pages, or interacting with widgets that trigger visual state changes.
+
+Additionally, the performance profile was captured in debug mode, as noted by the yellow warning banners across the tool interfaces. While debug mode inherently adds overhead due to assertions and instrumentation, the extent of frame delay observed still reflects real bottlenecks that are likely to persist in release builds, albeit in a reduced form. These bottlenecks are especially concerning when they align with key interactive moments in the user flow.
+
+To address GPU inefficiencies, it is recommended that the development team employs RepaintBoundary widgets to isolate static portions of the UI. This allows the rendering engine to cache and reuse previously painted areas instead of redrawing them each frame. Furthermore, reducing widget rebuilds, leveraging const constructors, and minimizing unnecessary animations can help maintain consistent rasterization performance.
+
+#####  Overdrawing
+Though Flutter DevTools does not include a direct visualization of overdraw, inferences can be drawn from the observed rendering behavior and performance timeline. Overdrawing occurs when multiple widgets are painted over the same pixel unnecessarily. This is usually a result of stacked opaque widgets, misused layout structures like Stack, Positioned, or overuse of Container widgets with non-transparent backgrounds.
+
+The presence of numerous red jank bars and raster time spikes suggests that the rendering pipeline is doing more paint work than required. This points to the likelihood of overdraw occurring frequently across the interface. For instance, screen transitions or list scrolling might be triggering repaints across large sections of the screen—even those that remain visually unchanged—thus introducing redundant GPU load.
+
+To mitigate this, developers should consider enabling the debugDrawOverdraw setting within the Flutter framework or activating the GPU Overdraw visualization on Android devices. These tools visually highlight regions of the UI where pixels are drawn multiple times. Using this information, problematic areas can be isolated and redesigned to eliminate unnecessary visual overlap.
+
+Optimizing overdraw involves flattening the widget hierarchy, minimizing decorative elements like shadows or gradients where not necessary, and conditionally rendering widgets using constructs like Visibility, Opacity, and Offstage. Reducing overdraw not only improves frame rendering time but also conserves battery life—an essential factor for mobile applications.
+
+#####  Memory Management
+The memory profile obtained from the DevTools session indicates a stable and well-contained memory footprint. The Dart heap is reported to be around 118.2 MB, and this value shows minimal fluctuation throughout the recorded period. Regular garbage collection (GC) events are displayed as blue dots on the memory timeline, signaling that memory cleanup is occurring consistently and automatically. This is a sign of healthy memory behavior and suggests that temporary objects are not being retained unnecessarily.
+
+The instance breakdown further supports this conclusion. Lightweight classes such as FavorModel, Push, Message, and Binding are all present in moderate numbers, but they consume very little memory (e.g., FavorModel occupies only 6.3 KB across 100 instances). There are no suspicious objects accumulating in memory over time, and the class memory distribution appears balanced and predictable, which is critical for long-term scalability.
+
+Despite this positive outcome, it is essential to maintain good hygiene when working with streams and reactive state management. Given that the application uses BehaviorSubject-based in-memory layers and reactive streams, lingering subscriptions can easily lead to memory leaks if not disposed of properly. Although none are observed in this session, it is advisable to utilize tools such as the leak_tracker Dart package to periodically validate the lifecycle of objects and detect potential leaks early.
+
+Lastly, even though no heap snapshots or allocation spikes were found, additional memory diagnostics could be performed during heavy user interaction sessions—like image uploads, deep navigation, or editing tasks. Running heap diffs before and after such actions may expose hidden retention issues and offer early warnings about objects that fail to be released.
+
+##### Threading
+Threading analysis reveals that the application is largely operating within Flutter’s main isolate (UI thread), with most workload centered around layout, rendering, and repainting operations. The flame chart shows significant activity in methods such as _drawFrame, SchedulerBinding.handleDrawFrame, and BuildScope.flushDirtyElements, which implies that the UI thread is undertaking a heavy processing load during each frame render cycle.
+
+The use of asynchronous constructs (Future, async/await) is evident in the application’s architecture, particularly around I/O operations such as storing or retrieving data from SharedPreferences. This use of async ensures that file and disk operations do not block the main thread, helping to maintain UI responsiveness. However, based on the profiling results, it appears that heavy work is still being performed synchronously on the main isolate during frame construction phases.
+
+This bottleneck indicates that while the app avoids blocking the UI thread for I/O, it does not yet leverage background isolates for compute-intensive operations like JSON parsing, complex filtering, or image manipulation. Using the compute() function or spawning custom isolates can greatly enhance responsiveness by distributing workload across multiple threads, especially when dealing with large datasets or animated interfaces.
+
+In summary, the current threading implementation is functionally correct but could be improved through greater parallelism. Identifying specific UI workflows that induce frame drops—then moving those workloads off the UI thread—can significantly boost performance. As app complexity scales, embracing concurrency will be critical for delivering a consistently smooth user experience.
+
+
+
+
+
+
+
+
 
 
 
