@@ -406,9 +406,9 @@ In these pictures we can see the apps memory footprint during the “Create Revi
 
 ## Micro-optimizations design and justification
 
-# Flutter
+### Flutter
 
-## Scenario 1
+#### Scenario 1
 
 ![image](https://github.com/user-attachments/assets/085512e2-51dc-4475-a8e4-9e2cab572af0)
 
@@ -426,7 +426,7 @@ This change illustrates improved state management by clearing input controllers 
 
 This change highlights optimized provider state handling, fetching the upload state (isUploading) once and storing it locally as a final variable to reduce redundant widget rebuilds. Collectively, these incremental changes enhance app responsiveness, robustness, and efficiency, exemplifying effective micro-optimization practices.
 
-## Scenario 2
+#### Scenario 2
 
 ![image](https://github.com/user-attachments/assets/48e6ce61-2da0-4c73-bc84-a585ee2839cf)
 
@@ -446,7 +446,7 @@ The optimization introduces a conditional check within the button's action handl
 - Only if the favor status is not "done", the app proceeds to update the favor's status, display a success snackbar, and navigate away.
 - If the status is already "done", the app immediately shows a snackbar informing the user, skipping any redundant state updates or navigation.
 
-## Scenario 3
+#### Scenario 3
 ![image](https://github.com/user-attachments/assets/cee8867e-b670-49fc-8347-98ec6ec32ed5)
 
 The change introduces a simple conditional check before performing a state update operation in the Flutter application. Specifically:
@@ -460,7 +460,8 @@ This small conditional logic represents a micro-optimization because it targets 
 - Improves User Feedback: Instead of silently ignoring repeated operations, the user is explicitly informed when an action is redundant, enhancing clarity and overall user experience.
 - Minimal Code Complexity: The simplicity of this condition adds negligible complexity to the codebase, maintaining readability and maintainability while providing tangible performance and UX improvements.
 
-# Micro-Optimization: Memoizing “Tips” Calculations
+### Kotlin
+#### Micro-Optimization: Memoizing “Tips” Calculations
 
 As a group, we noticed that our **Tips** section was recalculating four different aggregate functions (`calculateAverageReward`, `calculateAverageAcceptanceHour`, `calculateAverageAcceptanceTime`, `getUsersWithNoResponsesInLast24Hours`) on every recomposition even when the user was merely typing in the title field. This unnecessary work was contributing to CPU load spikes and UI jank.
 
@@ -474,7 +475,7 @@ New column:
 
 ![image](https://github.com/user-attachments/assets/84e151a2-06b6-4c93-8bb0-3134f9ad089b)
 
-# Micro-Optimization: Hoisting `painterResource` Calls
+#### Micro-Optimization: Hoisting `painterResource` Calls
 
 In our “Accept Tutoring Favor” screens `RatingStars` composable, we originally called `painterResource(...)` inside the loop five times on every recomposition. Even though `painterResource` is cheap, those repeated lookups add up when the UI is redrawn rapidly.
 
@@ -482,7 +483,7 @@ So we moved the two `painterResource` calls outside of the loop, so each drawabl
 
 ![image](https://github.com/user-attachments/assets/91180289-a86c-4be7-9084-55e25f7ddc31)
 
-# Micro-Optimization: Memoize `AnnotatedString`s in a `LaunchedEffect`
+#### Micro-Optimization: Memoize `AnnotatedString`s in a `LaunchedEffect`
 
 In our **Create Review** screen we originally rebuilt five separate `AnnotatedString.Builder` instances on every recomposition just to render the favor’s metadata (Título, Descripción, Hora, Estado, Senetendero). By hoisting those builds into a single `LaunchedEffect` that only runs once, after `favor` is loaded, we eliminate repeated allocations.
 
@@ -499,7 +500,7 @@ UI display:
 
 ## Evaluation after micro-optimization
 
-
+### Flutter profiling
 
 ### Kotlin profiling
 
