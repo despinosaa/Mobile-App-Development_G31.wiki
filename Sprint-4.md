@@ -22,7 +22,7 @@ For students, SeneFavores eliminates the inefficiencies of informal favor networ
 
 ## Evaluation before micro-optimizations
 
-### Fluter profiling
+### Flutter profiling
 
 #### Scenario 1. Create favor
 Action: User submits a request for a favor through the app, specifying details.
@@ -406,7 +406,7 @@ In these pictures we can see the apps memory footprint during the “Create Revi
 
 ## Micro-optimizations design and justification
 
-# Fluter
+# Flutter
 
 ## Scenario 1
 
