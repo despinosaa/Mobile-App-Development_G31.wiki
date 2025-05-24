@@ -406,6 +406,65 @@ In these pictures we can see the apps memory footprint during the “Create Revi
 
 ## Micro-optimizations design and justification
 
+# Fluter
+
+## Scenario 1
+
+![image](https://github.com/user-attachments/assets/085512e2-51dc-4475-a8e4-9e2cab572af0)
+
+This change showcases conditional button styling, where the button’s background dynamically changes to grey and displays a loading spinner during uploads. This visual feedback clearly communicates the ongoing action and prevents repeated submissions while leveraging const widgets to minimize unnecessary rebuilds.
+
+![image](https://github.com/user-attachments/assets/04768ef1-de6f-428c-b6c5-edb327fc849d)
+
+Complementing this change conditionally disables the button’s tap handler (onPressed) when uploading is active, further protecting against duplicate submissions with minimal additional processing.
+
+![image](https://github.com/user-attachments/assets/c89e3368-754c-4f2c-bcaf-646b3ba1b927)
+
+This change illustrates improved state management by clearing input controllers only upon successful uploads, coupled with safety checks (context.mounted) before performing UI updates such as navigation or snackbars, effectively preventing potential runtime errors and memory leaks.
+
+![image](https://github.com/user-attachments/assets/5d197cf7-7d85-4dfe-9fe4-b9d44c4fb546)
+
+This change highlights optimized provider state handling, fetching the upload state (isUploading) once and storing it locally as a final variable to reduce redundant widget rebuilds. Collectively, these incremental changes enhance app responsiveness, robustness, and efficiency, exemplifying effective micro-optimization practices.
+
+## Scenario 2
+
+![image](https://github.com/user-attachments/assets/48e6ce61-2da0-4c73-bc84-a585ee2839cf)
+The changes involve adjusting the Flutter widget used for indicating loading states upload or form submission by:
+- Wrapping the CircularProgressIndicator in a SizedBox with fixed dimensions (24x24 pixels), providing explicit constraints on its size.
+- Reducing the strokeWidth of the CircularProgressIndicator, creating a thinner spinner.
+- Using a Center widget around the spinner to guarantee consistent and precise alignment.
+
+This change makes a micro-optimization because it addresses a small, precise aspect of the user interface rather than a broader performance bottleneck. Specifically:
+
+- Reduced Rendering Costs: Constraining the spinner’s size through SizedBox prevents Flutter from repeatedly recalculating layout space. Without this constraint, Flutter might perform unnecessary calculations to determine the optimal space, causing minor but noticeable performance overhead.
+- Improved Animation Efficiency: Decreasing the spinner’s stroke width reduces the number of pixels drawn each animation frame. This slight reduction means fewer pixels need to be updated, especially beneficial on low-end or older devices with limited graphical capabilities.
+- Streamlined Alignment: Using the Center widget simplifies the alignment logic, ensuring predictable positioning without additional computational overhead. Flutter can quickly determine the position, leading to smoother rendering.
+
+The optimization introduces a conditional check within the button's action handler:
+- Before performing the completeFavor operation, the code checks if the favor's current status is already marked as "done".
+- Only if the favor status is not "done", the app proceeds to update the favor's status, display a success snackbar, and navigate away.
+- If the status is already "done", the app immediately shows a snackbar informing the user, skipping any redundant state updates or navigation.
+
+## Scenario 3
+![image](https://github.com/user-attachments/assets/cee8867e-b670-49fc-8347-98ec6ec32ed5)
+The change introduces a simple conditional check before performing a state update operation in the Flutter application. Specifically:
+- An if statement checks if the favor's status is already marked as "done".
+- Only if the status is not "done", it proceeds to call the completeFavor method, triggers a snackbar confirming successful completion, and navigates back.
+- If the favor is already marked "done", it directly triggers a snackbar notifying the user, avoiding redundant state updates or navigation.
+
+This small conditional logic represents a micro-optimization because it targets an isolated, precise operation, enhancing app performance and responsiveness with minimal code alterations:
+- Avoids Redundant State Updates: By verifying the favor's status before invoking completeFavor, the optimization prevents unnecessary backend calls or state updates, saving resources and processing time.
+- Reduces UI Rebuilds: In Riverpod, state changes typically trigger widget rebuilds. By skipping needless updates, the app avoids unnecessary UI rebuilds, slightly enhancing performance and responsiveness.
+- Improves User Feedback: Instead of silently ignoring repeated operations, the user is explicitly informed when an action is redundant, enhancing clarity and overall user experience.
+- Minimal Code Complexity: The simplicity of this condition adds negligible complexity to the codebase, maintaining readability and maintainability while providing tangible performance and UX improvements.
+
+This specific adjustment helps the application because it addresses a targeted, minor inefficiency within the app's workflow without adding significant complexity:
+- Prevents Redundant State Changes: The conditional check ensures the app doesn't unnecessarily trigger state updates or backend requests, conserving resources.
+- Minimizes UI Rebuilds: In Riverpod, state changes can cause widgets to rebuild. By avoiding redundant updates, fewer UI rebuilds occur, leading to smoother performance.
+- Enhances User Experience: Providing immediate feedback via a snackbar when the action isn't required clearly communicates the state to users, improving usability and responsiveness.
+- Low Complexity and High Impact: This minor code addition maintains readability and simplicity, delivering meaningful performance and UX improvements without significant refactoring.
+
+
 # Micro-Optimization: Memoizing “Tips” Calculations
 
 As a group, we noticed that our **Tips** section was recalculating four different aggregate functions (`calculateAverageReward`, `calculateAverageAcceptanceHour`, `calculateAverageAcceptanceTime`, `getUsersWithNoResponsesInLast24Hours`) on every recomposition even when the user was merely typing in the title field. This unnecessary work was contributing to CPU load spikes and UI jank.
