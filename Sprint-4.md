@@ -204,7 +204,7 @@ In summary, the current threading implementation is functionally correct but cou
 
 
 
-
+---
 
 ### Kotlin profiling
 
@@ -460,6 +460,7 @@ This small conditional logic represents a micro-optimization because it targets 
 - Improves User Feedback: Instead of silently ignoring repeated operations, the user is explicitly informed when an action is redundant, enhancing clarity and overall user experience.
 - Minimal Code Complexity: The simplicity of this condition adds negligible complexity to the codebase, maintaining readability and maintainability while providing tangible performance and UX improvements.
 
+---
 ### Kotlin
 #### Micro-Optimization: Memoizing “Tips” Calculations
 
@@ -502,6 +503,8 @@ UI display:
 
 ### Flutter profiling
 
+
+---
 ### Kotlin profiling
 
 #### Scenario 1. Create favor 
