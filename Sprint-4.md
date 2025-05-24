@@ -429,6 +429,7 @@ This change highlights optimized provider state handling, fetching the upload st
 ## Scenario 2
 
 ![image](https://github.com/user-attachments/assets/48e6ce61-2da0-4c73-bc84-a585ee2839cf)
+
 The changes involve adjusting the Flutter widget used for indicating loading states upload or form submission by:
 - Wrapping the CircularProgressIndicator in a SizedBox with fixed dimensions (24x24 pixels), providing explicit constraints on its size.
 - Reducing the strokeWidth of the CircularProgressIndicator, creating a thinner spinner.
@@ -447,6 +448,7 @@ The optimization introduces a conditional check within the button's action handl
 
 ## Scenario 3
 ![image](https://github.com/user-attachments/assets/cee8867e-b670-49fc-8347-98ec6ec32ed5)
+
 The change introduces a simple conditional check before performing a state update operation in the Flutter application. Specifically:
 - An if statement checks if the favor's status is already marked as "done".
 - Only if the status is not "done", it proceeds to call the completeFavor method, triggers a snackbar confirming successful completion, and navigates back.
@@ -457,13 +459,6 @@ This small conditional logic represents a micro-optimization because it targets 
 - Reduces UI Rebuilds: In Riverpod, state changes typically trigger widget rebuilds. By skipping needless updates, the app avoids unnecessary UI rebuilds, slightly enhancing performance and responsiveness.
 - Improves User Feedback: Instead of silently ignoring repeated operations, the user is explicitly informed when an action is redundant, enhancing clarity and overall user experience.
 - Minimal Code Complexity: The simplicity of this condition adds negligible complexity to the codebase, maintaining readability and maintainability while providing tangible performance and UX improvements.
-
-This specific adjustment helps the application because it addresses a targeted, minor inefficiency within the app's workflow without adding significant complexity:
-- Prevents Redundant State Changes: The conditional check ensures the app doesn't unnecessarily trigger state updates or backend requests, conserving resources.
-- Minimizes UI Rebuilds: In Riverpod, state changes can cause widgets to rebuild. By avoiding redundant updates, fewer UI rebuilds occur, leading to smoother performance.
-- Enhances User Experience: Providing immediate feedback via a snackbar when the action isn't required clearly communicates the state to users, improving usability and responsiveness.
-- Low Complexity and High Impact: This minor code addition maintains readability and simplicity, delivering meaningful performance and UX improvements without significant refactoring.
-
 
 # Micro-Optimization: Memoizing “Tips” Calculations
 
