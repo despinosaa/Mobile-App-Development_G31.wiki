@@ -446,6 +446,103 @@ UI display:
 ## Evaluation after micro-optimization
 
 
+
+### Kotlin profiling
+
+#### Scenario 1. Create favor 
+Action: User submits a request for a favor through the app, specifying details.
+Explanation: This scenario involves a user initiating a favor request, which is stored in the apps database and made visible to other users who can offer help. It tests the apps ability to handle data input, validation, and storage.
+
+##### Threading
+**Main thread**
+
+
+**RenderThread**
+
+
+**GPU completion**
+
+
+##### GPU Rendering
+
+**Profile HWUI rendering:**
+
+
+
+**Janky frames:**
+
+
+**Janky frames zoom in**
+
+##### Overdrawing
+
+
+##### Memory management
+
+
+#### Scenario 2. Accept tutoring favor
+Action: User selects a tutoring favor request from the apps list and confirms their intent to fulfill it.
+Explanation: This involves a user agreeing to provide tutoring in response to a favor request, updating the favor status for both soliciter and accepter. It tests the apps matching, notification, and status update functionalities.
+
+##### Threading
+
+**Main thread**
+
+
+
+**Render thread**
+
+
+**GPU completion**
+
+
+**arch_disk_io**
+
+
+
+##### GPU Rendering
+**Profile HWUI rendering:**
+
+
+**Janky frames**
+
+**Janky frames zoom in**
+
+
+
+##### Overdrawing
+
+##### Memory management
+
+#### Scenario 3. Create review
+Action: User submits a review for a completed favor, including a rating and comments about the experience.
+Explanation: After a favor is fulfilled, the user rates and provides feedback on the helpers performance, which is stored and displayed on the helpers profile. This tests the apps review system, data storage, and user profile integration.
+
+##### Threading
+
+**Main thread**
+
+
+**Render thread**
+
+
+**GPU Completion**
+
+
+##### GPU Rendering
+**Profile HWUI rendering:**
+
+**Janky frames**
+
+**Janky frames zoom in**
+
+##### Overdrawing
+
+
+##### Memory management
+
+
+
 # 3. Implemented features by Sprint
 
 ## Sprint 2
