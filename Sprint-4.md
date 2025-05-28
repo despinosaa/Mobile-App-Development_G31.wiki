@@ -639,6 +639,10 @@ Explanation: This scenario involves a user initiating a favor request, which is 
 
 **Profile HWUI rendering:**
 
+![image](https://github.com/user-attachments/assets/501833ca-8b1b-4fe0-99f2-84ff89755d04)
+![image](https://github.com/user-attachments/assets/d3e2a9b5-b4c1-40fe-a9ca-adb7e5f3ca33)
+![image](https://github.com/user-attachments/assets/057a562b-43c7-4c7b-bd68-2da00d4ad0f4)
+![image](https://github.com/user-attachments/assets/6f4e377c-b568-4ee2-9506-4eb30e10097a)
 
 
 **Janky frames:**
@@ -647,6 +651,10 @@ Explanation: This scenario involves a user initiating a favor request, which is 
 **Janky frames zoom in**
 
 ##### Overdrawing
+
+![image](https://github.com/user-attachments/assets/94d93eec-6b09-4f68-8e3e-e16624f8ae68)
+![image](https://github.com/user-attachments/assets/82ca5ada-8842-4eff-ac95-3f75ac7db5e0)
+![image](https://github.com/user-attachments/assets/91d83033-1464-4c68-8f57-ef3e1715251f)
 
 
 ##### Memory management
@@ -675,6 +683,11 @@ Explanation: This involves a user agreeing to provide tutoring in response to a 
 ##### GPU Rendering
 **Profile HWUI rendering:**
 
+![image](https://github.com/user-attachments/assets/1581df11-f469-4535-b043-2f9c4e71aa29)
+![image](https://github.com/user-attachments/assets/2dcb3937-072d-4ad7-b9d8-b14490591473)
+![image](https://github.com/user-attachments/assets/aac625a3-fae7-4d9f-927a-f6c0d025d72c)
+![image](https://github.com/user-attachments/assets/7d60f9b2-cfb0-402b-9670-57a31fdfba44)
+
 
 **Janky frames**
 
@@ -683,6 +696,12 @@ Explanation: This involves a user agreeing to provide tutoring in response to a 
 
 
 ##### Overdrawing
+
+![image](https://github.com/user-attachments/assets/60a4064e-ec60-450a-9923-341fd6bb2113)
+![image](https://github.com/user-attachments/assets/91ea5a42-4372-49b8-ae44-7f413bdb308a)
+![image](https://github.com/user-attachments/assets/d05843c0-7597-41d1-bdcb-a112222c3792)
+![image](https://github.com/user-attachments/assets/f5afd8e9-7ed3-423f-a55c-9c242c1dd1e3)
+
 
 ##### Memory management
 
@@ -704,11 +723,22 @@ Explanation: After a favor is fulfilled, the user rates and provides feedback on
 ##### GPU Rendering
 **Profile HWUI rendering:**
 
+![image](https://github.com/user-attachments/assets/d9cbe7b2-8928-4e32-9c64-31ff0060e086)
+![image](https://github.com/user-attachments/assets/59d44a5d-2da2-4798-8306-bbeccdf4e404)
+![image](https://github.com/user-attachments/assets/f16a32f1-004a-43f8-a484-64d6a07d4ccd)
+![image](https://github.com/user-attachments/assets/9ea87f87-d506-455f-8a16-098167e47fc8)
+
+
+
 **Janky frames**
 
 **Janky frames zoom in**
 
 ##### Overdrawing
+
+![image](https://github.com/user-attachments/assets/5f7d6f4d-1ccf-4f16-aea3-6f6e9b16d39e)
+![image](https://github.com/user-attachments/assets/11bae456-0acb-486a-8e51-14782c623791)
+![image](https://github.com/user-attachments/assets/14ac3ea9-6bad-4804-a978-d2fde879302a)
 
 
 ##### Memory management
