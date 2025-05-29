@@ -644,6 +644,7 @@ Explanation: This scenario involves a user initiating a favor request, which is 
 ![image](https://github.com/user-attachments/assets/057a562b-43c7-4c7b-bd68-2da00d4ad0f4)
 ![image](https://github.com/user-attachments/assets/6f4e377c-b568-4ee2-9506-4eb30e10097a)
 
+In these pictures we can see the “Create Favor” flow under HWUI profiling, presented in four snapshots, first an empty favor creation form with all input fields and action controls, the same form after a title has been entered (that verifies real time data binding), the form with both description and reward fields populated while the soft keyboard is open (confirming dynamic layout adjustment), and finally the newly published favor appearing in the main feed (demonstrating successful storage and retrieval). Together, these frames validate Scenario 1 ability to collect user input, perform validation, commit the request to the database, and immediately render the result for other users.
 
 **Janky frames:**
 
@@ -656,6 +657,7 @@ Explanation: This scenario involves a user initiating a favor request, which is 
 ![image](https://github.com/user-attachments/assets/82ca5ada-8842-4eff-ac95-3f75ac7db5e0)
 ![image](https://github.com/user-attachments/assets/91d83033-1464-4c68-8f57-ef3e1715251f)
 
+In these images we can see the overdraw analysis across three states, first the populated feed list, the blank creation form, and the form with keyboard overlay. The red and pink highlights reveal areas where multiple view layers overlap behind each card in the feed, around text input containers, buttons, and the navigation bar, indicating compositing inefficiencies. This overdraw profiling pinpoints rendering hotspots that our team will optimize to maintain smooth frame rates during favor creation.
 
 ##### Memory management
 
@@ -688,6 +690,7 @@ Explanation: This involves a user agreeing to provide tutoring in response to a 
 ![image](https://github.com/user-attachments/assets/aac625a3-fae7-4d9f-927a-f6c0d025d72c)
 ![image](https://github.com/user-attachments/assets/7d60f9b2-cfb0-402b-9670-57a31fdfba44)
 
+In these pictures we can see the “Accept Tutoring Favor” flow under HWUI profiling: first, the apps main feed filtered to show tutoring favors posted by other users, second, the detail view for a selected tutoring request, displaying its title, reward amount and requester information alongside the “ACEPTAR” button, third, the after accept confirmation, which overlays the screen and summarizes the favor details with “Cancel” and “Ready” actions, and fourth, the toggled “Solicitados / Aceptados” tab view showing the newly accepted favor in the accepters list. Together, these frames validate Scenario 2 ability to match a volunteer with a tutoring request, update the favor status in the database, and immediately reflect that change in both requester and accepter interfaces.
 
 **Janky frames**
 
@@ -702,6 +705,7 @@ Explanation: This involves a user agreeing to provide tutoring in response to a 
 ![image](https://github.com/user-attachments/assets/d05843c0-7597-41d1-bdcb-a112222c3792)
 ![image](https://github.com/user-attachments/assets/f5afd8e9-7ed3-423f-a55c-9c242c1dd1e3)
 
+In these pictures we can see the overdraw analysis, the first frame highlights heavy red overdraw behind each tutoring card in the feed and along the bottom navigation bar, indicating redundant view layers, the second frame shows red and pink overlapping layers within the detail views containers and the “ACEPTAR” button. the third shows the confirmation dialog and largely renders in green, suggesting efficient single layer composition, and the final frame reveals red zones on the accepted favors list, pointing out where compositing could be streamlined. This overdraw map pinpoints rendering hotspots that our team will target to ensure smooth, jank free interactions during favor acceptance.
 
 ##### Memory management
 
@@ -728,7 +732,7 @@ Explanation: After a favor is fulfilled, the user rates and provides feedback on
 ![image](https://github.com/user-attachments/assets/f16a32f1-004a-43f8-a484-64d6a07d4ccd)
 ![image](https://github.com/user-attachments/assets/9ea87f87-d506-455f-8a16-098167e47fc8)
 
-
+In these pictures we can see the end-to-end HWUI rendering flow for Scenario 3, the first snapshot shows the “Solicitados” feed filtered to completed favors, each card presenting a “Hacer Reseña” button for posting feedback, the second shows the blank review form, displaying the favors title, description, timestamp, completion status, requester name, and empty fields for “Título,” “Descripción” and “Estrellas” with an “Enviar Reseña” action button, the third captures the same form during text entry, with the soft keyboard overlaid and review text populating the input fields, confirming that the layout adjusts dynamically under keyboard intrusion, and the fourth returns to the “Aceptados” tab, reflecting the updated list of completed favors after review submission. Together, these frames validate the app ability to list fulfilled favors ready for feedback, collect rating and comments, persist the review, and immediately reflect the change in the user history.
 
 **Janky frames**
 
@@ -739,6 +743,8 @@ Explanation: After a favor is fulfilled, the user rates and provides feedback on
 ![image](https://github.com/user-attachments/assets/5f7d6f4d-1ccf-4f16-aea3-6f6e9b16d39e)
 ![image](https://github.com/user-attachments/assets/11bae456-0acb-486a-8e51-14782c623791)
 ![image](https://github.com/user-attachments/assets/14ac3ea9-6bad-4804-a978-d2fde879302a)
+
+In these pictures we can see the overdraw analysis, the first frame highlights heavy red overdraw behind each card in the completed favors feed and along the bottom navigation bar, indicating unnecessary compositing in the list view, the second frame shows pink and red overlays around the input containers and “Enviar Reseña” button in the blank review form, revealing extra view layers around each control, and the third frame capturing the form with the keyboard red hotspots on the text fields and keyboard area, confirming that overlapping layers could be reduced. This profiling identifies precise UI layering inefficiencies to target for smoother, jank free review submission.
 
 
 ##### Memory management
